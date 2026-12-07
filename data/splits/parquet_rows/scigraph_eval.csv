@@ -1,0 +1,690 @@
+row,docId,turn,question,image_rgb_md5,answers_md5
+0,1908.04040v9-Figure4-1,0,What does the graph in Figure 4 represent?,61a2c280810d344c_481x322,1ea2ae7e1c53
+1,1908.04040v9-Figure4-1,1,What is the significance of the green circle in the graph?,61a2c280810d344c_481x322,a4d1c7c0d383
+2,1908.04040v9-Figure4-1,2,What does the graph tell us about the relationship between δ and the radius of near-optimal feasibility?,61a2c280810d344c_481x322,815fe53c5649
+3,1703.08636v1-Figure5-1,0,What are the main features of the graph in Figure 5?,3e810d4b6d7198e1_590x271,35dd43070da7
+4,1703.08636v1-Figure5-1,1,What does the graph illustrate about the relationship between the expected utility and the number of signals?,3e810d4b6d7198e1_590x271,4d87692b7322
+5,1703.08636v1-Figure5-1,2,What are the implications of the graph for the design of information structures?,3e810d4b6d7198e1_590x271,91df0d1dc0c4
+6,2010.11305v2-Figure9-1,0,What is the difference between the two graphs in Figure 9?,3c6d13a402a1834f_460x537,4755c4eb11db
+7,2010.11305v2-Figure9-1,1,What does the graph show about the performance of the GPU cache implementation?,3c6d13a402a1834f_460x537,455f55ca7b7e
+8,2010.11305v2-Figure9-1,2,What are the implications of the results shown in the graph?,3c6d13a402a1834f_460x537,ab65e611c00b
+9,2002.12330v2-Figure3-1,0,What does the graph show about the evolution of population diversity in GGA-Discrete and GGA-Order?,89d19d2ac84817bb_858x310,2d8c4aecaccf
+10,2002.12330v2-Figure3-1,1,How does the graph compare the diversity of GGA-Discrete and CHC-Discrete?,89d19d2ac84817bb_858x310,578d1486826f
+11,2002.12330v2-Figure3-1,2,What does the graph suggest about the performance of GGA-Discrete and GGA-Order?,89d19d2ac84817bb_858x310,4014afab485b
+12,2006.03372v1-Figure8-1,0,The graph shows the runtime of the algorithms on the Pokec dataset with h = 2 and h = 3. What can be said about the performance of the algorithms?,09ac333dd124b9b0_503x320,55c12ccaad71
+13,2006.03372v1-Figure8-1,1,What are the key takeaways from the graph?,09ac333dd124b9b0_503x320,f78a745f5707
+14,2006.03372v1-Figure8-1,2,Are there any other interesting aspects of the graph that you would like to highlight?,09ac333dd124b9b0_503x320,78984a705d02
+15,2009.07578v1-Figure2-1,0,What does the graph show?,ac73ba76e5050e2e_754x279,8daae0f47afb
+16,2009.07578v1-Figure2-1,1,What can be inferred from the graph?,ac73ba76e5050e2e_754x279,2b17b541a40b
+17,2009.07578v1-Figure2-1,2,What are some of the limitations of the graph?,ac73ba76e5050e2e_754x279,a9f5dc9e070b
+18,2009.07578v1-Figure2-1,3,What are some of the potential uses of the graph?,ac73ba76e5050e2e_754x279,7d8659de3d9b
+19,1903.08857v3-Figure12-1,0,What is the purpose of the graph in Figure 12?,62a815855f2fdf69_338x284,b26f57f48c34
+20,1903.08857v3-Figure12-1,1,What are the main takeaways from the graph?,62a815855f2fdf69_338x284,622eb7e1d6b1
+21,1903.08857v3-Figure12-1,2,What are some of the limitations of the graph?,62a815855f2fdf69_338x284,737e40bb258c
+22,1903.08857v3-Figure12-1,3,What are some of the implications of the graph?,62a815855f2fdf69_338x284,330f0090b330
+23,1812.08076v2-Figure4-1,0,The graph shows the relationship between task split ratio and processing density. What does the x-axis represent?,c43dd02054abbe67_491x413,83bc31ae2b55
+24,1812.08076v2-Figure4-1,1,What does the y-axis represent?,c43dd02054abbe67_491x413,11b558357f2a
+25,1812.08076v2-Figure4-1,2,What are the different lines on the graph?,c43dd02054abbe67_491x413,c578c95e824b
+26,1812.08076v2-Figure4-1,3,What can be inferred from the graph?,c43dd02054abbe67_491x413,afd72acb559c
+27,1111.5046v3-Figure2-1,0,What is the main message of the graph?,eb74b4bd70e23135_394x322,ebacab52a0d8
+28,1111.5046v3-Figure2-1,1,What are the key takeaways from the graph?,eb74b4bd70e23135_394x322,14da48a02d16
+29,1111.5046v3-Figure2-1,2,How does the graph compare the performance of the Q-SPRT and RLT-SPRT algorithms?,eb74b4bd70e23135_394x322,9250869c5f0d
+30,1111.5046v3-Figure2-1,3,What are the implications of the graph for the design of distributed detection systems?,eb74b4bd70e23135_394x322,a1b44970cf5a
+31,1610.06602v3-Figure2-1,0,What do the two graphs in the figure show?,46babfe6411be276_452x400,cf9ac2d898e2
+32,1610.06602v3-Figure2-1,1,What does the first graph show about the relationship between accuracy and the number of allowed substitutions?,46babfe6411be276_452x400,a34e30936c9b
+33,1610.06602v3-Figure2-1,2,What does the second graph show about the relationship between the number of substitutions made and the percentage of tokens modified?,46babfe6411be276_452x400,f759e5ba9c08
+34,1610.06602v3-Figure2-1,3,What does the second graph show about the convergence of the models?,46babfe6411be276_452x400,89adddbf0747
+35,2007.15176v2-Figure6-1,0,The graph shows the results of a hyper-parameter analysis on a model that uses pseudo-weak labels. What are the two parameters that are being analyzed?,5fe5df2cc68237bf_698x295,c4413d268f6f
+36,2007.15176v2-Figure6-1,1,What does the graph show about the relationship between these two parameters and the model's performance?,5fe5df2cc68237bf_698x295,ad0184065289
+37,2007.15176v2-Figure6-1,2,What does this graph tell us about the importance of the alignment process?,5fe5df2cc68237bf_698x295,7f0a8ba9bada
+38,1902.00294v2-Figure3-1,0,What is the purpose of the graph?,023dd7cee67de74d_503x353,2011bb754ad8
+39,1902.00294v2-Figure3-1,1,What are the key takeaways from the graph?,023dd7cee67de74d_503x353,f1d8e2f86b7c
+40,1902.00294v2-Figure3-1,2,What are the limitations of the graph?,023dd7cee67de74d_503x353,1cec8e91f661
+41,1902.00294v2-Figure3-1,3,What are the implications of the graph?,023dd7cee67de74d_503x353,65da1433756d
+42,1803.07813v2-Figure4-1,0,What is the purpose of the graph?,9c175b1cfd6e3da8_910x686,bcd48258235b
+43,1803.07813v2-Figure4-1,1,What are the key findings of the graph?,9c175b1cfd6e3da8_910x686,1c54c659be65
+44,1803.07813v2-Figure4-1,2,What are some limitations of the graph?,9c175b1cfd6e3da8_910x686,8802efa6f311
+45,1208.2451v1-Figure5-1,0,What does the graph show about the stability of CALU PRRP?,f697a8d3e71cc81a_760x250,da799e5f1017
+46,1208.2451v1-Figure5-1,1,What are the implications of the graph's findings for the use of CALU PRRP in practice?,f697a8d3e71cc81a_760x250,d5c8253a878e
+47,1208.2451v1-Figure5-1,2,What are the implications of the graph's findings for the use of CALU PRRP with different types of matrices?,f697a8d3e71cc81a_760x250,8bd5ac3568bd
+48,2006.09205v3-Figure13-1,0,What is the main point of this graph?,5399aa38342bb758_696x340,06a27232aa5a
+49,2006.09205v3-Figure13-1,1,What are the different methods that are being compared in this graph?,5399aa38342bb758_696x340,5c038dc27931
+50,2006.09205v3-Figure13-1,2,What does the horizontal axis of the graph represent?,5399aa38342bb758_696x340,a497dafeec4c
+51,2006.09205v3-Figure13-1,3,What does the vertical axis of the graph represent?,5399aa38342bb758_696x340,e0010c4b6a04
+52,2006.09205v3-Figure13-1,4,What are the key takeaways from this graph?,5399aa38342bb758_696x340,5d5fbc9ad617
+53,1007.0328v1-Figure7.16-1,0,What is the significance of the NSD cumulative frequency plot?,a4afb9c9dbb6f826_536x519,9d3f37a968bc
+54,1007.0328v1-Figure7.16-1,1,What is the significance of the perfect reproducibility line in figure 7.17?,a4afb9c9dbb6f826_536x519,57921b7642a8
+55,1007.0328v1-Figure7.16-1,2,What are the implications of the NSD cumulative frequency plot and the perfect reproducibility line for the reproducibility of the experiments?,a4afb9c9dbb6f826_536x519,c94ae177efd3
+56,1309.7084v1-Figure4-1,0,What is the purpose of this image?,7a213b200cfe12fc_588x557,e724318fe5b5
+57,1309.7084v1-Figure4-1,1,What are the key features of this image?,7a213b200cfe12fc_588x557,03295f418a35
+58,1309.7084v1-Figure4-1,2,What is the significance of this image?,7a213b200cfe12fc_588x557,ed4552806b09
+59,1602.00193v2-Figure7-1,0,What does the graph show about the life time of pages in WM?,b77c81cbbadb8130_229x154,6262c3263c78
+60,1602.00193v2-Figure7-1,1,What are the implications of the graph for the study of page diffusion in WM?,b77c81cbbadb8130_229x154,dc9d3ab80976
+61,1602.00193v2-Figure7-1,2,What are some of the limitations of the graph?,b77c81cbbadb8130_229x154,60d86bca22ac
+62,1602.00193v2-Figure7-1,3,What are some of the potential applications of the graph?,b77c81cbbadb8130_229x154,5b0633798237
+63,2007.01519v1-Figure4-1,0,What is the main takeaway from the graph?,719f5b23de215d81_1075x245,d737bb846855
+64,2007.01519v1-Figure4-1,1,What is the significance of the x-axis and y-axis in the graph?,719f5b23de215d81_1075x245,2cf6596f0774
+65,2007.01519v1-Figure4-1,2,What are the different colors in the graph representing?,719f5b23de215d81_1075x245,8582d7ee4e3c
+66,2006.10680v1-Figure1-1,0,What is the purpose of the graph?,40bbf4bf6b0e05a0_647x179,684d32a73df6
+67,2006.10680v1-Figure1-1,1,What are the x and y axes of the graph?,40bbf4bf6b0e05a0_647x179,412209d2c98c
+68,2006.10680v1-Figure1-1,2,What are the different colors in the graph represent?,40bbf4bf6b0e05a0_647x179,f1640c6954f7
+69,2006.10680v1-Figure1-1,3,What are the key takeaways from the graph?,40bbf4bf6b0e05a0_647x179,a748a7d0a9d2
+70,2005.12989v2-Figure2-1,0,What is the purpose of the graph?,8dc8977b8c6f655a_1064x196,c63cbcb3c139
+71,2005.12989v2-Figure2-1,1,What are the key takeaways from the graph?,8dc8977b8c6f655a_1064x196,97108c4ed6da
+72,2005.12989v2-Figure2-1,2,What are the limitations of the graph?,8dc8977b8c6f655a_1064x196,3dabb2827410
+73,2005.12989v2-Figure2-1,3,How could the graph be improved?,8dc8977b8c6f655a_1064x196,fa1a5ee7f008
+74,1908.03067v1-Figure4-1,0,What is the main purpose of the graph?,16a73af634c3a826_398x637,43e002256aba
+75,1908.03067v1-Figure4-1,1,What are the key takeaways from the graph?,16a73af634c3a826_398x637,590a5aa28e03
+76,1908.03067v1-Figure4-1,2,What are some of the limitations of the graph?,16a73af634c3a826_398x637,9f2f79dd2a49
+77,1908.03067v1-Figure4-1,3,What are some of the implications of the graph?,16a73af634c3a826_398x637,605ebebc3636
+78,1803.00439v1-Figure4-1,0,What is the purpose of the graph in Figure 4?,911bd047db95b43b_463x597,c3c59f89bed0
+79,1803.00439v1-Figure4-1,1,What does the graph show about the relationship between the original power system and the reduced system?,911bd047db95b43b_463x597,950a387e54f6
+80,1803.00439v1-Figure4-1,2,What are some possible topics of future research related to this graph?,911bd047db95b43b_463x597,ba41070aa090
+81,1406.0032v1-Figure2-1,0,What is the purpose of the graph?,48272147e9e376d2_946x496,d3d0dbb7cc03
+82,1406.0032v1-Figure2-1,1,What does the graph show about the performance of the eight sentiment methods?,48272147e9e376d2_946x496,5400855aaf4b
+83,1406.0032v1-Figure2-1,2,What are some of the limitations of the graph?,48272147e9e376d2_946x496,88fa3bb8b269
+84,1406.0032v1-Figure2-1,3,What are some of the potential uses of the graph?,48272147e9e376d2_946x496,2a83f8a9a67a
+85,1812.10541v1-Figure9-1,0,What is the purpose of the graph?,7d54672301a44a44_656x410,1fc1de830ae5
+86,1812.10541v1-Figure9-1,1,What are the key features of the graph?,7d54672301a44a44_656x410,42503ca2e6fc
+87,1812.10541v1-Figure9-1,2,What are the implications of the graph?,7d54672301a44a44_656x410,6e59224965af
+88,1411.0416v2-Figure15-1,0,What is the relationship between the x-axis and the y-axis in this graph?,f70430b2f7a49b61_481x206,eb67d14b457d
+89,1411.0416v2-Figure15-1,1,What does the graph show?,f70430b2f7a49b61_481x206,0910bc960cd2
+90,1411.0416v2-Figure15-1,2,What does this graph tell us about the relationship between seasonality and the endemic mean?,f70430b2f7a49b61_481x206,c13f63974802
+91,1411.0416v2-Figure15-1,3,What are the implications of this graph for public health?,f70430b2f7a49b61_481x206,f316c7140bdf
+92,1710.02271v3-Figure6-1,0,What is the main purpose of the graph?,ee5c63e88b3dd12f_998x214,f46168229e4a
+93,1710.02271v3-Figure6-1,1,What are the key takeaways from the graph?,ee5c63e88b3dd12f_998x214,cb3ef75bb051
+94,1710.02271v3-Figure6-1,2,What are some of the limitations of the graph?,ee5c63e88b3dd12f_998x214,4289136ad0f6
+95,2010.11594v1-Figure3-1,0,What does the graph show about the performance of the model trained with different pseudo ground truth on the THUMOS14 testing set?,fcd6145a12e79e57_301x228,ed69be0a3d91
+96,2010.11594v1-Figure3-1,1,What does the graph show about the performance of the model trained with different pseudo ground truth at different refinement iterations?,fcd6145a12e79e57_301x228,691ab9bc168e
+97,2010.11594v1-Figure3-1,2,What does the graph show about the performance of the model trained with different pseudo ground truth on the THUMOS14 testing set compared to the upper bound?,fcd6145a12e79e57_301x228,5bd28ab2c2b6
+98,1702.05031v1-Figure10-1,0,What is the purpose of the graph?,b7bec840359d5f14_406x1338,e8e10844e86e
+99,1702.05031v1-Figure10-1,1,What is the x-axis of the graph?,b7bec840359d5f14_406x1338,a7e775302875
+100,1702.05031v1-Figure10-1,2,What is the y-axis of the graph?,b7bec840359d5f14_406x1338,68bc9d3f0865
+101,1702.05031v1-Figure10-1,3,What are the main takeaways from the graph?,b7bec840359d5f14_406x1338,95f34ab1d7db
+102,1702.05031v1-Figure10-1,4,What are the limitations of the graph?,b7bec840359d5f14_406x1338,34d4554fe793
+103,1701.00365v2-Figure10-1,0,What does the graph show about the probability of users completing their channel estimation before a given duration TE?,a57bbaab7da31989_457x365,6269519651ae
+104,1701.00365v2-Figure10-1,1,What does the graph show about the upper bound for the probability of convergence?,a57bbaab7da31989_457x365,111c319a037b
+105,1701.00365v2-Figure10-1,2,What are some of the limitations of the graph?,a57bbaab7da31989_457x365,0dbd15e7b0e2
+106,1909.08416v1-Figure4-1,0,What is the main focus of the graph?,a783512ee3749319_950x603,19c973290223
+107,1909.08416v1-Figure4-1,1,What are the different variables represented in the graph?,a783512ee3749319_950x603,8dc9d7c40fd5
+108,1909.08416v1-Figure4-1,2,What are the key takeaways from the graph?,a783512ee3749319_950x603,d66af4c7e74d
+109,1909.08416v1-Figure4-1,3,What are some of the limitations of the graph?,a783512ee3749319_950x603,d490fa43c7bf
+110,1909.08416v1-Figure4-1,4,What are some of the potential applications of the graph?,a783512ee3749319_950x603,823fae5afd22
+111,1906.12278v3-Figure9-1,0,What does the graph show about the relationship between average PAoI and the arrival rate of queue 1?,02a9a372b2e11ff6_452x683,e5f7f7fdbd09
+112,1906.12278v3-Figure9-1,1,What are some of the other key takeaways from the graph?,02a9a372b2e11ff6_452x683,0bfb1c3fc02a
+113,1906.12278v3-Figure9-1,2,What are some of the limitations of the graph?,02a9a372b2e11ff6_452x683,15aa7e18bd60
+114,1901.10352v1-Figure3-1,0,What is the purpose of the graph?,4dc3dbbd4527ec59_947x456,78ab00b9aff0
+115,1901.10352v1-Figure3-1,1,What are the key takeaways from the graph?,4dc3dbbd4527ec59_947x456,0f6c99e3e098
+116,1901.10352v1-Figure3-1,2,How can the graph be used to improve the design of rotor blades?,4dc3dbbd4527ec59_947x456,4d3170bdd8a1
+117,1410.0210v4-Figure5-1,0,What is the purpose of the graph?,83e43c66bbf4a58c_368x209,d08b7983b1c6
+118,1410.0210v4-Figure5-1,1,What does the graph show?,83e43c66bbf4a58c_368x209,1ee3c03d2832
+119,1410.0210v4-Figure5-1,2,What does the graph suggest about the performance of the different models?,83e43c66bbf4a58c_368x209,bebd254caf61
+120,1901.10423v1-Figure5-1,0,What is the purpose of the graph?,9942fa7377e1a9c6_412x308,d04598c70c66
+121,1901.10423v1-Figure5-1,1,How does the graph relate to the three conditions for self-sustainability?,9942fa7377e1a9c6_412x308,e81776ad143d
+122,1901.10423v1-Figure5-1,2,What does the graph tell us about the relationship between the interwheel distance and the value of the conditions?,9942fa7377e1a9c6_412x308,6b1865c8cebe
+123,1901.10423v1-Figure5-1,3,What are the implications of the graph for the design of self-sustaining robots?,9942fa7377e1a9c6_412x308,5e8808c26684
+124,1911.02469v1-Figure5-1,0,What is the significance of the x-axis in this graph?,d0f6ccc1660d1d5c_797x356,d54bee39e5c7
+125,1911.02469v1-Figure5-1,1,What is the significance of the y-axis in this graph?,d0f6ccc1660d1d5c_797x356,4bfaa969d7e0
+126,1911.02469v1-Figure5-1,2,What are the main takeaways from this graph?,d0f6ccc1660d1d5c_797x356,e39742f82406
+127,1911.02469v1-Figure5-1,3,What are some of the implications of this graph?,d0f6ccc1660d1d5c_797x356,ce198d82c658
+128,1805.03283v1-Figure5-1,0,What is the main message of this graph?,7223ed7ddf730bee_483x233,e5f96ada36c1
+129,1805.03283v1-Figure5-1,1,What is the significance of the data retention ages in this graph?,7223ed7ddf730bee_483x233,57bb4a060655
+130,1805.03283v1-Figure5-1,2,What are the implications of this graph for the design of flash memory systems?,7223ed7ddf730bee_483x233,a4c264e5bf03
+131,1805.03283v1-Figure5-1,3,What are some of the limitations of this graph?,7223ed7ddf730bee_483x233,68622a32ffa6
+132,1910.06854v1-Figure5-1,0,What does the graph show?,37f4c486877f5a52_506x306,3483c89c5ce3
+133,1910.06854v1-Figure5-1,1,What is the significance of the x-axis?,37f4c486877f5a52_506x306,0364b1f1e9ab
+134,1910.06854v1-Figure5-1,2,What is the significance of the y-axis?,37f4c486877f5a52_506x306,76ddce1f677e
+135,1910.06854v1-Figure5-1,3,What does the graph tell us about the performance of the evolutionary CNN approximation process?,37f4c486877f5a52_506x306,aad5d98c5d19
+136,2010.14613v1-Figure4-1,0,What is the purpose of the graph in Figure 4?,d0a08cb502debba7_675x382,cab5856e77f9
+137,2010.14613v1-Figure4-1,1,What can be inferred about the deformation field from the graph in Figure 4?,d0a08cb502debba7_675x382,dbb4264192cb
+138,2010.14613v1-Figure4-1,2,How does the graph in Figure 4 compare to the graph in Figure 3?,d0a08cb502debba7_675x382,e24dc0500c30
+139,2010.14613v1-Figure4-1,3,What are the implications of the results shown in Figure 4?,d0a08cb502debba7_675x382,be8e78e0763f
+140,1711.02053v1-Figure6-1,0,What do the different colors in the graph represent?,74209dabda9bb414_1076x1300,b0f07a6ca87f
+141,1711.02053v1-Figure6-1,1,What is the significance of the lines in the graph?,74209dabda9bb414_1076x1300,205b7f9fb276
+142,1711.02053v1-Figure6-1,2,What are the implications of the results shown in the graph?,74209dabda9bb414_1076x1300,1de34b6c417b
+143,1612.02861v3-Figure2-1,0,What is the significance of the graph?,5f84fbfc5f9afc10_680x345,d76963f45d54
+144,1612.02861v3-Figure2-1,1,What does the graph tell us about the relationship between PCA and ISOMAP?,5f84fbfc5f9afc10_680x345,22743a91e9ee
+145,1612.02861v3-Figure2-1,2,What are the implications of the results shown in the graph?,5f84fbfc5f9afc10_680x345,8a3028a1caff
+146,2008.10604v1-Figure8-1,0,What is the purpose of the graph?,aaef8308e7b8c701_508x295,efb65eab559e
+147,2008.10604v1-Figure8-1,1,What are the key takeaways from the graph?,aaef8308e7b8c701_508x295,471b9b745a4a
+148,2008.10604v1-Figure8-1,2,What are the implications of the results of the graph?,aaef8308e7b8c701_508x295,99e0b78dbb4c
+149,2008.10604v1-Figure8-1,3,What are the limitations of the graph?,aaef8308e7b8c701_508x295,6da284272a46
+150,1809.05245v1-Figure5-1,0,What does the graph show in terms of the relationship between quantity supplied and consumed?,9f7f057c40ac07a8_513x328,054b24bbbaee
+151,1809.05245v1-Figure5-1,1,What are some of the limitations of the graph?,9f7f057c40ac07a8_513x328,a3072b00d9f0
+152,1809.05245v1-Figure5-1,2,How could the graph be improved to address these limitations?,9f7f057c40ac07a8_513x328,cde839b10744
+153,1210.3449v2-Figure4-1,0,What is the significance of the graph in terms of the paper's overall argument?,b2736ff2bca9f5a3_1035x385,49b64e7a3814
+154,1210.3449v2-Figure4-1,1,What are the key takeaways from the graph?,b2736ff2bca9f5a3_1035x385,f0b383e907b7
+155,1210.3449v2-Figure4-1,2,What are some of the limitations of the graph?,b2736ff2bca9f5a3_1035x385,e5269da41ade
+156,1210.3449v2-Figure4-1,3,What are some of the implications of the graph?,b2736ff2bca9f5a3_1035x385,975136ca360b
+157,1501.04143v1-Figure2-1,0,What is the significance of the 20% monthly K-factor and 85% K-retention factor in this graph?,784d76fc1b0c4f3a_960x529,c740756a901f
+158,1501.04143v1-Figure2-1,1,What does the graph predict for the total number of users on the platform over time?,784d76fc1b0c4f3a_960x529,b8392f2ec485
+159,1501.04143v1-Figure2-1,2,What are some of the limitations of this graph?,784d76fc1b0c4f3a_960x529,daa12546de8f
+160,1501.04143v1-Figure2-1,3,What are some of the implications of this graph for the platform?,784d76fc1b0c4f3a_960x529,45b46c568cc7
+161,1610.04988v1-Figure3-1,0,What is the significance of the graph in the context of the paper?,3abfe4aebbc3f6d1_504x344,5a8586bafb97
+162,1610.04988v1-Figure3-1,1,What are the key takeaways from the graph?,3abfe4aebbc3f6d1_504x344,98eac66428d8
+163,1610.04988v1-Figure3-1,2,What are the limitations of the graph?,3abfe4aebbc3f6d1_504x344,33a0bd2a732f
+164,1710.01602v1-Figure4-1,0,What is the purpose of the graph in Figure 4?,9a74f29b62b97416_495x263,5a0dd63a35f6
+165,1710.01602v1-Figure4-1,1,What is the significance of the modified graph distance?,9a74f29b62b97416_495x263,aa06d89c9bd2
+166,1710.01602v1-Figure4-1,2,What does the PMF plot in Figure 4 show?,9a74f29b62b97416_495x263,d57f431a267b
+167,1710.01602v1-Figure4-1,3,What does the CDF plot in Figure 4 show?,9a74f29b62b97416_495x263,fad0d0bade25
+168,1710.01602v1-Figure4-1,4,How does the information in Figure 4 help to develop the propagation step in GraphMatch?,9a74f29b62b97416_495x263,d67c008da3bb
+169,1310.3584v1-Figure4-1,0,What is the main idea of the graph?,4beaf759b1147439_1050x238,70beeb474154
+170,1310.3584v1-Figure4-1,1,What are the key takeaways from the graph?,4beaf759b1147439_1050x238,ecb7add010e1
+171,1310.3584v1-Figure4-1,2,What are the limitations of the graph?,4beaf759b1147439_1050x238,7ce2ce52f612
+172,2005.09162v1-Figure11-1,0,What is the purpose of the graph?,c3f80e47ae795f67_871x230,4e6240081368
+173,2005.09162v1-Figure11-1,1,What are the key takeaways from the graph?,c3f80e47ae795f67_871x230,a14f96ec8101
+174,2005.09162v1-Figure11-1,2,What are the implications of the findings in the graph?,c3f80e47ae795f67_871x230,6284ad069486
+175,2005.09162v1-Figure11-1,3,What are the limitations of the graph?,c3f80e47ae795f67_871x230,65d41a7fc78a
+176,2004.05572v2-Figure6-1,0,What is the purpose of the beam size in the context of this graph?,25fc78376871bb5b_324x271,f16555a50d28
+177,2004.05572v2-Figure6-1,1,What does the y-axis represent in this graph?,25fc78376871bb5b_324x271,3d2614e1a2eb
+178,2004.05572v2-Figure6-1,2,What does the x-axis represent in this graph?,25fc78376871bb5b_324x271,6969d48c182e
+179,2004.05572v2-Figure6-1,3,What are the key takeaways from this graph?,25fc78376871bb5b_324x271,515dca23a0ee
+180,2009.03938v2-Figure10-1,0,The graph shows the evolution of the global cost function V using the proposed social hierarchy-based DEMPC algorithm for five simulations involving different quantities of plates. What does the graph indicate about the performance of the algorithm?,23f4f7169774b2e6_582x439,bfd390144ead
+181,2009.03938v2-Figure10-1,1,What is the significance of the value of N in the context of this graph?,23f4f7169774b2e6_582x439,d93594d32802
+182,2009.03938v2-Figure10-1,2,What are the implications of the results shown in the graph?,23f4f7169774b2e6_582x439,3aa97413a0a2
+183,1512.06502v1-Figure7-1,0,"The graph shows the bit error rate (BER) performance of PIS decoding for different values of the parameters D, K, and M. What can be inferred about the relationship between these parameters and the BER performance?",7c9aaec78652c780_500x393,b71812bc6218
+184,1512.06502v1-Figure7-1,1,What is the significance of the parameter r in the graph?,7c9aaec78652c780_500x393,118658a32e40
+185,1512.06502v1-Figure7-1,2,What are the implications of the results shown in the graph for the design of V-OFDM systems?,7c9aaec78652c780_500x393,311d08f44852
+186,1906.03397v1-Figure5-1,0,What is the purpose of the pareto-efficiency graph in Figure 5(a) - 5(c)?,bb41d08ab4bf795a_960x708,d2207691d171
+187,1906.03397v1-Figure5-1,1,What is the significance of the dominance regions in Figure 5(d) - 5(f)?,bb41d08ab4bf795a_960x708,471abf0e417f
+188,1906.03397v1-Figure5-1,2,What are the key takeaways from the results in Figure 5?,bb41d08ab4bf795a_960x708,ce135d3d8cf5
+189,1702.02473v1-Figure6-1,0,What is the purpose of the graph?,86cacd0edf166a11_845x771,bd707dc0fa0c
+190,1702.02473v1-Figure6-1,1,What are the key takeaways from the graph?,86cacd0edf166a11_845x771,0b3276755516
+191,1702.02473v1-Figure6-1,2,What are the implications of the graph's findings?,86cacd0edf166a11_845x771,0b55626467a7
+192,2009.04886v1-Figure2-1,0,What is the main message of the graph?,013f58fd582f7e64_848x253,206a099f60b0
+193,2009.04886v1-Figure2-1,1,What are the key takeaways from the graph?,013f58fd582f7e64_848x253,d8489190f2a3
+194,2009.04886v1-Figure2-1,2,What are the implications of the graph for the field of computational mechanics?,013f58fd582f7e64_848x253,f4cd0eb3a81b
+195,1909.03618v1-Figure3-1,0,What is the difference between the two graphs in Figure 3?,1bd64218bd8c19fc_994x415,192ad792e81c
+196,1909.03618v1-Figure3-1,1,What does the graph show about the monotonicity of the ex post utility curve and the expected utility curve?,1bd64218bd8c19fc_994x415,a0931a12753b
+197,1909.03618v1-Figure3-1,2,What does the graph show about the existence of a symmetric pure Nash equilibrium?,1bd64218bd8c19fc_994x415,68499a3d3542
+198,1909.03618v1-Figure3-1,3,What does the graph show about the bias of the symmetric pure Nash equilibrium?,1bd64218bd8c19fc_994x415,fabf447b3f05
+199,1508.06467v1-Figure4-1,0,What is the main idea of the graph?,ebf2913d070a8842_958x361,921c60fd8ffa
+200,1508.06467v1-Figure4-1,1,What are the different colors in the graph and what do they represent?,ebf2913d070a8842_958x361,77a36035cbf1
+201,1508.06467v1-Figure4-1,2,What does the inset in the graph show?,ebf2913d070a8842_958x361,61f689784658
+202,1508.06467v1-Figure4-1,3,What are the implications of the results in the graph?,ebf2913d070a8842_958x361,1a60c812aab2
+203,1709.03329v1-Figure6-1,0,What is the significance of the maximum number of iterations in the context of this graph?,afc39edede248be7_407x298,000c24278ff9
+204,1709.03329v1-Figure6-1,1,What does the graph show about the relationship between the maximum number of iterations and the loss and average class accuracy?,afc39edede248be7_407x298,b96a92a57a85
+205,1709.03329v1-Figure6-1,2,What are the implications of this graph for the training of deep learning models?,afc39edede248be7_407x298,fd258825dbcd
+206,1605.01018v3-Figure4-1,0,What is the main purpose of the graph?,c67af1308e87cabe_510x233,2c3d9ccef121
+207,1605.01018v3-Figure4-1,1,What are the implications of the results shown in the graph?,c67af1308e87cabe_510x233,a06a11b571e7
+208,1605.01018v3-Figure4-1,2,What are some of the limitations of the graph?,c67af1308e87cabe_510x233,036bc2f156aa
+209,1906.09665v2-Figure7-1,0,What is the purpose of the graph?,35e5abee4ff014d0_431x166,49d06575a733
+210,1906.09665v2-Figure7-1,1,What does the x-axis represent?,35e5abee4ff014d0_431x166,75f1122af694
+211,1906.09665v2-Figure7-1,2,What does the y-axis represent?,35e5abee4ff014d0_431x166,7a923b1858c5
+212,1906.09665v2-Figure7-1,3,What are the main takeaways from the graph?,35e5abee4ff014d0_431x166,dee711d6d95e
+213,1912.00528v3-Figure5-1,0,What is the purpose of the graph?,a2606e3c664f6152_814x398,a5cabd05d23a
+214,1912.00528v3-Figure5-1,1,What does the graph show?,a2606e3c664f6152_814x398,2772ea21c879
+215,1912.00528v3-Figure5-1,2,What are the implications of this graph?,a2606e3c664f6152_814x398,75da88509c62
+216,2006.04768v3-Figure3-1,0,What is the main idea of this graph?,9b2566a42edc2cae_820x515,f3d79cc52f5b
+217,2006.04768v3-Figure3-1,1,What is the significance of the x-axis and y-axis in this graph?,9b2566a42edc2cae_820x515,d3115e93a3a7
+218,2006.04768v3-Figure3-1,2,What are the key takeaways from this graph?,9b2566a42edc2cae_820x515,8801660c0253
+219,1606.08365v1-Figure8-1,0,What information does the graph provide about the relative elevation profile of the East and South legs of the Plymouth-Green intersection?,e79dc10bc75d6aaa_529x200,662c9a3a0885
+220,1606.08365v1-Figure8-1,1,What factors were considered when selecting the data used to create the graph?,e79dc10bc75d6aaa_529x200,c9b2a030c354
+221,1606.08365v1-Figure8-1,2,What conclusions can be drawn from the graph about the performance of DSRC with respect to road relative elevation?,e79dc10bc75d6aaa_529x200,0f1072791f8b
+222,2006.16140v1-Figure2-1,0,What does the x-axis of the graph represent?,f24c521681ce2830_1038x319,a17606ed57f4
+223,2006.16140v1-Figure2-1,1,What does the y-axis of the graph represent?,f24c521681ce2830_1038x319,82ea1255fd65
+224,2006.16140v1-Figure2-1,2,What does the graph show?,f24c521681ce2830_1038x319,5ac77a36e573
+225,1907.10885v1-Figure3-1,0,What is the purpose of the graph?,d54c1c1645f1a6dd_897x257,9d2c6f819682
+226,1907.10885v1-Figure3-1,1,What are the key takeaways from the graph?,d54c1c1645f1a6dd_897x257,9ba82aec7002
+227,1907.10885v1-Figure3-1,2,What are some of the limitations of the graph?,d54c1c1645f1a6dd_897x257,ca811cf7ae68
+228,1907.10885v1-Figure3-1,3,What are some of the implications of the graph?,d54c1c1645f1a6dd_897x257,2e0b06c961ef
+229,1301.2648v1-Figure4-1,0,What is the significance of the triangle in the figure?,6f0031aba392b9ef_338x331,46d0a119668a
+230,1301.2648v1-Figure4-1,1,How can the law of cosines be used to calculate the distance between two nodes in a graph?,6f0031aba392b9ef_338x331,996555544680
+231,1301.2648v1-Figure4-1,2,What is the significance of the nodes in the figure?,6f0031aba392b9ef_338x331,a71aa9e0677b
+232,1301.2648v1-Figure4-1,3,What is the significance of the angle in the figure?,6f0031aba392b9ef_338x331,c412480ba02e
+233,1607.00675v1-Figure3.8-1,0,What is the significance of the phase diagrams in the context of 1-bit CS?,bbba82c9e32354e8_792x348,c7308060ad1f
+234,1607.00675v1-Figure3.8-1,1,What are the key differences between the phase diagrams of noisy 1-bit CS and 1-bit CS of binary variables?,bbba82c9e32354e8_792x348,bfb7ab49fc3c
+235,1607.00675v1-Figure3.8-1,2,What are the implications of the phase diagrams for the design of 1-bit CS algorithms?,bbba82c9e32354e8_792x348,114a75bbd6ca
+236,1903.05084v3-Figure4-1,0,What is the significance of the x-axis and y-axis in this graph?,15c44adbaf60ce72_1054x588,b034ee9f3bb2
+237,1903.05084v3-Figure4-1,1,What does the graph show about the performance of the DREAM-NAPr models?,15c44adbaf60ce72_1054x588,2c2908fefe33
+238,1903.05084v3-Figure4-1,2,What does the graph suggest about the importance of early stopping?,15c44adbaf60ce72_1054x588,72a1a02b2688
+239,1903.05084v3-Figure4-1,3,What are the implications of the results presented in this graph?,15c44adbaf60ce72_1054x588,2be1a870d08f
+240,1609.01475v1-Figure14-1,0,What does the graph show about the average travel time for the mesoscopic and microscopic models?,fbe27891cd9b6633_504x285,c69dcc08b4fc
+241,1609.01475v1-Figure14-1,1,What are the implications of the results of this graph?,fbe27891cd9b6633_504x285,2459ad7e4f75
+242,1609.01475v1-Figure14-1,2,What are some of the limitations of this graph?,fbe27891cd9b6633_504x285,013fa1cc161a
+243,1609.01475v1-Figure14-1,3,What are some of the potential applications of this graph?,fbe27891cd9b6633_504x285,f02d31f52fe6
+244,2002.04237v2-Figure2-1,0,What is the main idea of the graph?,048ebe101ebce105_1009x276,0044c597b364
+245,2002.04237v2-Figure2-1,1,What are the key takeaways from the graph?,048ebe101ebce105_1009x276,d853f2ba5f9d
+246,2002.04237v2-Figure2-1,2,What are some of the limitations of the graph?,048ebe101ebce105_1009x276,182f75290ddb
+247,2002.04237v2-Figure2-1,3,What are some of the implications of the graph?,048ebe101ebce105_1009x276,2454ae700eea
+248,1611.00347v2-Figure5-1,0,What is the significance of the graph in terms of the binary classification application?,585c4818be4444a1_726x268,76ed273756e4
+249,1611.00347v2-Figure5-1,1,What are the key takeaways from the graph?,585c4818be4444a1_726x268,1f045ec5f9bd
+250,1611.00347v2-Figure5-1,2,What are the limitations of the graph?,585c4818be4444a1_726x268,eff0bdfa3a58
+251,1703.09157v1-Figure16-1,0,What is the purpose of the graph?,d511e23849ca1c9d_1038x218,83b30ce07592
+252,1703.09157v1-Figure16-1,1,What are the key takeaways from the graph?,d511e23849ca1c9d_1038x218,1433225f1302
+253,1703.09157v1-Figure16-1,2,What are the implications of the findings in the graph?,d511e23849ca1c9d_1038x218,d557ed70064e
+254,2009.05023v1-Figure5.9-1,0,What is the difference between the two plots in the graph?,c420a1e5bb4ba004_677x931,e7abb1ee2ddc
+255,2009.05023v1-Figure5.9-1,1,"What is the significance of the 10, 20, 30, 40, and 50 epochs on the x-axis?",c420a1e5bb4ba004_677x931,78b3521dec2a
+256,2009.05023v1-Figure5.9-1,2,What are the implications of the results shown in the graph?,c420a1e5bb4ba004_677x931,4288115321de
+257,1105.3459v1-Figure5-1,0,What does the graph show about the difference between publication date and the temporally closest archived copy?,671cdebdfd1ce088_472x285,3c66f5f1ca30
+258,1105.3459v1-Figure5-1,1,How does the graph compare the behavior of UNT and arXiv?,671cdebdfd1ce088_472x285,624fb804a799
+259,1105.3459v1-Figure5-1,2,What does the graph imply about the archiving process?,671cdebdfd1ce088_472x285,090611e20be0
+260,2009.02001v1-Figure4-1,0,What are the two main components of the graph in Figure 4?,47e5716217960d28_738x247,3fd14fb2e7a4
+261,2009.02001v1-Figure4-1,1,What does the graph illustrate?,47e5716217960d28_738x247,e00f10191f08
+262,2009.02001v1-Figure4-1,2,Why is it important that the graph contains no 2-edge directed path?,47e5716217960d28_738x247,27e9e0b56298
+263,2001.05291v2-Figure3-1,0,What does the graph show about the performance of the base ranking algorithm?,c07f53fe58fbae7a_736x514,591d453fe7dc
+264,2001.05291v2-Figure3-1,1,What is the significance of the number of missions on the graph?,c07f53fe58fbae7a_736x514,46c398339890
+265,2001.05291v2-Figure3-1,2,What is the significance of the CUDA times on the graph?,c07f53fe58fbae7a_736x514,f8cf8e68e21e
+266,2001.05291v2-Figure3-1,3,What are the implications of the results shown in the graph?,c07f53fe58fbae7a_736x514,811b0028aa06
+267,1406.6959v7-Figure1-1,0,What does the graph show about the relationship between the value of lnn/ lnS and the ability to achieve consistent estimation of Fα(P ) using the MLE Fα(Pn)?,ca7cb061a8069fe0_508x524,e085635f1fab
+268,1406.6959v7-Figure1-1,1,What is the significance of the thick curve in the graph?,ca7cb061a8069fe0_508x524,dd83dea99b78
+269,1406.6959v7-Figure1-1,2,What are some of the limitations of the graph?,ca7cb061a8069fe0_508x524,801114b9e94d
+270,1609.02938v1-Figure6-1,0,What are the main features of the graph?,7fb1b80c21005c72_527x186,68ee96a13b1b
+271,1609.02938v1-Figure6-1,1,What is the significance of the graph?,7fb1b80c21005c72_527x186,c6d7c81a8371
+272,1609.02938v1-Figure6-1,2,What are some of the limitations of the graph?,7fb1b80c21005c72_527x186,74336be68e7e
+273,1609.02938v1-Figure6-1,3,What are some of the implications of the graph?,7fb1b80c21005c72_527x186,03cf77fb7ada
+274,1707.09865v1-Figure11-1,0,What does the graph show about the distribution of tree heights in the Robinson Forest?,5c8e27d78952df1c_535x304,a9488dda8b88
+275,1707.09865v1-Figure11-1,1,How does the graph compare to the results of field measurements?,5c8e27d78952df1c_535x304,6be221df3baa
+276,1707.09865v1-Figure11-1,2,What are the limitations of the graph?,5c8e27d78952df1c_535x304,d8f011c92ff2
+277,1707.09865v1-Figure11-1,3,What are the implications of the graph for forest management?,5c8e27d78952df1c_535x304,295f53f92542
+278,2005.14713v1-Figure4-1,0,What is the difference between the two lines in the graph?,e013d82256828562_495x165,59e7d91a444c
+279,2005.14713v1-Figure4-1,1,What is the significance of the x-axis?,e013d82256828562_495x165,57a35f14f582
+280,2005.14713v1-Figure4-1,2,What are the implications of the results shown in the graph?,e013d82256828562_495x165,810d09e10ea9
+281,1709.07149v2-Figure3-1,0,The graph shows the performance of different algorithms on the MNIST dataset. What can you tell me about the results?,d01a56d454bd9129_789x185,ea4ce77055cf
+282,1709.07149v2-Figure3-1,1,What are the implications of the results shown in the graph?,d01a56d454bd9129_789x185,bf068b2d93bf
+283,1709.07149v2-Figure3-1,2,What are the limitations of the results shown in the graph?,d01a56d454bd9129_789x185,99f2d7b255a1
+284,1711.06930v1-Figure8-1,0,What does the graph show about the performance of the algorithms in terms of compute time?,85a6d7c674c6a4d7_830x1157,21845c572d50
+285,1711.06930v1-Figure8-1,1,What are the implications of the results shown in the graph?,85a6d7c674c6a4d7_830x1157,2a4fd7303b9a
+286,1711.06930v1-Figure8-1,2,What are some of the limitations of the results shown in the graph?,85a6d7c674c6a4d7_830x1157,33cba603a17d
+287,1711.06930v1-Figure8-1,3,What are some of the future research directions that could be explored based on the results shown in the graph?,85a6d7c674c6a4d7_830x1157,88cbcb223b6a
+288,1710.09513v4-Figure2-1,0,What is the main takeaway from the graph?,c49d8337d5e37599_696x603,d768af6ac8d0
+289,1710.09513v4-Figure2-1,1,What are some of the limitations of the graph?,c49d8337d5e37599_696x603,c3524a866deb
+290,1710.09513v4-Figure2-1,2,What are some of the implications of the graph?,c49d8337d5e37599_696x603,d76a2900dca8
+291,1712.07924v2-Figure4-1,0,What is the purpose of the graph?,77c33b2ea4a849bb_713x375,906b3b4bb805
+292,1712.07924v2-Figure4-1,1,What are the key takeaways from the graph?,77c33b2ea4a849bb_713x375,1500625b66d6
+293,1712.07924v2-Figure4-1,2,What are the implications of the graph for the study?,77c33b2ea4a849bb_713x375,39d783e2ded2
+294,1805.02396v2-Figure3-1,0,What is the main goal of the graph?,4b033d7493f0bbd1_700x214,63ab69f9c353
+295,1805.02396v2-Figure3-1,1,What are the main takeaways from the graph?,4b033d7493f0bbd1_700x214,59702e9350cf
+296,1805.02396v2-Figure3-1,2,What are some of the limitations of the graph?,4b033d7493f0bbd1_700x214,dbe3a40753b9
+297,1809.09547v2-Figure4-1,0,What is the difference between the graphs in Figure 2 and Figure 4?,1073937be51558b8_682x168,58d7d15418c7
+298,1809.09547v2-Figure4-1,1,What is the significance of the gray and blue lines in the graph?,1073937be51558b8_682x168,e6da444d06e9
+299,1809.09547v2-Figure4-1,2,What does the graph suggest about the performance of the restricted MCwM algorithm?,1073937be51558b8_682x168,89f68c6a7f9c
+300,1809.09547v2-Figure4-1,3,What are the implications of the results in the graph for the use of the restricted MCwM algorithm in practice?,1073937be51558b8_682x168,6e5737e9ae74
+301,1912.02503v1-Figure4-1,0,What is the main message of the graph?,4c17de54ffa6299f_790x179,2ef0e7ae001b
+302,1912.02503v1-Figure4-1,1,What are the key takeaways from the graph?,4c17de54ffa6299f_790x179,700722e5168c
+303,1912.02503v1-Figure4-1,2,What are some of the limitations of the graph?,4c17de54ffa6299f_790x179,4fc1699fd44f
+304,1912.02503v1-Figure4-1,3,What are some of the implications of the graph?,4c17de54ffa6299f_790x179,256b90fcfce9
+305,1806.07755v2-Figure7-1,0,What is the main focus of the graph?,205be5b9f8ee7c88_235x188,ce11093f90da
+306,1806.07755v2-Figure7-1,1,What are some of the limitations of the graph?,205be5b9f8ee7c88_235x188,e3d8466b7c42
+307,1806.07755v2-Figure7-1,2,What are some of the potential applications of the graph?,205be5b9f8ee7c88_235x188,ca4e712d94cf
+308,1908.11749v1-Figure2-1,0,What does the graph show?,9897c1976087264f_709x285,b5a6861c5ffe
+309,1908.11749v1-Figure2-1,1,What are the key takeaways from the graph?,9897c1976087264f_709x285,83692b53b031
+310,1908.11749v1-Figure2-1,2,How can the graph be used to solve problems?,9897c1976087264f_709x285,081a8c9e9049
+311,1908.11749v1-Figure2-1,3,What are some limitations of the graph?,9897c1976087264f_709x285,f1e564acba12
+312,1712.08585v3-Figure6-1,0,What is the main goal of the graph?,319ed3cdfd8f0993_490x790,2423b24a5f4c
+313,1712.08585v3-Figure6-1,1,What are the implications of the results shown in the graph?,319ed3cdfd8f0993_490x790,f01239369d79
+314,1712.08585v3-Figure6-1,2,What are some of the limitations of the graph?,319ed3cdfd8f0993_490x790,116285923e5e
+315,1510.08867v1-Figure3-1,0,What are the key takeaways from this graph?,1ca6fd3b4ad3f58d_820x579,efb4cf3d7a64
+316,1510.08867v1-Figure3-1,1,What are some of the limitations of this graph?,1ca6fd3b4ad3f58d_820x579,19e974ed1124
+317,1510.08867v1-Figure3-1,2,What are some of the implications of this graph for researchers?,1ca6fd3b4ad3f58d_820x579,6bf59012720a
+318,2010.12427v3-Figure5-1,0,What does the graph show?,7a54755b8cf56303_929x246,ba6ff2f01dca
+319,2010.12427v3-Figure5-1,1,What are the key takeaways from the graph?,7a54755b8cf56303_929x246,b4f780721e59
+320,2010.12427v3-Figure5-1,2,What does the graph suggest about the effectiveness of the bait classifier and the splitting mechanism?,7a54755b8cf56303_929x246,ed9012f7970d
+321,1509.03005v1-Figure1-1,0,What does the graph show about the performance of GProp and COPDAC-Q on the SARCOS and Barrett benchmarks?,c8a7611c340b334d_892x362,0990c6220b85
+322,1509.03005v1-Figure1-1,1,What is the significance of the number of epochs in the context of this graph?,c8a7611c340b334d_892x362,116d6cb6236e
+323,1509.03005v1-Figure1-1,2,What are the implications of the results shown in this graph?,c8a7611c340b334d_892x362,f476353ccb87
+324,2007.06281v1-Figure5-1,0,What is the purpose of the graph?,fe55a9b449e6ad71_996x391,db6f83543330
+325,2007.06281v1-Figure5-1,1,What are the key takeaways from the graph?,fe55a9b449e6ad71_996x391,ee00c1ded4aa
+326,2007.06281v1-Figure5-1,2,What are some of the limitations of the graph?,fe55a9b449e6ad71_996x391,5ad30fe5d93f
+327,2007.06281v1-Figure5-1,3,What are some of the implications of the graph?,fe55a9b449e6ad71_996x391,894dfb4b6605
+328,2010.14903v1-Figure1-1,0,What are the main takeaways from the graph?,391023e7724ce897_948x1250,1dbcb802aff6
+329,2010.14903v1-Figure1-1,1,What are the limitations of the graph?,391023e7724ce897_948x1250,10659ddcb38a
+330,2010.14903v1-Figure1-1,2,What are the implications of the graph?,391023e7724ce897_948x1250,fce219ef7370
+331,1611.01487v3-Figure3-1,0,What is the main focus of the graph?,3c29f8eb5c611164_418x348,9f2e6047e46e
+332,1611.01487v3-Figure3-1,1,What are the key takeaways from the graph?,3c29f8eb5c611164_418x348,1e709ad03769
+333,1611.01487v3-Figure3-1,2,What are the implications of the findings in the graph?,3c29f8eb5c611164_418x348,3d7e70781db4
+334,1611.01487v3-Figure3-1,3,What are the limitations of the graph?,3c29f8eb5c611164_418x348,fb8293506fd1
+335,1911.09636v1-Figure4-1,0,What is the purpose of the graph in Figure 4?,3b19a2d34a577c9d_917x98,60ce2e6a6047
+336,1911.09636v1-Figure4-1,1,What is the significance of the different colors in the graph?,3b19a2d34a577c9d_917x98,ca85dff1f179
+337,1911.09636v1-Figure4-1,2,What is the significance of the time step size in the graph?,3b19a2d34a577c9d_917x98,191c67ccf773
+338,1911.09636v1-Figure4-1,3,What is the significance of the stopping criterion in the graph?,3b19a2d34a577c9d_917x98,5fe1b82a80f9
+339,1911.09636v1-Figure4-1,4,What are the implications of the results in Figure 4?,3b19a2d34a577c9d_917x98,fb50e07e399d
+340,1908.09501v2-Figure12-1,0,What are the different frequency bands and elevation angles that are considered in the graph?,d71d88c878a4b0a8_473x358,7746f6ec6a49
+341,1908.09501v2-Figure12-1,1,What are the implications of the results in the graph?,d71d88c878a4b0a8_473x358,af5efc9c21d7
+342,1908.09501v2-Figure12-1,2,What are some of the limitations of the graph?,d71d88c878a4b0a8_473x358,d736d2ac8904
+343,1910.09309v1-Figure15-1,0,What is the main takeaway from the graph?,3aeb47537806fc7b_461x394,8074c496acc7
+344,1910.09309v1-Figure15-1,1,What are some of the other key findings from the graph?,3aeb47537806fc7b_461x394,5a484587d40e
+345,1910.09309v1-Figure15-1,2,What are some of the limitations of the graph?,3aeb47537806fc7b_461x394,ecf70435f298
+346,1907.11771v1-Figure7-1,0,What does the graph show about the convergence of the various methods to the analytic solution?,268ddcffbd2775dd_703x552,3a92b80599d9
+347,1907.11771v1-Figure7-1,1,What is the significance of the horizontal axis in the graph?,268ddcffbd2775dd_703x552,f4b6331e1ab3
+348,1907.11771v1-Figure7-1,2,What is the significance of the vertical axis in the graph?,268ddcffbd2775dd_703x552,56cac7fd6d2e
+349,1907.11771v1-Figure7-1,3,What are the implications of the results shown in the graph?,268ddcffbd2775dd_703x552,1dd3efd52b24
+350,1509.00374v2-Figure8-1,0,What is the relationship between the total energy consumption and the data size in this graph?,b0a0224964e7ed32_485x387,147ab17bf5b4
+351,1509.00374v2-Figure8-1,1,"What are the different values of T Tri,max that are considered in this graph?",b0a0224964e7ed32_485x387,c01f73517471
+352,1509.00374v2-Figure8-1,2,What is the significance of the data size Fi = 1500 in this graph?,b0a0224964e7ed32_485x387,e444093a1916
+353,1509.00374v2-Figure8-1,3,What are the implications of the results in this graph for the design of energy-efficient communication systems?,b0a0224964e7ed32_485x387,1a49934cca2a
+354,1205.6855v1-Figure1-1,0,"What is the difference between the top, middle, and bottom graphs in Figure 1?",c03d194c48346808_914x554,7aa3a28c6d63
+355,1205.6855v1-Figure1-1,1,What do the thin red and thick blue lines in the middle and bottom graphs represent?,c03d194c48346808_914x554,0dc0f8fbc4d5
+356,1205.6855v1-Figure1-1,2,What are some observations that can be made from the graphs?,c03d194c48346808_914x554,4393a94eacc4
+357,1304.5827v1-Figure5-1,0,What is the purpose of the graph?,5619fe0959a0e5c4_384x303,76cecd4e6a68
+358,1304.5827v1-Figure5-1,1,What are the key takeaways from the graph?,5619fe0959a0e5c4_384x303,9a607d3c09da
+359,1304.5827v1-Figure5-1,2,What are the implications of the graph for the design of future wireless systems?,5619fe0959a0e5c4_384x303,9cafbb0286a6
+360,1006.3688v1-Figure2-1,0,What is the significance of the red line in the graph?,7c6135c1349b8a11_917x465,7fae59001e15
+361,1006.3688v1-Figure2-1,1,What does the graph show about the relationship between the target character and the eight non–target characters?,7c6135c1349b8a11_917x465,3719b42f2ef6
+362,1006.3688v1-Figure2-1,2,What does the graph show about the spatial distribution of the ERP for the target character?,7c6135c1349b8a11_917x465,50451cdaee87
+363,1601.02191v1-Figure11-1,0,What is the purpose of the graph?,3d4ccf5b43a4ec04_481x210,f3a2c9a322b8
+364,1601.02191v1-Figure11-1,1,What are the key takeaways from the graph?,3d4ccf5b43a4ec04_481x210,550c07b320fd
+365,1601.02191v1-Figure11-1,2,What are the implications of the graph for the power system?,3d4ccf5b43a4ec04_481x210,860df0f22943
+366,1601.02191v1-Figure11-1,3,How does the graph support the claims made in the paragraph?,3d4ccf5b43a4ec04_481x210,fec8557b8ac5
+367,1901.07046v2-Figure6-1,0,What does the graph show about the number of views for Elsagate-related videos?,a4cd851e085425b2_1055x206,0c479013bc89
+368,1901.07046v2-Figure6-1,1,What does the graph show about the number of likes for Elsagate-related videos?,a4cd851e085425b2_1055x206,9effb059e0b6
+369,1901.07046v2-Figure6-1,2,What does the graph show about the number of comments for Elsagate-related videos?,a4cd851e085425b2_1055x206,5ceb43ab494e
+370,1910.03472v2-Figure8-1,0,What is the main purpose of this graph?,4cb281a07e554c1f_725x797,bb8ed8f484a9
+371,1910.03472v2-Figure8-1,1,What are the key takeaways from this graph?,4cb281a07e554c1f_725x797,026667b385a0
+372,1910.03472v2-Figure8-1,2,What are the limitations of this graph?,4cb281a07e554c1f_725x797,949fa2e80f25
+373,1409.0952v1-Figure2-1,0,What is the purpose of the graph?,5c8209ad766918e0_1037x360,2b35c255a3ab
+374,1409.0952v1-Figure2-1,1,What are the implications of the graph for the design of linear codes?,5c8209ad766918e0_1037x360,7bcc84d86844
+375,1409.0952v1-Figure2-1,2,What are the limitations of the graph?,5c8209ad766918e0_1037x360,abfebc113cfe
+376,1811.04912v1-Figure2-1,0,What does the graph show?,25c57ee7fb6cd20b_454x231,0ffa93801364
+377,1811.04912v1-Figure2-1,1,What are the key features of the graph?,25c57ee7fb6cd20b_454x231,8f0f8472bb03
+378,1811.04912v1-Figure2-1,2,What does the graph imply about the performance of the system?,25c57ee7fb6cd20b_454x231,ebb125877f01
+379,1904.05279v1-Figure12-1,0,What is the purpose of the graph?,53d55970a236bdaa_466x350,c1cafe5aaa95
+380,1904.05279v1-Figure12-1,1,What are the key takeaways from the graph?,53d55970a236bdaa_466x350,1b82e2db0852
+381,1904.05279v1-Figure12-1,2,What are the implications of the graph for the design of sampler circuits?,53d55970a236bdaa_466x350,a06ef6e34e5d
+382,1808.09129v1-Figure1-1,0,What does the graph show?,29cefd9a6bed6447_1052x276,ba84d780832a
+383,1808.09129v1-Figure1-1,1,What does the x-axis and y-axis represent?,29cefd9a6bed6447_1052x276,ed4e7bfdf15c
+384,1808.09129v1-Figure1-1,2,What are the key takeaways from the graph?,29cefd9a6bed6447_1052x276,8b8a2677425d
+385,1412.3139v2-Figure1-1,0,What is the significance of the lines in the graph?,27707eafd04d06eb_528x372,e498196133c4
+386,1412.3139v2-Figure1-1,1,What does the shape of the graph represent?,27707eafd04d06eb_528x372,a70c41a98f70
+387,1412.3139v2-Figure1-1,2,What are the implications of the results shown in the graph?,27707eafd04d06eb_528x372,d23a0d4cf829
+388,1803.01307v2-Figure7-1,0,What is the difference between the two lines in the graph?,b40fc60f135d1c1b_495x294,b5fcd2a03a00
+389,1803.01307v2-Figure7-1,1,What is the significance of the x-axis in this graph?,b40fc60f135d1c1b_495x294,ae7b8a01aa31
+390,1803.01307v2-Figure7-1,2,What is the significance of the y-axis in this graph?,b40fc60f135d1c1b_495x294,8f73aba42626
+391,1803.01307v2-Figure7-1,3,What is the overall conclusion that can be drawn from this graph?,b40fc60f135d1c1b_495x294,6d8756bdfa45
+392,1701.06190v1-Figure8-1,0,The graph shows the performance of the proposed method on the Pratheepan dataset. What is the main conclusion that can be drawn from this graph?,f8b135206622619a_487x192,79452def5e68
+393,1701.06190v1-Figure8-1,1,What is the significance of the fact that the proposed method has better performance than others even in the case of using only gray channel image?,f8b135206622619a_487x192,0dcffab923f9
+394,1701.06190v1-Figure8-1,2,What does the table show about the proposed method?,f8b135206622619a_487x192,c1a2f7e3f3bd
+395,1803.08114v2-Figure2-1,0,What is the significance of the graph on the left side of the image?,40a173a4f38aad61_862x537,ffeaf4ee7bcb
+396,1803.08114v2-Figure2-1,1,What is the significance of the graph on the right side of the image?,40a173a4f38aad61_862x537,5938bf45d5f1
+397,1803.08114v2-Figure2-1,2,What is the significance of the graph in the lower left corner of the image?,40a173a4f38aad61_862x537,a35cd2d3bc68
+398,1803.08114v2-Figure2-1,3,What is the significance of the graph in the lower right corner of the image?,40a173a4f38aad61_862x537,229ebbd857bd
+399,1903.03695v1-Figure9-1,0,What is the purpose of the precision-recall curves in Figure 9?,432893ea00998fc4_740x287,afec1d886bde
+400,1903.03695v1-Figure9-1,1,What are the key takeaways from the precision-recall curves in Figure 9?,432893ea00998fc4_740x287,bb9955e7380d
+401,1903.03695v1-Figure9-1,2,What are the implications of the precision-recall curves in Figure 9 for the use of ResNet features in privacy-preserving image classification?,432893ea00998fc4_740x287,a1e7a931e79a
+402,1805.11934v1-Figure9-1,0,What is the difference between the two controllers in the graph?,d09b10d4df66ffa8_433x217,c46097733a43
+403,1805.11934v1-Figure9-1,1,What are the performance indices in Table 2?,d09b10d4df66ffa8_433x217,4334c580c954
+404,1805.11934v1-Figure9-1,2,What does the graph in Figure 10 illustrate?,d09b10d4df66ffa8_433x217,2a5548bd5936
+405,1812.09747v3-Figure5-1,0,What does the graph show about the relationship between the number of neurons in the densely connected layer and the likelihood and beta values?,15cb733c455795de_506x510,6886946ae2ae
+406,1812.09747v3-Figure5-1,1,What does the graph show about the MNL ratios for n=0 neurons?,15cb733c455795de_506x510,4f88a9816bd9
+407,1812.09747v3-Figure5-1,2,What does the graph show about the overfit effect?,15cb733c455795de_506x510,e99ec24e6b2b
+408,1812.09747v3-Figure5-1,3,What conclusions can be drawn from the graph?,15cb733c455795de_506x510,312a0e29221d
+409,1610.08098v2-Figure2-1,0,What is the purpose of the graph in Figure 2?,b3a2486254a7ff9d_736x923,7771fd9bb800
+410,1610.08098v2-Figure2-1,1,What are the key takeaways from the graph?,b3a2486254a7ff9d_736x923,7d99cc17be43
+411,1610.08098v2-Figure2-1,2,How can the graph be used to improve the performance of the system?,b3a2486254a7ff9d_736x923,2d12ab950fe8
+412,2003.07017v2-Figure4-1,0,What is the significance of the 0.95 and 0.9 reference coverage lines in the graph?,fac50c98df20c4ef_426x323,0a2d50c26c26
+413,2003.07017v2-Figure4-1,1,What is the significance of the red and blue curves in the graph?,fac50c98df20c4ef_426x323,b5f71704263c
+414,2003.07017v2-Figure4-1,2,What are the implications of the results in Figure 4 for the construction of confidence intervals?,fac50c98df20c4ef_426x323,52f89ce5924a
+415,2003.07017v2-Figure4-1,3,What are some of the limitations of the results in Figure 4?,fac50c98df20c4ef_426x323,e33ce3f3d1f2
+416,2006.01935v1-Figure6.1-1,0,What is the main focus of the graph? What are the key takeaways?,0df23ebb3bf15a8e_420x370,de3b7f84c6e5
+417,2006.01935v1-Figure6.1-1,1,What are the implications of the results shown in the graph?,0df23ebb3bf15a8e_420x370,491ed2ea5615
+418,2006.01935v1-Figure6.1-1,2,What are some of the limitations of the graph?,0df23ebb3bf15a8e_420x370,c96e9802220d
+419,1510.01155v1-Figure4-1,0,What is the difference between the two graphs in the image?,d248796e0864ab17_629x235,23afc95a082b
+420,1510.01155v1-Figure4-1,1,What does the graph suggest about the performance of the ASGD algorithm for problems with small message sizes?,d248796e0864ab17_629x235,50d051e78a4a
+421,1510.01155v1-Figure4-1,2,What is the significance of the results shown in the graph?,d248796e0864ab17_629x235,2006d676a9be
+422,2009.07756v1-Figure5-1,0,What does the graph show about the effectiveness measure and the transitional surprise?,8eef68a00fb448c0_926x686,496ca0c23c48
+423,2009.07756v1-Figure5-1,1,What does the graph suggest about the use of postdictive surprise as a metric for terminating training?,8eef68a00fb448c0_926x686,d187514398fc
+424,2009.07756v1-Figure5-1,2,What does the graph suggest about the value of the joint threshold in equation 17?,8eef68a00fb448c0_926x686,bef01877ea7f
+425,1911.09792v1-Figure14-1,0,What is the significance of the graph's title?,ae957c487819e92d_1308x978,918cb146a5a1
+426,1911.09792v1-Figure14-1,1,What does the graph show about the performance of the different algorithms?,ae957c487819e92d_1308x978,ea8f404a7a3f
+427,1911.09792v1-Figure14-1,2,What conclusions can be drawn from the graph?,ae957c487819e92d_1308x978,77b4675bb89a
+428,1905.11781v1-Figure8-1,0,What is the main purpose of the graph?,1362cd5f79a29fe6_484x393,f5c7f6739d50
+429,1905.11781v1-Figure8-1,1,What are the key takeaways from the graph?,1362cd5f79a29fe6_484x393,3ec58064fb93
+430,1905.11781v1-Figure8-1,2,How does the graph support the claims made in the paragraph?,1362cd5f79a29fe6_484x393,d9afb470aab5
+431,1804.03648v1-Figure3-1,0,What are the two main axes of the graph?,8a0bcab35baf6355_434x344,bce9ddf8d2f1
+432,1804.03648v1-Figure3-1,1,What does the graph show about the relationship between the number of colluders and the false alarm rate?,8a0bcab35baf6355_434x344,12fe5259f111
+433,1804.03648v1-Figure3-1,2,"What does the graph show about the effectiveness of the (31, 6, 1)-BIBD ACC codebook?",8a0bcab35baf6355_434x344,cb8c03bc69ee
+434,1804.03648v1-Figure3-1,3,What are the limitations of the graph?,8a0bcab35baf6355_434x344,997866cdf368
+435,1608.03983v5-Figure6-1,0,What is the main idea of the graph?,52372dcfd6c4b745_365x316,42640f82373a
+436,1608.03983v5-Figure6-1,1,What are the conclusions that can be drawn from the graph?,52372dcfd6c4b745_365x316,ebaad8e4fcf0
+437,1608.03983v5-Figure6-1,2,What are some of the limitations of the graph?,52372dcfd6c4b745_365x316,c06c5f1de6c4
+438,1903.09799v3-Figure3-1,0,What is the purpose of the graph?,ee07e0013faa31b8_300x225,9994f4e96eea
+439,1903.09799v3-Figure3-1,1,What does the graph show?,ee07e0013faa31b8_300x225,2e43e173599f
+440,1903.09799v3-Figure3-1,2,What are some of the limitations of the graph?,ee07e0013faa31b8_300x225,4160d4303b92
+441,1903.09799v3-Figure3-1,3,What are some of the strengths of the graph?,ee07e0013faa31b8_300x225,a95a332cc0aa
+442,1910.13174v1-Figure11-1,0,What is the significance of the vertical distance between the drone and the object depicted in the graph?,5576599c516cc654_412x316,7591096db01a
+443,1910.13174v1-Figure11-1,1,What is the difference between the black and red lines in the graph?,5576599c516cc654_412x316,c94fbfa6eb2c
+444,1910.13174v1-Figure11-1,2,What are the implications of the results shown in the graph?,5576599c516cc654_412x316,075e008ff6e3
+445,1912.06767v1-Figure3-1,0,What is the purpose of the graph in Figure 3?,94dab05fbff79819_485x221,53d81326e302
+446,1912.06767v1-Figure3-1,1,What does the graph show about the performance of GME and GME-H?,94dab05fbff79819_485x221,cfca9c1b9198
+447,1912.06767v1-Figure3-1,2,What does the graph show about the effectiveness of the tree structure with time levels?,94dab05fbff79819_485x221,c15d3d66dd8d
+448,1712.05385v3-Figure6-1,0,What is the significance of the dotted lines in the graph?,3fea95bcded61562_867x410,4ba6468f78f8
+449,1712.05385v3-Figure6-1,1,What does the graph show about the relationship between the average costs of transactions issued under S0 and S1?,3fea95bcded61562_867x410,18a88fb8b9fd
+450,1712.05385v3-Figure6-1,2,What does the graph show about the relationship between the average costs of transactions issued under S0 and the gain of the strategy S1 over S0?,3fea95bcded61562_867x410,67cc529cfdad
+451,1912.00827v1-Figure1-1,0,The graph shows the spectral density of a neural network with ReLU activation function. What is the significance of this graph?,05617461750adbdf_658x218,2ccb7e4934ef
+452,1912.00827v1-Figure1-1,1,What are the different types of bias distributions shown in the graph?,05617461750adbdf_658x218,5237bbcb329b
+453,1912.00827v1-Figure1-1,2,What are the implications of the results shown in the graph?,05617461750adbdf_658x218,2b23acfdeb06
+454,2002.03371v1-Figure1-1,0,What can you tell me about the graph?,e269aebcee070aa2_883x337,5478407142ea
+455,2002.03371v1-Figure1-1,1,What are the implications of the results shown in the graph?,e269aebcee070aa2_883x337,3c1fe8e9ca8a
+456,2002.03371v1-Figure1-1,2,What are some of the limitations of the graph?,e269aebcee070aa2_883x337,cf81c178bde3
+457,2002.03371v1-Figure1-1,3,What are some of the strengths of the graph?,e269aebcee070aa2_883x337,40b9409c927f
+458,1509.04043v1-Figure2-1,0,What is the main purpose of the graph?,1be36f376f2fb612_518x411,525b211d34c1
+459,1509.04043v1-Figure2-1,1,What are the key takeaways from the graph?,1be36f376f2fb612_518x411,207a560a234c
+460,1509.04043v1-Figure2-1,2,What are the implications of the results shown in the graph?,1be36f376f2fb612_518x411,0b19a7089f08
+461,1709.06222v1-Figure4-1,0,What is the purpose of the graph?,2895994d0d81caeb_498x226,a233521d9e44
+462,1709.06222v1-Figure4-1,1,What are the key takeaways from the graph?,2895994d0d81caeb_498x226,10d6ef00cbc2
+463,1709.06222v1-Figure4-1,2,What are the implications of the findings in the graph?,2895994d0d81caeb_498x226,f0cfc6aee92e
+464,1709.06222v1-Figure4-1,3,What are the limitations of the graph?,2895994d0d81caeb_498x226,182b44efb853
+465,1710.06963v3-Figure6-1,0,What is the significance of the number of clients per round in the context of the graph?,d0890b18256ef80e_406x294,aaf16e94be3e
+466,1710.06963v3-Figure6-1,1,What are the implications of the results shown in the graph?,d0890b18256ef80e_406x294,bbe5cefed8cf
+467,1710.06963v3-Figure6-1,2,What are some of the limitations of the graph?,d0890b18256ef80e_406x294,4267a81df8a9
+468,2001.07591v1-Figure3-1,0,What is the significance of the x-axis in this graph?,220146c5e0d6c922_512x189,354661a79638
+469,2001.07591v1-Figure3-1,1,What is the significance of the y-axis in this graph?,220146c5e0d6c922_512x189,6a7e44b1d327
+470,2001.07591v1-Figure3-1,2,What is the relationship between the x-axis and the y-axis in this graph?,220146c5e0d6c922_512x189,0292a9cf39a1
+471,2001.07591v1-Figure3-1,3,What are the key takeaways from this graph?,220146c5e0d6c922_512x189,9094bdf405d4
+472,1804.02624v1-Figure6-1,0,What is the purpose of the graph?,f4f95e4f2a0f986d_491x651,1cb1018c153b
+473,1804.02624v1-Figure6-1,1,What is the significance of the data points in the graph?,f4f95e4f2a0f986d_491x651,793424b1e523
+474,1804.02624v1-Figure6-1,2,What are the implications of the graph for data abstraction?,f4f95e4f2a0f986d_491x651,7206cb705536
+475,1312.6119v1-Figure3-1,0,What is the purpose of the Bode diagram in Figure 3?,14f31d06c4ef682c_773x329,b186d12aa435
+476,1312.6119v1-Figure3-1,1,What are the different services that are shown in the Bode diagram?,14f31d06c4ef682c_773x329,d29be7189500
+477,1312.6119v1-Figure3-1,2,What are the dashed lines in the Bode diagram?,14f31d06c4ef682c_773x329,05eb07463840
+478,1312.6119v1-Figure3-1,3,What are the implications of the Bode diagram?,14f31d06c4ef682c_773x329,7053d2ad49a0
+479,1509.02054v1-Figure12-1,0,What does the graph show about the convergence of the DVL scale factor estimate?,e30153456f196263_571x447,19e1136ed3a8
+480,1509.02054v1-Figure12-1,1,What does the graph show about the convergence of the misalignment angles?,e30153456f196263_571x447,3062359b6acc
+481,1509.02054v1-Figure12-1,2,What does the graph show about the convergence of the roll angle?,e30153456f196263_571x447,d05db9039657
+482,1509.02054v1-Figure12-1,3,What does the graph show about the convergence of the inertial sensor bias estimates?,e30153456f196263_571x447,5e5d30e927f6
+483,1509.02054v1-Figure12-1,4,What does the graph show about the convergence of the attitude error and positioning error?,e30153456f196263_571x447,9eed2f18f265
+484,1509.02054v1-Figure12-1,5,"What does the graph show about the normalised standard variances for attitude, gyroscope/accelerometer biases, DVL scale factor and misalignment angles?",e30153456f196263_571x447,4a59f0bf24af
+485,1509.02054v1-Figure12-1,6,What does the graph show about the interaction among states?,e30153456f196263_571x447,fa304df05b55
+486,1311.4547v1-Figure8-1,0,What is the significance of the graph in Figure 8?,c9776e79b71c3e06_905x287,411b4a86d2e2
+487,1311.4547v1-Figure8-1,1,What are the different factors that affect the extractable bit rate?,c9776e79b71c3e06_905x287,3fb13e070dbb
+488,1311.4547v1-Figure8-1,2,How does the extractable bit rate change as the different factors change?,c9776e79b71c3e06_905x287,fec53635bbe3
+489,1311.4547v1-Figure8-1,3,What are the implications of the results shown in Figure 8?,c9776e79b71c3e06_905x287,cbc5aebf1de6
+490,2005.06725v1-Figure1-1,0,What is the meaning of the x-axis and y-axis in the graph?,c927c28ca4c9f75d_498x452,0df7e02f329d
+491,2005.06725v1-Figure1-1,1,What is the significance of the small figure inside each subplot?,c927c28ca4c9f75d_498x452,62e15d3b4c97
+492,2005.06725v1-Figure1-1,2,What are the conclusions that can be drawn from the graph?,c927c28ca4c9f75d_498x452,8b12881cce0f
+493,1304.2109v1-Figure2-1,0,What does the graph show about the relationship between the number of minutiae points in poor images and improved images?,05672a5c329208e2_396x259,2c7e3a1c7e7a
+494,1304.2109v1-Figure2-1,1,What does the graph show about the intensity variation of the steps in the image processing pipeline?,05672a5c329208e2_396x259,b5f6f8f5b726
+495,1304.2109v1-Figure2-1,2,What does the graph suggest about the effectiveness of the image processing pipeline?,05672a5c329208e2_396x259,9b2c50d8e9bb
+496,1207.0163v3-Figure7-1,0,What is the main objective of the graph?,24deeb7788487b07_429x358,95d0f5d62889
+497,1207.0163v3-Figure7-1,1,What are the key takeaways from the graph?,24deeb7788487b07_429x358,25dbba341764
+498,1207.0163v3-Figure7-1,2,What are the implications of the findings in the graph?,24deeb7788487b07_429x358,aff693f0b2eb
+499,1207.0163v3-Figure7-1,3,Can you provide any additional context or explanation that might help to understand the graph?,24deeb7788487b07_429x358,3a4b662f3b42
+500,1207.0163v3-Figure7-1,4,What are some of the limitations of the graph?,24deeb7788487b07_429x358,40d0d9c1a952
+501,1610.09460v1-Figure6-1,0,What does the graph show about the performance of the proposed architecture on the training dataset?,b9bd8f1b0c3af0c4_496x343,4837af210c8b
+502,1610.09460v1-Figure6-1,1,How do the results shown in the graph compare to the results shown in [6] by using FCRBM?,b9bd8f1b0c3af0c4_496x343,943b82a86fdb
+503,1610.09460v1-Figure6-1,2,What is the overall conclusion that can be drawn from the graph?,b9bd8f1b0c3af0c4_496x343,2050275779c0
+504,1703.08252v2-Figure15-1,0,What is the purpose of the graph?,c988baddccc78464_745x742,39103312dc32
+505,1703.08252v2-Figure15-1,1,What are the key takeaways from the graph?,c988baddccc78464_745x742,50a18b6337d2
+506,1703.08252v2-Figure15-1,2,How can the information in the graph be used to improve the performance of machine learning algorithms?,c988baddccc78464_745x742,f102d9be4bcb
+507,2006.00900v1-Figure4-1,0,The graph shows the performance of PlanGAN compared to existing methods. What is the most striking difference between PlanGAN and the other methods?,19f76f93fd917836_826x233,c894f7908de0
+508,2006.00900v1-Figure4-1,1,"What is the significance of the ""Environment Interactions"" axis?",19f76f93fd917836_826x233,9a2f4901412e
+509,2006.00900v1-Figure4-1,2,What are the implications of the results shown in the graph?,19f76f93fd917836_826x233,3e50bfe590e8
+510,1411.4867v1-Figure3-1,0,What is the purpose of this graph?,abdfaba1ea81bff5_697x313,4d2f888f527c
+511,1411.4867v1-Figure3-1,1,What are the key takeaways from this graph?,abdfaba1ea81bff5_697x313,447f93e8556a
+512,1411.4867v1-Figure3-1,2,What are some of the limitations of this graph?,abdfaba1ea81bff5_697x313,e5557dc9cef8
+513,1411.4867v1-Figure3-1,3,What are some of the implications of this graph?,abdfaba1ea81bff5_697x313,4fd6be607877
+514,1711.05541v5-Figure3-1,0,What does the graph show about the training process of the counterfactual Oracle?,e4295cb0f3d4f2c8_375x352,b52bb2b258ad
+515,1711.05541v5-Figure3-1,1,"Why does the horizontal axis track the number of episodes where an erasure occured, rather than the total number of episodes?",e4295cb0f3d4f2c8_375x352,dd91feea27ba
+516,1711.05541v5-Figure3-1,2,What is the significance of the red and green triangles and squares on the graph?,e4295cb0f3d4f2c8_375x352,5fcd05d1b611
+517,1711.05541v5-Figure3-1,3,What are the implications of the results shown in the graph?,e4295cb0f3d4f2c8_375x352,201208c87912
+518,1302.2869v2-Figure7-1,0,What does the graph show about the relationship between the agent payoffs and the function f(δ)?,38b878a3a3ec5edf_754x567,d167eae32f99
+519,1302.2869v2-Figure7-1,1,What is the significance of the equilibrium point in the graph?,38b878a3a3ec5edf_754x567,1e452d53c88b
+520,1302.2869v2-Figure7-1,2,What are the implications of the graph for the design of incentive mechanisms?,38b878a3a3ec5edf_754x567,626fa43f9041
+521,2011.06242v1-Figure16-1,0,What is the purpose of the graph?,55c79b8f7cff7788_725x479,46e339c62b36
+522,2011.06242v1-Figure16-1,1,What are the key takeaways from the graph?,55c79b8f7cff7788_725x479,a876a1fec96c
+523,2011.06242v1-Figure16-1,2,What are the limitations of the graph?,55c79b8f7cff7788_725x479,48de3fc63a22
+524,2011.06242v1-Figure16-1,3,What are the implications of the graph for the design of fluid models?,55c79b8f7cff7788_725x479,e8271d7229a9
+525,2011.04227v1-Figure14-1,0,What is the purpose of the red line in the graph?,0d873f37eb4bfe05_696x645,d154e1fa3eb2
+526,2011.04227v1-Figure14-1,1,What is the significance of the green and yellow dots in the graph?,0d873f37eb4bfe05_696x645,226b36078dae
+527,2011.04227v1-Figure14-1,2,What does the graph show about the relationship between the predicted layer thickness and the one graphically estimated?,0d873f37eb4bfe05_696x645,c022a74d7622
+528,1910.00110v2-Figure1-1,0,What does the graph show about the relationship between the mean of error and the standard deviation of noise?,b3195ab9e313d984_940x709,fd658d7f17b7
+529,1910.00110v2-Figure1-1,1,What does the graph show about the number of test points that violate condition (11) of Theorem 1?,b3195ab9e313d984_940x709,27094df891b4
+530,1910.00110v2-Figure1-1,2,What does the graph show about the mean of error for n = 28?,b3195ab9e313d984_940x709,b5b830393bb6
+531,1903.02075v4-Figure4-1,0,What is the purpose of the graph? What information does it convey?,b4a32af34af0ce1a_912x387,1257dd6694c4
+532,1903.02075v4-Figure4-1,1,What can be inferred from the graph?,b4a32af34af0ce1a_912x387,3b42b65b4271
+533,1903.02075v4-Figure4-1,2,What are some of the limitations of the graph?,b4a32af34af0ce1a_912x387,5e59f4854020
+534,1912.02906v2-Figure1-1,0,What is the purpose of the left graph in Figure 1?,f01bf9d66d0647f5_894x335,5085459bb03b
+535,1912.02906v2-Figure1-1,1,What is the purpose of the right graph in Figure 1?,f01bf9d66d0647f5_894x335,d050016995c5
+536,1912.02906v2-Figure1-1,2,What is the significance of the results shown in Figure 1?,f01bf9d66d0647f5_894x335,a2e3fa6b8243
+537,2002.12489v3-Figure4-1,0,What does the graph show about the influence of the auxiliary set on the performance of the model?,1e9e91c7f65c909d_424x311,61ed271f0a59
+538,2002.12489v3-Figure4-1,1,What is the significance of the dashed lines in the graph?,1e9e91c7f65c909d_424x311,e050a911c7b4
+539,2002.12489v3-Figure4-1,2,What are the implications of these findings for the design of future image retrieval systems?,1e9e91c7f65c909d_424x311,35df8a9e4395
+540,1211.0390v1-Figure5-1,0,What does the graph show?,9d0de38493e37732_1070x319,6ac20bcb3bf3
+541,1211.0390v1-Figure5-1,1,What are the implications of the graph?,9d0de38493e37732_1070x319,509c3bbc6139
+542,1211.0390v1-Figure5-1,2,What are the limitations of the graph?,9d0de38493e37732_1070x319,2441ad75cbc6
+543,1611.04706v2-Figure17-1,0,What does the graph show about the convergence diagnostics for the one-way multigrid strategy?,cdc7b3d12aa77487_931x672,d0556e1d7a14
+544,1611.04706v2-Figure17-1,1,What does the graph show about the maximum rank FT rank?,cdc7b3d12aa77487_931x672,eecb43d38c6d
+545,1611.04706v2-Figure17-1,2,What does the graph show about the relationship between the number of discretization nodes and the convergence rate?,cdc7b3d12aa77487_931x672,895964576848
+546,1411.5881v2-Figure19-1,0,What does the graph show about the membrane voltage of the two neurons?,802fd66b3ef9869d_433x321,1c68bd485730
+547,1411.5881v2-Figure19-1,1,What does the graph show about the effect of a low Vthr value?,802fd66b3ef9869d_433x321,9dbce4bd3397
+548,1411.5881v2-Figure19-1,2,What is the overall purpose of this graph?,802fd66b3ef9869d_433x321,dfc4f3b2521a
+549,1810.04824v1-Figure1-1,0,What is the purpose of the graph?,6f2da813a010d4ae_517x315,301ddf8ea649
+550,1810.04824v1-Figure1-1,1,What is the significance of the different colors in the graph?,6f2da813a010d4ae_517x315,91b5726731ea
+551,1810.04824v1-Figure1-1,2,What does the graph show about the relationship between user statuses and observed activity logs?,6f2da813a010d4ae_517x315,7460e6035334
+552,1810.04824v1-Figure1-1,3,What are the implications of the graph for predicting user statuses?,6f2da813a010d4ae_517x315,54f3352e8cf3
+553,2003.02174v1-Figure7-1,0,What is the purpose of the graph?,9809e6a031a4d3b7_933x290,6bd49f714f1f
+554,2003.02174v1-Figure7-1,1,What are the key takeaways from the graph?,9809e6a031a4d3b7_933x290,08e614db8752
+555,2003.02174v1-Figure7-1,2,What are some of the limitations of the graph?,9809e6a031a4d3b7_933x290,afa1e78e57d9
+556,2003.02174v1-Figure7-1,3,What are some of the implications of the graph?,9809e6a031a4d3b7_933x290,f1fea966211f
+557,1304.7971v2-Figure3-1,0,What is the significance of the graph in the context of the paper?,856d47f8397ad7e0_745x444,7c62385337e4
+558,1304.7971v2-Figure3-1,1,What are the key takeaways from the graph?,856d47f8397ad7e0_745x444,361c1f76b1a9
+559,1304.7971v2-Figure3-1,2,What are the limitations of the graph?,856d47f8397ad7e0_745x444,be63a6bce93c
+560,1904.09237v1-Figure1-1,0,What is the purpose of the graph?,aa2c655d5ee9cb55_756x175,8a8865539ca7
+561,1904.09237v1-Figure1-1,1,What are the key features of the graph?,aa2c655d5ee9cb55_756x175,d6c1d00a4fde
+562,1904.09237v1-Figure1-1,2,What conclusions can be drawn from the graph?,aa2c655d5ee9cb55_756x175,ab9792898dad
+563,1904.09237v1-Figure1-1,3,What are the implications of the graph for the design of optimization algorithms?,aa2c655d5ee9cb55_756x175,e07b5b289c07
+564,1610.06806v1-Figure8-1,0,What is the purpose of the graph?,6d72e7b865bd49c3_388x485,3225db3ae22f
+565,1610.06806v1-Figure8-1,1,What are the key takeaways from the graph?,6d72e7b865bd49c3_388x485,7621188aaf86
+566,1610.06806v1-Figure8-1,2,How does the graph support the claims made in the paper?,6d72e7b865bd49c3_388x485,cdbef66007f8
+567,1706.05681v2-Figure4-1,0,What is the significance of the shaded envelope in the graph?,60914bbc09ab615d_748x246,75eb28360c40
+568,1706.05681v2-Figure4-1,1,Why is the ergodic average of Xn plotted as a dashed red line?,60914bbc09ab615d_748x246,d05981f54857
+569,1706.05681v2-Figure4-1,2,What are the implications of the results shown in the graph?,60914bbc09ab615d_748x246,eb451e5da992
+570,1605.08108v2-Figure7-1,0,What is the significance of the graph? What does it show?,1e4fa1631adc0f36_890x352,a4680a7aee88
+571,1605.08108v2-Figure7-1,1,What are the key takeaways from the graph?,1e4fa1631adc0f36_890x352,a9f9a6794d49
+572,1605.08108v2-Figure7-1,2,What are the implications of the results shown in the graph?,1e4fa1631adc0f36_890x352,439c383e7ff8
+573,1605.08108v2-Figure7-1,3,What are the limitations of the graph?,1e4fa1631adc0f36_890x352,7c17f257c24f
+574,1808.01745v1-Figure10-1,0,The graph shows the average number of holes drilled per minute among all users. What can you tell me about the results?,31e1d2cd13e870ff_930x322,2b449ceefd26
+575,1808.01745v1-Figure10-1,1,What is the significance of the error bars in the graph?,31e1d2cd13e870ff_930x322,405a5d7d1765
+576,1808.01745v1-Figure10-1,2,What other information can you provide about the graph?,31e1d2cd13e870ff_930x322,2517d8f244f4
+577,2007.04560v2-Figure4.6-1,0,What is the purpose of the graph?,f3b6a92c85ad791a_733x293,c2efb07c3363
+578,2007.04560v2-Figure4.6-1,1,What does the graph indicate about the performance of the NKS solver?,f3b6a92c85ad791a_733x293,773a53771bac
+579,2007.04560v2-Figure4.6-1,2,What are the implications of the results shown in the graph?,f3b6a92c85ad791a_733x293,ab609dfe64a5
+580,2006.06867v2-Figure10-1,0,What does the graph illustrate?,df9dffd14b88edbf_496x233,e3a5f62bbdec
+581,2006.06867v2-Figure10-1,1,What can be inferred from the graph?,df9dffd14b88edbf_496x233,33ecdeb0281e
+582,2006.06867v2-Figure10-1,2,What are the implications of the graph?,df9dffd14b88edbf_496x233,e69f8ab4aeb6
+583,2009.00111v1-Figure5-1,0,What is the significance of the graph in the context of the paragraph?,b9cddbec2f60ebd8_518x350,483280e928d6
+584,2009.00111v1-Figure5-1,1,What are some of the key takeaways from the graph?,b9cddbec2f60ebd8_518x350,4e0151a16c9f
+585,2009.00111v1-Figure5-1,2,What are some of the limitations of the graph?,b9cddbec2f60ebd8_518x350,4e4195d2de22
+586,1805.02787v1-Figure4-1,0,What is the purpose of the user interface shown in the graph?,703c4ff8d4f74dd8_508x310,64f9a30ed4e4
+587,1805.02787v1-Figure4-1,1,What are the main takeaways from the graph?,703c4ff8d4f74dd8_508x310,7890d2401628
+588,1805.02787v1-Figure4-1,2,What are some of the limitations of the graph?,703c4ff8d4f74dd8_508x310,221653943803
+589,1311.0396v1-Figure1-1,0,What is the significance of the noise signal eu in the context of this graph?,b032aa2dc7ff2b03_333x264,97ba7c6effcf
+590,1311.0396v1-Figure1-1,1,What is the significance of the dashed lines in the graph?,b032aa2dc7ff2b03_333x264,8d79a3d6b1f2
+591,1311.0396v1-Figure1-1,2,What is the significance of the closed-loop simulation in the context of this graph?,b032aa2dc7ff2b03_333x264,82beebc9fd4d
+592,1311.0396v1-Figure1-1,3,What are the main takeaways from this graph?,b032aa2dc7ff2b03_333x264,46b5e3de87b2
+593,1906.04206v1-Figure2-1,0,What is the purpose of the graph?,77d4a6dbcda30018_414x414,b3e669c057a5
+594,1906.04206v1-Figure2-1,1,What are the main takeaways from the graph?,77d4a6dbcda30018_414x414,b63b405141d5
+595,1906.04206v1-Figure2-1,2,How does the graph support the claims made in the paragraph?,77d4a6dbcda30018_414x414,117e8e2dace4
+596,1910.00913v1-Figure11-1,0,What is the purpose of the graph?,f18b0879916d404a_453x206,6925bc323385
+597,1910.00913v1-Figure11-1,1,What are the key takeaways from the graph?,f18b0879916d404a_453x206,c39fcf61d238
+598,1910.00913v1-Figure11-1,2,What are the implications of the graph?,f18b0879916d404a_453x206,efcba65a5b50
+599,1711.02290v1-Figure1.12-1,0,What is the purpose of the graph?,d30399773b23b72b_540x811,e5fd9515707c
+600,1711.02290v1-Figure1.12-1,1,What are the different axes of the graph?,d30399773b23b72b_540x811,d6b93de7b19b
+601,1711.02290v1-Figure1.12-1,2,What are the different colors in the graph?,d30399773b23b72b_540x811,ac32052f5ce0
+602,1711.02290v1-Figure1.12-1,3,What are the key takeaways from the graph?,d30399773b23b72b_540x811,535a7facb7bd
+603,2008.10439v1-Figure4-1,0,What is the significance of the graph in terms of the overall study?,d33410c4f8358be6_408x310,a0449d9aa38a
+604,2008.10439v1-Figure4-1,1,What are the key takeaways from the graph?,d33410c4f8358be6_408x310,95174f938c4e
+605,2008.10439v1-Figure4-1,2,What are some of the limitations of the graph?,d33410c4f8358be6_408x310,88892029981e
+606,2008.10439v1-Figure4-1,3,How could the graph be improved?,d33410c4f8358be6_408x310,9224edab32c4
+607,1807.08300v1-Figure40-1,0,What is the significance of the Bode diagram in this context?,c4dcff28f3cedb3d_750x531,00bcbfd1b045
+608,1807.08300v1-Figure40-1,1,What are the key takeaways from the Bode diagram?,c4dcff28f3cedb3d_750x531,94576166c37d
+609,1807.08300v1-Figure40-1,2,What are some of the limitations of the Bode diagram?,c4dcff28f3cedb3d_750x531,51e9550bf125
+610,1910.04267v5-Figure4-1,0,The graph shows the relative error of the estimate U for covariance estimation with missing data. What does this error measure?,d34a40f68888c67f_925x244,820db12986c2
+611,1910.04267v5-Figure4-1,1,What are the three factors that are varied in the graph?,d34a40f68888c67f_925x244,9570fef625b4
+612,1910.04267v5-Figure4-1,2,What can be concluded from the graph?,d34a40f68888c67f_925x244,f067427d858f
+613,1910.04267v5-Figure4-1,3,What is the significance of the results in the graph?,d34a40f68888c67f_925x244,6ac3eb11e0a4
+614,1310.1366v1-Figure3-1,0,What is the significance of the graph in the context of the research paper?,0318895b3c89d6d1_512x358,e496a2ac6236
+615,1310.1366v1-Figure3-1,1,What are the main takeaways from the graph?,0318895b3c89d6d1_512x358,ba761990fd05
+616,1310.1366v1-Figure3-1,2,What are some of the limitations of the graph?,0318895b3c89d6d1_512x358,2e2d80a84a8c
+617,1310.1366v1-Figure3-1,3,What are some of the implications of the graph?,0318895b3c89d6d1_512x358,d9128f341443
+618,1511.04110v1-Figure3-1,0,What are the key takeaways from the graph?,a422944015aa6e19_392x558,2892c5af3ec9
+619,1511.04110v1-Figure3-1,1,What does the graph suggest about the training time and number of epochs required to train the model?,a422944015aa6e19_392x558,b643da9f0048
+620,1511.04110v1-Figure3-1,2,What are the limitations of the graph?,a422944015aa6e19_392x558,e199bda6b1db
+621,1912.06282v1-Figure3-1,0,What is the purpose of the graph?,29e1b7bc4c2f6b38_444x316,8ce346d5f9b1
+622,1912.06282v1-Figure3-1,1,What are the key takeaways from the graph?,29e1b7bc4c2f6b38_444x316,9017b6c956c3
+623,1912.06282v1-Figure3-1,2,What are the limitations of the graph?,29e1b7bc4c2f6b38_444x316,f09924f1640c
+624,1912.06282v1-Figure3-1,3,What are the implications of the graph for future research?,29e1b7bc4c2f6b38_444x316,494e5fed2977
+625,1808.00956v1-Figure10-1,0,What is the main focus of the graph?,b6b5ae9edbd61038_826x557,0e233d9c9ee0
+626,1808.00956v1-Figure10-1,1,What are the different parameters that are being varied in the graph?,b6b5ae9edbd61038_826x557,e0259048dc88
+627,1808.00956v1-Figure10-1,2,What are the key takeaways from the graph?,b6b5ae9edbd61038_826x557,e6ffbd130197
+628,1808.00956v1-Figure10-1,3,What are the implications of the results in the graph?,b6b5ae9edbd61038_826x557,d448448f7984
+629,1709.09803v2-Figure3-1,0,Can you explain the relationship between the reconstruction error and the bit rate in this graph?,8f3dcb9f0d57267a_465x385,ae98ab1e3635
+630,1709.09803v2-Figure3-1,1,What are the limitations of this graph?,8f3dcb9f0d57267a_465x385,c85df00e0cee
+631,1709.09803v2-Figure3-1,2,What are the implications of this graph for the design of reconstruction algorithms?,8f3dcb9f0d57267a_465x385,52ac44da472b
+632,1607.08112v1-Figure2-1,0,The graph shows the runtime of different PnP algorithms. What are the main takeaways from this graph?,881e37f16b18febe_979x323,0c91992ef501
+633,1607.08112v1-Figure2-1,1,What is the difference between the two plots in the graph?,881e37f16b18febe_979x323,a71da236bf6f
+634,1607.08112v1-Figure2-1,2,What are the implications of the results of this graph?,881e37f16b18febe_979x323,d4bc24f4f035
+635,1607.08112v1-Figure2-1,3,What are the limitations of this graph?,881e37f16b18febe_979x323,274a0f48b387
+636,1504.04465v1-Figure3-1,0,What is the significance of the two different distributions in the graph?,b0818f33e8ce5bfe_523x869,9e91423dd774
+637,1504.04465v1-Figure3-1,1,What is the significance of the frame length in the graph?,b0818f33e8ce5bfe_523x869,f3a7e817eb15
+638,1504.04465v1-Figure3-1,2,What are the key takeaways from the graph?,b0818f33e8ce5bfe_523x869,9e01001ff802
+639,1812.08319v2-Figure3-1,0,What is the purpose of the graph?,16f2a105978e91f7_908x370,2963914d0c32
+640,1812.08319v2-Figure3-1,1,What are the different components of the graph?,16f2a105978e91f7_908x370,c4a4cdc77398
+641,1812.08319v2-Figure3-1,2,What does the graph show?,16f2a105978e91f7_908x370,5b73a56ee1e6
+642,1812.08319v2-Figure3-1,3,What are the implications of the graph?,16f2a105978e91f7_908x370,57cf6efe3a98
+643,2007.09082v1-Figure3-1,0,What is the purpose of the graph? What does it show?,3a13d5463541d2c2_856x346,c78e3d0a0b3b
+644,2007.09082v1-Figure3-1,1,What are the key takeaways from the graph?,3a13d5463541d2c2_856x346,0d750382ec52
+645,2007.09082v1-Figure3-1,2,What are some of the limitations of the graph?,3a13d5463541d2c2_856x346,99185ca29f4e
+646,2007.09082v1-Figure3-1,3,What are some of the implications of the graph?,3a13d5463541d2c2_856x346,77b24bebc9f9
+647,1807.04067v1-Figure8-1,0,What is the significance of the graph in the context of the paper?,f3b6b468687eb9a9_329x219,5791e9ffafef
+648,1807.04067v1-Figure8-1,1,What are the key takeaways from the graph?,f3b6b468687eb9a9_329x219,5e365e61025e
+649,1807.04067v1-Figure8-1,2,What are the implications of the graph for future research in this area?,f3b6b468687eb9a9_329x219,13ae20305634
+650,1404.0812v1-Figure9-1,0,What is the significance of the x-axis and y-axis in this graph?,d801894ffd22682f_700x335,0c9991927475
+651,1404.0812v1-Figure9-1,1,What can be concluded from the graph?,d801894ffd22682f_700x335,4633cb43c5d2
+652,1404.0812v1-Figure9-1,2,What are the limitations of this graph?,d801894ffd22682f_700x335,93bea0dcefe1
+653,1404.0812v1-Figure9-1,3,What are the implications of this graph for future research?,d801894ffd22682f_700x335,4621f7107648
+654,1110.2230v1-Figure1-1,0,What is the significance of the state-symbol plot in Figure 1?,d5d7be714549e44e_706x414,0dbbfc95442e
+655,1110.2230v1-Figure1-1,1,What are the different types of simulation techniques used in the machines in Figure 1?,d5d7be714549e44e_706x414,50855e3d13ac
+656,1110.2230v1-Figure1-1,2,What are some of the key takeaways from Figure 1?,d5d7be714549e44e_706x414,bd7e6e951290
+657,1901.08627v1-Figure6-1,0,What is the significance of the graph's title?,9c46b3b0fb9b519d_671x144,db99e27b5be3
+658,1901.08627v1-Figure6-1,1,What is the significance of the x-axis and y-axis labels?,9c46b3b0fb9b519d_671x144,4c6188e671ac
+659,1901.08627v1-Figure6-1,2,What are the key takeaways from the graph?,9c46b3b0fb9b519d_671x144,c4599e118b4c
+660,1901.08627v1-Figure6-1,3,What are the implications of the graph's findings?,9c46b3b0fb9b519d_671x144,60b8e9ed09a8
+661,1810.03742v1-Figure10-1,0,"What does the graph show about the variation of the backbone fraction with the clue density of random ensembles of a hundred 9 × 9, 16 × 16 and 25×25 puzzles?",13bcd77beccb35f8_457x433,093b0c7c3ffb
+662,1810.03742v1-Figure10-1,1,What does the inset of the graph show?,13bcd77beccb35f8_457x433,dd05257c3d95
+663,1810.03742v1-Figure10-1,2,What does the graph suggest about the relationship between the backbone fraction and the clue density of Sudoku puzzles?,13bcd77beccb35f8_457x433,8217caf0a980
+664,2008.10931v2-Figure4-1,0,What is the purpose of the graph?,5c7e73a1b9969aee_475x475,240b1a7eae89
+665,2008.10931v2-Figure4-1,1,What are the key takeaways from the graph?,5c7e73a1b9969aee_475x475,5c7e4d4e2083
+666,2008.10931v2-Figure4-1,2,How does the graph help students understand the concept of numerical diffusion?,5c7e73a1b9969aee_475x475,b0e110d8c822
+667,1301.4862v1-Figure2-1,0,What is the goal of the learning process depicted in the graph?,77a682f452c804f7_720x231,fcc75bd710cc
+668,1301.4862v1-Figure2-1,1,What is the significance of the time axis in the graph?,77a682f452c804f7_720x231,5fd56c47ed0c
+669,1301.4862v1-Figure2-1,2,What is the significance of the different colors in the graph?,77a682f452c804f7_720x231,4b38f77e0e80
+670,1404.7472v1-Figure3.5-1,0,What is the main purpose of the graph?,5c2f21ea3ef2e781_623x1104,dcb763260064
+671,1404.7472v1-Figure3.5-1,1,What are the key takeaways from the graph?,5c2f21ea3ef2e781_623x1104,c2370159ba77
+672,1404.7472v1-Figure3.5-1,2,What are the implications of the results shown in the graph?,5c2f21ea3ef2e781_623x1104,b3169209aae4
+673,2007.11446v1-Figure6-1,0,What is the main takeaway from the graph?,c54535c9be88711f_985x1197,6f12f259d868
+674,2007.11446v1-Figure6-1,1,What does the graph show about the effect of noise on the performance of the different algorithms?,c54535c9be88711f_985x1197,aa55a3f2bbb9
+675,2007.11446v1-Figure6-1,2,What is the significance of the purity p in the context of this graph?,c54535c9be88711f_985x1197,33c584bbca5e
+676,1910.11334v3-Figure7-1,0,What is the purpose of the graph?,4faab28d8c7ce070_449x298,8e95d50c58b1
+677,1910.11334v3-Figure7-1,1,What are the key takeaways from the graph?,4faab28d8c7ce070_449x298,15db1664f153
+678,1910.11334v3-Figure7-1,2,What are the implications of the results shown in the graph?,4faab28d8c7ce070_449x298,8e6e578a2483
+679,1802.03830v1-Figure3-1,0,What does the graph show about the performance of stochastic algorithms with various minibatch sizes?,9780fb5f6afce581_958x366,779ffdce8566
+680,1802.03830v1-Figure3-1,1,What is the difference between the left and right plots?,9780fb5f6afce581_958x366,69a8ccb0997a
+681,1802.03830v1-Figure3-1,2,What is the significance of the Local and Centralized lines in the graph?,9780fb5f6afce581_958x366,b602074c7169
+682,1802.03830v1-Figure3-1,3,What are the implications of the results shown in the graph?,9780fb5f6afce581_958x366,116f0d05a7a2
+683,1711.10563v2-Figure4-1,0,What is the purpose of the graph?,8e179a04c38e5dc8_811x230,e78b1d0a2d93
+684,1711.10563v2-Figure4-1,1,What are the different methods being compared in the graph?,8e179a04c38e5dc8_811x230,029a2026eaa0
+685,1711.10563v2-Figure4-1,2,What are the key takeaways from the graph?,8e179a04c38e5dc8_811x230,8340f96e6bb3
+686,1906.03168v2-Figure4-1,0,What does the graph show in terms of the relationship between the depth of the tree and the mtry parameter?,e6949b16aa087619_595x391,8330b1031790
+687,1906.03168v2-Figure4-1,1,What does the graph suggest about the possibility of over-fitting?,e6949b16aa087619_595x391,b8f007a768dd
+688,1906.03168v2-Figure4-1,2,What is the overall conclusion that can be drawn from the graph?,e6949b16aa087619_595x391,3d5ab46860df

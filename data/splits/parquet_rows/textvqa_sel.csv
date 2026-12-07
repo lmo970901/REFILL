@@ -1,0 +1,161 @@
+row,docId,question,image_rgb_md5,answers_md5
+0,45d5b667851bf3d4,what sort of shop is it?,ef3d59686e0ad96d_1024x768,428eecbb9db2
+1,45d5b667851bf3d4,what holiday does this store sale fireworks for?,ef3d59686e0ad96d_1024x768,9d689ab04883
+2,1f3374e1854b31ac,which books are dover books?,b63199e2e54f0459_768x1024,4a6337d8ce3d
+3,1f3374e1854b31ac,what is written on the sign at the top?,b63199e2e54f0459_768x1024,b79af94e5add
+4,5c1106691abc9518,what kind of wash is available?,8cea9037dbad562e_1024x768,3cd567534abb
+5,5c1106691abc9518,how much does it cost to wash your car here?,8cea9037dbad562e_1024x768,29c1a78103aa
+6,8ff45a7751923320,what is the value of this coin?,d9c393a312fd50f8_1024x1024,d967dacf6930
+7,8ff45a7751923320,what are the dates?,d9c393a312fd50f8_1024x1024,3733afa71c77
+8,3cabd5faa931f343,what is the brand of the fragrance on the left?,ca6053023e405ae9_1024x768,435b7b26debf
+9,3cabd5faa931f343,on the bottom bottle what does the label say?,ca6053023e405ae9_1024x768,8d788b6c1e5a
+10,a52161d6eee94830,"what does it tell you to put to paper, on the mug?",08efeaf08fc515d4_685x1024,6307a3c6ff6a
+11,a52161d6eee94830,what's the website?,08efeaf08fc515d4_685x1024,c16dbda1865d
+12,93b8aabad14ad618,what candy bar is in the door of the fridge?,39fad31f37b238aa_1024x768,303d58a68f67
+13,93b8aabad14ad618,what brand of soda is on the bottom shelf on the left side?,39fad31f37b238aa_1024x768,4e481396d5db
+14,7eda0441fb16ed78,what does it say on the monitor?,5f4c735e6fc9e8d9_1024x768,a114cb18a032
+15,7eda0441fb16ed78,what brand is the computer?,5f4c735e6fc9e8d9_1024x768,175bcc41303e
+16,1d4a0f82dae4d4da,what brand radio is this?,4b9244eedae9afdd_1024x768,acff18fd71cd
+17,1d4a0f82dae4d4da,what time is it according to this radio?,4b9244eedae9afdd_1024x768,14e064227cc1
+18,1092c1c869e413b4,what brand name is listed on the battery?,03256c5f59a7f104_1024x680,7ab3f18fdbef
+19,1092c1c869e413b4,what brand is shown on the piece of equipment at the bottom?,03256c5f59a7f104_1024x680,82d819ce870d
+20,7f232be04142ac81,what board do you get for free?,8c4f8ec899cc85f6_1024x765,76e2c08574d7
+21,7f232be04142ac81,which brand is being shown?,8c4f8ec899cc85f6_1024x765,5c3b2a8841ad
+22,b25efd82bcaf3be5,what is the article in this magazine about?,d9a703e6812c8216_771x1024,f7dfbff98709
+23,b25efd82bcaf3be5,what is the promise?,d9a703e6812c8216_771x1024,273beb724040
+24,decc68cb92878ee1,what was the artist tired of fighting for?,5c421097ef974cdc_807x1024,75cc2bca7e7f
+25,decc68cb92878ee1,when was this drawn?,5c421097ef974cdc_807x1024,2b46eeb771bc
+26,2a00cd44e41a590e,what is the brand of golf clubs?,f15faa783525aa30_682x1024,fd64e5bd7db6
+27,2a00cd44e41a590e,what kind of hat is the man wearing?,f15faa783525aa30_682x1024,b64bfe6a65dd
+28,ea43052275fb10ff,why won;t the door open?,c5836a2850e167fb_1024x765,85628cbb3b54
+29,ea43052275fb10ff,what should they open on the top left?,c5836a2850e167fb_1024x765,3821d9ddfcc8
+30,d85af6144fc80f43,which bin is for organics?,6b4abcfd0fe6665e_1024x768,c80dc912aee7
+31,d85af6144fc80f43,which bin is for non-organics?,6b4abcfd0fe6665e_1024x768,5d1582218bcd
+32,dcda5e4f315f61eb,what is printed on the beam about 1 ton?,9a50e8f183111195_1024x768,dc8343de3a66
+33,dcda5e4f315f61eb,is shelf 6-d4 here?,9a50e8f183111195_1024x768,caca8083b57c
+34,842dc0509daf1b51,what is the name of the company?,ed9c231e9a768350_1024x683,bd8ac25070a7
+35,842dc0509daf1b51,what athletic brand is on the black shirt of the man in the center?,ed9c231e9a768350_1024x683,f8c581958302
+36,c06af499315e4b07,what city is dawson's in?,bbd93c732b830687_1024x636,b3f98e139e86
+37,c06af499315e4b07,what is the name of this business?,bbd93c732b830687_1024x636,c1f89409dba4
+38,c5073f0e08d2f926,what is the license plate number of this vehicle?,f309154adc86fe37_1024x989,b524b5d3a951
+39,c5073f0e08d2f926,which company operates this van?,f309154adc86fe37_1024x989,54b6c7e7b900
+40,c2b41eda50d53424,how many times shall we think?,0739b426e81bb4c4_1024x768,f7f2013a90e6
+41,c2b41eda50d53424,what number is this laptop?,0739b426e81bb4c4_1024x768,c6cf985940db
+42,c3e59f3c4c59ed09,is this a nonstop service?,c69084096ee835f5_681x1024,8f16179c34fa
+43,c3e59f3c4c59ed09,where does this service?,c69084096ee835f5_681x1024,3a68b6feb254
+44,eb38600d8a5ade9a,what is the website that host this photo?,98d6f3d078982090_768x952,1d2f841d0042
+45,eb38600d8a5ade9a,what is the website on the bottom right?,98d6f3d078982090_768x952,d3ae5ed424ca
+46,9c5e52b920bb81e2,which brewing company makes this beer?,808a83f4f480ea19_683x1024,cf83d93dfefb
+47,9c5e52b920bb81e2,what is this beer called?,808a83f4f480ea19_683x1024,d1a4c7d4a889
+48,22907eebf26f3304,how many kinds of people does the desk mention?,186c77fb6e256a49_1024x768,7580001390f6
+49,22907eebf26f3304,three kinds of what?,186c77fb6e256a49_1024x768,793c613592dc
+50,f614e73458e4827c,what does the coin say?,a3ac72dcc90c416d_689x1024,930b9c72a03d
+51,f614e73458e4827c,what name is on the clock?,a3ac72dcc90c416d_689x1024,8ef988692b6c
+52,9ac0d24d22f19e07,what number is the player?,097b90afc5be9375_822x1024,75af54bfbd12
+53,9ac0d24d22f19e07,what animal is written above the jersey number?,097b90afc5be9375_822x1024,7a729a2d8e7c
+54,a20e5f23d0557a47,what is the carton holding?,e468d17a58ca3efd_1024x608,e24d208d7b46
+55,a20e5f23d0557a47,how many items are in each of the two boxes on the left?,e468d17a58ca3efd_1024x608,31ea3b400d3c
+56,93455e24049a52b4,what color the tied ribbon?,9139b9a49e50b77e_1024x749,939ab39d29d7
+57,93455e24049a52b4,what kind of chocolatr?,9139b9a49e50b77e_1024x749,2f8e66b67e1e
+58,122f9b4a74a0c398,what year were these pictures taken?,befe063511750752_1024x905,e6dda7aeafea
+59,122f9b4a74a0c398,what is the caption on the bottom left?,befe063511750752_1024x905,0eb158da7057
+60,367e271ed9fc8b87,who is the maker of this wine?,b606ce0c887a2105_768x1024,71493b24c5ea
+61,367e271ed9fc8b87,what year is on the bottle?,b606ce0c887a2105_768x1024,580ef07f46a4
+62,c74791981d5340bb,what is in the can?,80e73baa89f1c87e_1024x768,92d1517f1e89
+63,c74791981d5340bb,what store can you buy this from displayed on the top of the can?,80e73baa89f1c87e_1024x768,bdc0445e18ab
+64,11c07147c48757b5,what brand of watch is this?,4f76782e035c27df_1024x848,c61b54eed9f6
+65,11c07147c48757b5,what is the woman's name printed on the box?,4f76782e035c27df_1024x848,cf411ac9071c
+66,c9271675f8fd3b88,what is the book with the gray cover ?,995e9c9a0d8a2380_1024x1024,12c45d24fac5
+67,c9271675f8fd3b88,who wrote the book with the gray cover?,995e9c9a0d8a2380_1024x1024,b3e174a3e086
+68,29d786c10f5ce62a,what does canada love?,a0b0c806d38dc7cf_1024x768,d86c8b2c39ca
+69,29d786c10f5ce62a,what country is mentioned here?,a0b0c806d38dc7cf_1024x768,f394b5fdd776
+70,09522325600eae87,what's the name of this drink?,323626bd12d6cf39_768x1024,c5a0ca51652f
+71,09522325600eae87,is this a porter type drink?,323626bd12d6cf39_768x1024,df2f460034ed
+72,8e767faa989e366d,what is the name of the beer?,0182d20d46e7268d_1024x1024,a861fc1f000c
+73,8e767faa989e366d,what type of beverage is this/?,0182d20d46e7268d_1024x1024,95266cab009d
+74,187a0ffb7d461f8c,what is the brand of beer printed on the glass?,1d07a89d02ae6371_683x1024,6ba3cb9270be
+75,187a0ffb7d461f8c,what are the 3 green letters in the background?,1d07a89d02ae6371_683x1024,5f305df4d71f
+76,2db1b4e8115e36ee,who is the author?,c6b744d3e8b1dacb_768x1024,f3d52dd6d6a8
+77,2db1b4e8115e36ee,what is the title?,c6b744d3e8b1dacb_768x1024,67286e3d4ce6
+78,8b885fdb609fda16,what number is on the girl's black shorts?,688c0261977d307b_1024x680,06eea57332fd
+79,8b885fdb609fda16,what's the number shown on the shorts?,688c0261977d307b_1024x680,06eea57332fd
+80,ccb8540a7d0d9243,what year is on the mans collar?,70a430a103e08dc4_1024x768,5a2039f6f48e
+81,ccb8540a7d0d9243,what title do these beauty queens possess?,70a430a103e08dc4_1024x768,7361ab3ce117
+82,1b298b41ad5113a0,what brand of computer is that?,346e47889982173c_1024x768,104bb0d7fc2c
+83,1b298b41ad5113a0,what time is on the computer?,346e47889982173c_1024x768,a5e1ff6ac42d
+84,3b3ada7d1c90eb0c,what percentage is the chocolate?,5adbf4ea53326374_1024x685,b547e0bce31b
+85,3b3ada7d1c90eb0c,what does the purple text on the right say?,5adbf4ea53326374_1024x685,165a17f3d634
+86,ce19e0a4099817af,what is served at this place?,65c2262cdbf59593_1024x768,0fb40d04ac92
+87,ce19e0a4099817af,what is the name of the ice cream place?,65c2262cdbf59593_1024x768,3f73ce078ea4
+88,2f39a8f0171a2e82,what is the name of the shop?,72f09fe029692922_1024x768,c9e6eea7c355
+89,2f39a8f0171a2e82,what food is sold to the left of the shop?,72f09fe029692922_1024x768,a74827b82fb4
+90,dcc75bc47d863707,what year is the mercury on the sign?,66e8758cab3deb3e_1024x768,1d4e1248142f
+91,dcc75bc47d863707,where should you live life?,66e8758cab3deb3e_1024x768,abab07583aad
+92,dc2ea493b38c8751,what road is to the right?,bb7661fd3e10a6ab_1024x768,4035ea962fcc
+93,dc2ea493b38c8751,what number is on the sign?,bb7661fd3e10a6ab_1024x768,9451fc36259b
+94,9ef00d499b0ed0b1,who does the lighting?,3253c9ce8807e259_1024x574,755f67d05ae5
+95,9ef00d499b0ed0b1,what is name return in the board?,3253c9ce8807e259_1024x574,ab3ab67b76e2
+96,bf06f8dda2f6f1d6,what is the word in white letters with a blue background?,5d0bb8b9de1bfcec_1024x768,68ac79483457
+97,bf06f8dda2f6f1d6,what is printed on the cup?,5d0bb8b9de1bfcec_1024x768,e309d6a61ce2
+98,b917faf5923773c8,what are we taking for the profile?,640cca9b12b3286f_1024x768,42a0c64c7e77
+99,b917faf5923773c8,why are we taking a picture?,640cca9b12b3286f_1024x768,1993ec273913
+100,47429bfe6ba544db,what team plays at this stadium?,e49af3ca4df24ad4_1024x768,17dd919b8c12
+101,47429bfe6ba544db,what company is on the left side of the screen?,e49af3ca4df24ad4_1024x768,05fe66c42eae
+102,f6c612d3cfa76fe2,what team name is on the front of the jerseys?,c7f355fbd0bd55e4_1024x687,90f7ba4aa06e
+103,f6c612d3cfa76fe2,what is the team name?,c7f355fbd0bd55e4_1024x687,7b5f9138dcc3
+104,5d8933749b1009fb,what company is listed on the tape on the wall?,a2ba25bb4267f319_1024x768,deb8d9c55f24
+105,5d8933749b1009fb,what brand of wipes is on the shelf?,a2ba25bb4267f319_1024x768,d91700baa893
+106,0b9d91fc5fe41d40,what city is in the photo?,4bd142834ec7a011_683x1024,bfd1673d42e8
+107,0b9d91fc5fe41d40,what year was this taken?,4bd142834ec7a011_683x1024,37cccfcce101
+108,46715680cd7dd1b9,what word appears on this item?,a6ca4e1990d4870c_1024x586,30b1cd78fcec
+109,46715680cd7dd1b9,what word is shown on the top of the left most screen?,a6ca4e1990d4870c_1024x586,30b1cd78fcec
+110,021e7031adf5cb7e,what is the year printed on the bus?,d555a480dda139e5_1024x685,49cd0d5b75b4
+111,021e7031adf5cb7e,what city name is mentioned on the bus?,d555a480dda139e5_1024x685,c1e44077e9ac
+112,2e45acd379e82164,how many watts for this powersupply?,555586c28ab57425_1024x768,33383eb519b8
+113,2e45acd379e82164,what is in the box?,555586c28ab57425_1024x768,4edf661b64ed
+114,63c6cd6379057819,who painted this?,866d633b5fc0be8b_1024x705,65ab23eca31e
+115,63c6cd6379057819,what year was this painting commissioned?,866d633b5fc0be8b_1024x705,928cf102ef78
+116,164728075a91affa,what is the name of this drink?,65919f47881a2ca0_1024x765,7a60466b62f1
+117,164728075a91affa,what brand is on the bottle?,65919f47881a2ca0_1024x765,a0afa45916e0
+118,0270a45dfa731b43,what company owns this bus?,a3cf7de1216da00a_1024x683,ceb2557f6f63
+119,0270a45dfa731b43,what is the bus number?,a3cf7de1216da00a_1024x683,ddec419729b0
+120,8b18730da2ae509d,"does the machine measure attack, ratio, and meter?",a8b9d25163a93b41_1024x1024,b74ce60956de
+121,8b18730da2ae509d,what is the gauge pointing to?,a8b9d25163a93b41_1024x1024,4baf000bbbef
+122,378ca6a768c18c8c,which symbol is on the tail of the plane?,db6ae44f4ccd4b12_1024x663,2561c72c47a8
+123,378ca6a768c18c8c,what letter come before the m on the front of the plane?,db6ae44f4ccd4b12_1024x663,f2c7e0bf5061
+124,36ab0ae0998bfd7b,what brand of notebook?,e06d87da13e44ad1_1024x683,6426f166af5e
+125,36ab0ae0998bfd7b,what brand is this?,e06d87da13e44ad1_1024x683,9d916665145b
+126,361d2922d59fc58c,what kind of soul is mention on the bike?,b8617c04c01adc9b_1024x768,fd0c7ea3b845
+127,361d2922d59fc58c,does rubber soul make bike frames?,b8617c04c01adc9b_1024x768,8f16179c34fa
+128,7691cf949d4ab899,what time is it on the clock?,4eef2b809aa8e905_1024x683,61a254013a51
+129,7691cf949d4ab899,what roman numeral is opposite of the current hour?,4eef2b809aa8e905_1024x683,ccd348e0f4fa
+130,5efaf23125629964,what are the numbers on their bibs?,29d076f8a1a0f7ec_1024x685,ae37122a5203
+131,5efaf23125629964,what is the name of the marathon?,29d076f8a1a0f7ec_1024x685,b3664fd6c9ba
+132,2ca5a3c2f2b6526d,what is the date of the stamps?,b8c64df25348778b_1024x562,1c294682b21b
+133,2ca5a3c2f2b6526d,what year is on the envelope?,b8c64df25348778b_1024x562,75d596594890
+134,192b2b724c91a183,what letters are in the bottom right corner?,bd3dc53cef943bd4_1024x687,b0d0eaeddbf9
+135,192b2b724c91a183,are those the letters l m in the lower right corner?,bd3dc53cef943bd4_1024x687,e467f0c64e5e
+136,62b8d0cad97f0897,what is the highest volume written on the blender?,84a1281120685dcc_768x1024,a057308323a0
+137,62b8d0cad97f0897,what brand is it?,84a1281120685dcc_768x1024,aa6c79594800
+138,5918ab1cdea54f23,what is the brand of the watch in the middle?,c2ee35f79e0688b7_1024x682,fffea2c438d9
+139,5918ab1cdea54f23,what number is on the top of the middle watch?,c2ee35f79e0688b7_1024x682,7ace67269ebb
+140,3607ca92692e8706,what does the sign below the stop one mean?,cb1d184c9939df72_1024x768,7fbfe050581b
+141,3607ca92692e8706,what is on the red sign?,cb1d184c9939df72_1024x768,5b8db03e83c0
+142,0368d827bcab27d1,what hotel sponsors this field?,7455c31825cd5e76_1024x768,1153dc1bfe25
+143,0368d827bcab27d1,what number is the man in the front?,7455c31825cd5e76_1024x768,c088d920bf04
+144,6e42b7b3f9c17082,what was this person looking for?,a17af6c1b7ac4d51_1024x1024,6b3d6d587fbc
+145,6e42b7b3f9c17082,what is styped in the search bar?,a17af6c1b7ac4d51_1024x1024,69be56fdc562
+146,f37e70c5519847c3,what is the last word on this poster?,dd7c8b0faafc2362_768x1024,a9d6307133b2
+147,f37e70c5519847c3,what is the top line saying?,dd7c8b0faafc2362_768x1024,8e8dfdbeb611
+148,b9f2e770ca7d94d9,what is the number?,366cb3bf88429b1a_1024x732,b1e72892082d
+149,b9f2e770ca7d94d9,what color is the bike?,366cb3bf88429b1a_1024x732,c66b733ad61b
+150,181f00d3ee2b2076,what is the time?,cce991e1c4939037_1024x729,e31d7b65c8c1
+151,181f00d3ee2b2076,what brand of watch is that?,cce991e1c4939037_1024x729,69f779c7c2e5
+152,fadf7ca2cc49d232,how much does the coin weight?,47b2093a652b2d2c_1024x678,ab1164e34430
+153,fadf7ca2cc49d232,now coin using or not?,47b2093a652b2d2c_1024x678,efbf8efc5522
+154,c3a62d664dd65a7f,who wrote this book?,9206006a605a4b00_593x1024,620855f22680
+155,c3a62d664dd65a7f,what is the title of the book?,9206006a605a4b00_593x1024,d5e5ce7b1275
+156,9e1d1e8f0f3ebae8,what's the quantity?,3425f648ec794c1b_1024x768,023444f27ed8
+157,9e1d1e8f0f3ebae8,what is the manufacturer of these bullets?,3425f648ec794c1b_1024x768,524f5458aa0f
+158,eb92d60d390619f1,how far did the two characters run?,af7e8abb31c5c257_1024x768,cdc3c174de85
+159,eb92d60d390619f1,"look at us, we're what?",af7e8abb31c5c257_1024x768,f860a6865399

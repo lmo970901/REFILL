@@ -1,0 +1,681 @@
+task,doc,turn,question
+SciGraphQA,1908.04040v9-Figure4-1,0,What does the graph in Figure 4 represent?
+SciGraphQA,1908.04040v9-Figure4-1,1,What is the significance of the green circle in the graph?
+SciGraphQA,1908.04040v9-Figure4-1,2,What does the graph tell us about the relationship between δ and the radius of near-optimal feasibility?
+SciGraphQA,1703.08636v1-Figure5-1,0,What are the main features of the graph in Figure 5?
+SciGraphQA,1703.08636v1-Figure5-1,1,What does the graph illustrate about the relationship between the expected utility and the number of signals?
+SciGraphQA,1703.08636v1-Figure5-1,2,What are the implications of the graph for the design of information structures?
+SciGraphQA,2010.11305v2-Figure9-1,0,What is the difference between the two graphs in Figure 9?
+SciGraphQA,2010.11305v2-Figure9-1,1,What does the graph show about the performance of the GPU cache implementation?
+SciGraphQA,2010.11305v2-Figure9-1,2,What are the implications of the results shown in the graph?
+SciGraphQA,2002.12330v2-Figure3-1,0,What does the graph show about the evolution of population diversity in GGA-Discrete and GGA-Order?
+SciGraphQA,2002.12330v2-Figure3-1,1,How does the graph compare the diversity of GGA-Discrete and CHC-Discrete?
+SciGraphQA,2002.12330v2-Figure3-1,2,What does the graph suggest about the performance of GGA-Discrete and GGA-Order?
+SciGraphQA,2006.03372v1-Figure8-1,0,The graph shows the runtime of the algorithms on the Pokec dataset with h = 2 and h = 3. What can be said about the performance of the algorithms?
+SciGraphQA,2006.03372v1-Figure8-1,1,What are the key takeaways from the graph?
+SciGraphQA,2006.03372v1-Figure8-1,2,Are there any other interesting aspects of the graph that you would like to highlight?
+SciGraphQA,2009.07578v1-Figure2-1,0,What does the graph show?
+SciGraphQA,2009.07578v1-Figure2-1,1,What can be inferred from the graph?
+SciGraphQA,2009.07578v1-Figure2-1,2,What are some of the limitations of the graph?
+SciGraphQA,2009.07578v1-Figure2-1,3,What are some of the potential uses of the graph?
+SciGraphQA,1903.08857v3-Figure12-1,0,What is the purpose of the graph in Figure 12?
+SciGraphQA,1903.08857v3-Figure12-1,1,What are the main takeaways from the graph?
+SciGraphQA,1903.08857v3-Figure12-1,2,What are some of the limitations of the graph?
+SciGraphQA,1903.08857v3-Figure12-1,3,What are some of the implications of the graph?
+SciGraphQA,1812.08076v2-Figure4-1,0,The graph shows the relationship between task split ratio and processing density. What does the x-axis represent?
+SciGraphQA,1812.08076v2-Figure4-1,1,What does the y-axis represent?
+SciGraphQA,1812.08076v2-Figure4-1,2,What are the different lines on the graph?
+SciGraphQA,1812.08076v2-Figure4-1,3,What can be inferred from the graph?
+SciGraphQA,1111.5046v3-Figure2-1,0,What is the main message of the graph?
+SciGraphQA,1111.5046v3-Figure2-1,1,What are the key takeaways from the graph?
+SciGraphQA,1111.5046v3-Figure2-1,2,How does the graph compare the performance of the Q-SPRT and RLT-SPRT algorithms?
+SciGraphQA,1111.5046v3-Figure2-1,3,What are the implications of the graph for the design of distributed detection systems?
+SciGraphQA,1610.06602v3-Figure2-1,0,What do the two graphs in the figure show?
+SciGraphQA,1610.06602v3-Figure2-1,1,What does the first graph show about the relationship between accuracy and the number of allowed substitutions?
+SciGraphQA,1610.06602v3-Figure2-1,2,What does the second graph show about the relationship between the number of substitutions made and the percentage of tokens modified?
+SciGraphQA,1610.06602v3-Figure2-1,3,What does the second graph show about the convergence of the models?
+SciGraphQA,2007.15176v2-Figure6-1,0,The graph shows the results of a hyper-parameter analysis on a model that uses pseudo-weak labels. What are the two parameters that are being analyzed?
+SciGraphQA,2007.15176v2-Figure6-1,1,What does the graph show about the relationship between these two parameters and the model's performance?
+SciGraphQA,2007.15176v2-Figure6-1,2,What does this graph tell us about the importance of the alignment process?
+SciGraphQA,1902.00294v2-Figure3-1,0,What is the purpose of the graph?
+SciGraphQA,1902.00294v2-Figure3-1,1,What are the key takeaways from the graph?
+SciGraphQA,1902.00294v2-Figure3-1,2,What are the limitations of the graph?
+SciGraphQA,1902.00294v2-Figure3-1,3,What are the implications of the graph?
+SciGraphQA,1803.07813v2-Figure4-1,0,What is the purpose of the graph?
+SciGraphQA,1803.07813v2-Figure4-1,1,What are the key findings of the graph?
+SciGraphQA,1803.07813v2-Figure4-1,2,What are some limitations of the graph?
+SciGraphQA,1208.2451v1-Figure5-1,0,What does the graph show about the stability of CALU PRRP?
+SciGraphQA,1208.2451v1-Figure5-1,1,What are the implications of the graph's findings for the use of CALU PRRP in practice?
+SciGraphQA,1208.2451v1-Figure5-1,2,What are the implications of the graph's findings for the use of CALU PRRP with different types of matrices?
+SciGraphQA,2006.09205v3-Figure13-1,0,What is the main point of this graph?
+SciGraphQA,2006.09205v3-Figure13-1,1,What are the different methods that are being compared in this graph?
+SciGraphQA,2006.09205v3-Figure13-1,2,What does the horizontal axis of the graph represent?
+SciGraphQA,2006.09205v3-Figure13-1,3,What does the vertical axis of the graph represent?
+SciGraphQA,1007.0328v1-Figure7.16-1,0,What is the significance of the NSD cumulative frequency plot?
+SciGraphQA,1007.0328v1-Figure7.16-1,1,What is the significance of the perfect reproducibility line in figure 7.17?
+SciGraphQA,1007.0328v1-Figure7.16-1,2,What are the implications of the NSD cumulative frequency plot and the perfect reproducibility line for the reproducibility of the experiments?
+SciGraphQA,1309.7084v1-Figure4-1,0,What is the purpose of this image?
+SciGraphQA,1309.7084v1-Figure4-1,1,What are the key features of this image?
+SciGraphQA,1309.7084v1-Figure4-1,2,What is the significance of this image?
+SciGraphQA,1602.00193v2-Figure7-1,0,What does the graph show about the life time of pages in WM?
+SciGraphQA,1602.00193v2-Figure7-1,1,What are the implications of the graph for the study of page diffusion in WM?
+SciGraphQA,1602.00193v2-Figure7-1,2,What are some of the limitations of the graph?
+SciGraphQA,1602.00193v2-Figure7-1,3,What are some of the potential applications of the graph?
+SciGraphQA,2007.01519v1-Figure4-1,0,What is the main takeaway from the graph?
+SciGraphQA,2007.01519v1-Figure4-1,1,What is the significance of the x-axis and y-axis in the graph?
+SciGraphQA,2007.01519v1-Figure4-1,2,What are the different colors in the graph representing?
+SciGraphQA,2006.10680v1-Figure1-1,0,What is the purpose of the graph?
+SciGraphQA,2006.10680v1-Figure1-1,1,What are the x and y axes of the graph?
+SciGraphQA,2006.10680v1-Figure1-1,2,What are the different colors in the graph represent?
+SciGraphQA,2006.10680v1-Figure1-1,3,What are the key takeaways from the graph?
+SciGraphQA,2005.12989v2-Figure2-1,0,What is the purpose of the graph?
+SciGraphQA,2005.12989v2-Figure2-1,1,What are the key takeaways from the graph?
+SciGraphQA,2005.12989v2-Figure2-1,2,What are the limitations of the graph?
+SciGraphQA,2005.12989v2-Figure2-1,3,How could the graph be improved?
+SciGraphQA,1908.03067v1-Figure4-1,0,What is the main purpose of the graph?
+SciGraphQA,1908.03067v1-Figure4-1,1,What are the key takeaways from the graph?
+SciGraphQA,1908.03067v1-Figure4-1,2,What are some of the limitations of the graph?
+SciGraphQA,1908.03067v1-Figure4-1,3,What are some of the implications of the graph?
+SciGraphQA,1803.00439v1-Figure4-1,0,What is the purpose of the graph in Figure 4?
+SciGraphQA,1803.00439v1-Figure4-1,1,What does the graph show about the relationship between the original power system and the reduced system?
+SciGraphQA,1803.00439v1-Figure4-1,2,What are some possible topics of future research related to this graph?
+SciGraphQA,1406.0032v1-Figure2-1,0,What is the purpose of the graph?
+SciGraphQA,1406.0032v1-Figure2-1,1,What does the graph show about the performance of the eight sentiment methods?
+SciGraphQA,1406.0032v1-Figure2-1,2,What are some of the limitations of the graph?
+SciGraphQA,1406.0032v1-Figure2-1,3,What are some of the potential uses of the graph?
+SciGraphQA,1812.10541v1-Figure9-1,0,What is the purpose of the graph?
+SciGraphQA,1812.10541v1-Figure9-1,1,What are the key features of the graph?
+SciGraphQA,1812.10541v1-Figure9-1,2,What are the implications of the graph?
+SciGraphQA,1411.0416v2-Figure15-1,0,What is the relationship between the x-axis and the y-axis in this graph?
+SciGraphQA,1411.0416v2-Figure15-1,1,What does the graph show?
+SciGraphQA,1411.0416v2-Figure15-1,2,What does this graph tell us about the relationship between seasonality and the endemic mean?
+SciGraphQA,1411.0416v2-Figure15-1,3,What are the implications of this graph for public health?
+SciGraphQA,1710.02271v3-Figure6-1,0,What is the main purpose of the graph?
+SciGraphQA,1710.02271v3-Figure6-1,1,What are the key takeaways from the graph?
+SciGraphQA,1710.02271v3-Figure6-1,2,What are some of the limitations of the graph?
+SciGraphQA,2010.11594v1-Figure3-1,0,What does the graph show about the performance of the model trained with different pseudo ground truth on the THUMOS14 testing set?
+SciGraphQA,2010.11594v1-Figure3-1,1,What does the graph show about the performance of the model trained with different pseudo ground truth at different refinement iterations?
+SciGraphQA,2010.11594v1-Figure3-1,2,What does the graph show about the performance of the model trained with different pseudo ground truth on the THUMOS14 testing set compared to the upper bound?
+SciGraphQA,1702.05031v1-Figure10-1,0,What is the purpose of the graph?
+SciGraphQA,1702.05031v1-Figure10-1,1,What is the x-axis of the graph?
+SciGraphQA,1702.05031v1-Figure10-1,2,What is the y-axis of the graph?
+SciGraphQA,1702.05031v1-Figure10-1,3,What are the main takeaways from the graph?
+SciGraphQA,1701.00365v2-Figure10-1,0,What does the graph show about the probability of users completing their channel estimation before a given duration TE?
+SciGraphQA,1701.00365v2-Figure10-1,1,What does the graph show about the upper bound for the probability of convergence?
+SciGraphQA,1701.00365v2-Figure10-1,2,What are some of the limitations of the graph?
+SciGraphQA,1909.08416v1-Figure4-1,0,What is the main focus of the graph?
+SciGraphQA,1909.08416v1-Figure4-1,1,What are the different variables represented in the graph?
+SciGraphQA,1909.08416v1-Figure4-1,2,What are the key takeaways from the graph?
+SciGraphQA,1909.08416v1-Figure4-1,3,What are some of the limitations of the graph?
+SciGraphQA,1906.12278v3-Figure9-1,0,What does the graph show about the relationship between average PAoI and the arrival rate of queue 1?
+SciGraphQA,1906.12278v3-Figure9-1,1,What are some of the other key takeaways from the graph?
+SciGraphQA,1906.12278v3-Figure9-1,2,What are some of the limitations of the graph?
+SciGraphQA,1901.10352v1-Figure3-1,0,What is the purpose of the graph?
+SciGraphQA,1901.10352v1-Figure3-1,1,What are the key takeaways from the graph?
+SciGraphQA,1901.10352v1-Figure3-1,2,How can the graph be used to improve the design of rotor blades?
+SciGraphQA,1410.0210v4-Figure5-1,0,What is the purpose of the graph?
+SciGraphQA,1410.0210v4-Figure5-1,1,What does the graph show?
+SciGraphQA,1410.0210v4-Figure5-1,2,What does the graph suggest about the performance of the different models?
+SciGraphQA,1901.10423v1-Figure5-1,0,What is the purpose of the graph?
+SciGraphQA,1901.10423v1-Figure5-1,1,How does the graph relate to the three conditions for self-sustainability?
+SciGraphQA,1901.10423v1-Figure5-1,2,What does the graph tell us about the relationship between the interwheel distance and the value of the conditions?
+SciGraphQA,1901.10423v1-Figure5-1,3,What are the implications of the graph for the design of self-sustaining robots?
+SciGraphQA,1911.02469v1-Figure5-1,0,What is the significance of the x-axis in this graph?
+SciGraphQA,1911.02469v1-Figure5-1,1,What is the significance of the y-axis in this graph?
+SciGraphQA,1911.02469v1-Figure5-1,2,What are the main takeaways from this graph?
+SciGraphQA,1911.02469v1-Figure5-1,3,What are some of the implications of this graph?
+SciGraphQA,1805.03283v1-Figure5-1,0,What is the main message of this graph?
+SciGraphQA,1805.03283v1-Figure5-1,1,What is the significance of the data retention ages in this graph?
+SciGraphQA,1805.03283v1-Figure5-1,2,What are the implications of this graph for the design of flash memory systems?
+SciGraphQA,1805.03283v1-Figure5-1,3,What are some of the limitations of this graph?
+SciGraphQA,1910.06854v1-Figure5-1,0,What does the graph show?
+SciGraphQA,1910.06854v1-Figure5-1,1,What is the significance of the x-axis?
+SciGraphQA,1910.06854v1-Figure5-1,2,What is the significance of the y-axis?
+SciGraphQA,1910.06854v1-Figure5-1,3,What does the graph tell us about the performance of the evolutionary CNN approximation process?
+SciGraphQA,2010.14613v1-Figure4-1,0,What is the purpose of the graph in Figure 4?
+SciGraphQA,2010.14613v1-Figure4-1,1,What can be inferred about the deformation field from the graph in Figure 4?
+SciGraphQA,2010.14613v1-Figure4-1,2,How does the graph in Figure 4 compare to the graph in Figure 3?
+SciGraphQA,2010.14613v1-Figure4-1,3,What are the implications of the results shown in Figure 4?
+SciGraphQA,1711.02053v1-Figure6-1,0,What do the different colors in the graph represent?
+SciGraphQA,1711.02053v1-Figure6-1,1,What is the significance of the lines in the graph?
+SciGraphQA,1711.02053v1-Figure6-1,2,What are the implications of the results shown in the graph?
+SciGraphQA,1612.02861v3-Figure2-1,0,What is the significance of the graph?
+SciGraphQA,1612.02861v3-Figure2-1,1,What does the graph tell us about the relationship between PCA and ISOMAP?
+SciGraphQA,1612.02861v3-Figure2-1,2,What are the implications of the results shown in the graph?
+SciGraphQA,2008.10604v1-Figure8-1,0,What is the purpose of the graph?
+SciGraphQA,2008.10604v1-Figure8-1,1,What are the key takeaways from the graph?
+SciGraphQA,2008.10604v1-Figure8-1,2,What are the implications of the results of the graph?
+SciGraphQA,2008.10604v1-Figure8-1,3,What are the limitations of the graph?
+SciGraphQA,1809.05245v1-Figure5-1,0,What does the graph show in terms of the relationship between quantity supplied and consumed?
+SciGraphQA,1809.05245v1-Figure5-1,1,What are some of the limitations of the graph?
+SciGraphQA,1809.05245v1-Figure5-1,2,How could the graph be improved to address these limitations?
+SciGraphQA,1210.3449v2-Figure4-1,0,What is the significance of the graph in terms of the paper's overall argument?
+SciGraphQA,1210.3449v2-Figure4-1,1,What are the key takeaways from the graph?
+SciGraphQA,1210.3449v2-Figure4-1,2,What are some of the limitations of the graph?
+SciGraphQA,1210.3449v2-Figure4-1,3,What are some of the implications of the graph?
+SciGraphQA,1501.04143v1-Figure2-1,0,What is the significance of the 20% monthly K-factor and 85% K-retention factor in this graph?
+SciGraphQA,1501.04143v1-Figure2-1,1,What does the graph predict for the total number of users on the platform over time?
+SciGraphQA,1501.04143v1-Figure2-1,2,What are some of the limitations of this graph?
+SciGraphQA,1501.04143v1-Figure2-1,3,What are some of the implications of this graph for the platform?
+SciGraphQA,1610.04988v1-Figure3-1,0,What is the significance of the graph in the context of the paper?
+SciGraphQA,1610.04988v1-Figure3-1,1,What are the key takeaways from the graph?
+SciGraphQA,1610.04988v1-Figure3-1,2,What are the limitations of the graph?
+SciGraphQA,1710.01602v1-Figure4-1,0,What is the purpose of the graph in Figure 4?
+SciGraphQA,1710.01602v1-Figure4-1,1,What is the significance of the modified graph distance?
+SciGraphQA,1710.01602v1-Figure4-1,2,What does the PMF plot in Figure 4 show?
+SciGraphQA,1710.01602v1-Figure4-1,3,What does the CDF plot in Figure 4 show?
+SciGraphQA,1310.3584v1-Figure4-1,0,What is the main idea of the graph?
+SciGraphQA,1310.3584v1-Figure4-1,1,What are the key takeaways from the graph?
+SciGraphQA,1310.3584v1-Figure4-1,2,What are the limitations of the graph?
+SciGraphQA,2005.09162v1-Figure11-1,0,What is the purpose of the graph?
+SciGraphQA,2005.09162v1-Figure11-1,1,What are the key takeaways from the graph?
+SciGraphQA,2005.09162v1-Figure11-1,2,What are the implications of the findings in the graph?
+SciGraphQA,2005.09162v1-Figure11-1,3,What are the limitations of the graph?
+SciGraphQA,2004.05572v2-Figure6-1,0,What is the purpose of the beam size in the context of this graph?
+SciGraphQA,2004.05572v2-Figure6-1,1,What does the y-axis represent in this graph?
+SciGraphQA,2004.05572v2-Figure6-1,2,What does the x-axis represent in this graph?
+SciGraphQA,2004.05572v2-Figure6-1,3,What are the key takeaways from this graph?
+SciGraphQA,2009.03938v2-Figure10-1,0,The graph shows the evolution of the global cost function V using the proposed social hierarchy-based DEMPC algorithm for five simulations involving different quantities of plates. What does the graph indicate about the performance of the algorithm?
+SciGraphQA,2009.03938v2-Figure10-1,1,What is the significance of the value of N in the context of this graph?
+SciGraphQA,2009.03938v2-Figure10-1,2,What are the implications of the results shown in the graph?
+SciGraphQA,1512.06502v1-Figure7-1,0,"The graph shows the bit error rate (BER) performance of PIS decoding for different values of the parameters D, K, and M. What can be inferred about the relationship between these parameters and the BER performance?"
+SciGraphQA,1512.06502v1-Figure7-1,1,What is the significance of the parameter r in the graph?
+SciGraphQA,1512.06502v1-Figure7-1,2,What are the implications of the results shown in the graph for the design of V-OFDM systems?
+SciGraphQA,1906.03397v1-Figure5-1,0,What is the purpose of the pareto-efficiency graph in Figure 5(a) - 5(c)?
+SciGraphQA,1906.03397v1-Figure5-1,1,What is the significance of the dominance regions in Figure 5(d) - 5(f)?
+SciGraphQA,1906.03397v1-Figure5-1,2,What are the key takeaways from the results in Figure 5?
+SciGraphQA,1702.02473v1-Figure6-1,0,What is the purpose of the graph?
+SciGraphQA,1702.02473v1-Figure6-1,1,What are the key takeaways from the graph?
+SciGraphQA,1702.02473v1-Figure6-1,2,What are the implications of the graph's findings?
+SciGraphQA,2009.04886v1-Figure2-1,0,What is the main message of the graph?
+SciGraphQA,2009.04886v1-Figure2-1,1,What are the key takeaways from the graph?
+SciGraphQA,2009.04886v1-Figure2-1,2,What are the implications of the graph for the field of computational mechanics?
+SciGraphQA,1909.03618v1-Figure3-1,0,What is the difference between the two graphs in Figure 3?
+SciGraphQA,1909.03618v1-Figure3-1,1,What does the graph show about the monotonicity of the ex post utility curve and the expected utility curve?
+SciGraphQA,1909.03618v1-Figure3-1,2,What does the graph show about the existence of a symmetric pure Nash equilibrium?
+SciGraphQA,1909.03618v1-Figure3-1,3,What does the graph show about the bias of the symmetric pure Nash equilibrium?
+SciGraphQA,1508.06467v1-Figure4-1,0,What is the main idea of the graph?
+SciGraphQA,1508.06467v1-Figure4-1,1,What are the different colors in the graph and what do they represent?
+SciGraphQA,1508.06467v1-Figure4-1,2,What does the inset in the graph show?
+SciGraphQA,1508.06467v1-Figure4-1,3,What are the implications of the results in the graph?
+SciGraphQA,1709.03329v1-Figure6-1,0,What is the significance of the maximum number of iterations in the context of this graph?
+SciGraphQA,1709.03329v1-Figure6-1,1,What does the graph show about the relationship between the maximum number of iterations and the loss and average class accuracy?
+SciGraphQA,1709.03329v1-Figure6-1,2,What are the implications of this graph for the training of deep learning models?
+SciGraphQA,1605.01018v3-Figure4-1,0,What is the main purpose of the graph?
+SciGraphQA,1605.01018v3-Figure4-1,1,What are the implications of the results shown in the graph?
+SciGraphQA,1605.01018v3-Figure4-1,2,What are some of the limitations of the graph?
+SciGraphQA,1906.09665v2-Figure7-1,0,What is the purpose of the graph?
+SciGraphQA,1906.09665v2-Figure7-1,1,What does the x-axis represent?
+SciGraphQA,1906.09665v2-Figure7-1,2,What does the y-axis represent?
+SciGraphQA,1906.09665v2-Figure7-1,3,What are the main takeaways from the graph?
+SciGraphQA,1912.00528v3-Figure5-1,0,What is the purpose of the graph?
+SciGraphQA,1912.00528v3-Figure5-1,1,What does the graph show?
+SciGraphQA,1912.00528v3-Figure5-1,2,What are the implications of this graph?
+SciGraphQA,2006.04768v3-Figure3-1,0,What is the main idea of this graph?
+SciGraphQA,2006.04768v3-Figure3-1,1,What is the significance of the x-axis and y-axis in this graph?
+SciGraphQA,2006.04768v3-Figure3-1,2,What are the key takeaways from this graph?
+SciGraphQA,1606.08365v1-Figure8-1,0,What information does the graph provide about the relative elevation profile of the East and South legs of the Plymouth-Green intersection?
+SciGraphQA,1606.08365v1-Figure8-1,1,What factors were considered when selecting the data used to create the graph?
+SciGraphQA,1606.08365v1-Figure8-1,2,What conclusions can be drawn from the graph about the performance of DSRC with respect to road relative elevation?
+SciGraphQA,2006.16140v1-Figure2-1,0,What does the x-axis of the graph represent?
+SciGraphQA,2006.16140v1-Figure2-1,1,What does the y-axis of the graph represent?
+SciGraphQA,2006.16140v1-Figure2-1,2,What does the graph show?
+SciGraphQA,1907.10885v1-Figure3-1,0,What is the purpose of the graph?
+SciGraphQA,1907.10885v1-Figure3-1,1,What are the key takeaways from the graph?
+SciGraphQA,1907.10885v1-Figure3-1,2,What are some of the limitations of the graph?
+SciGraphQA,1907.10885v1-Figure3-1,3,What are some of the implications of the graph?
+SciGraphQA,1301.2648v1-Figure4-1,0,What is the significance of the triangle in the figure?
+SciGraphQA,1301.2648v1-Figure4-1,1,How can the law of cosines be used to calculate the distance between two nodes in a graph?
+SciGraphQA,1301.2648v1-Figure4-1,2,What is the significance of the nodes in the figure?
+SciGraphQA,1301.2648v1-Figure4-1,3,What is the significance of the angle in the figure?
+SciGraphQA,1607.00675v1-Figure3.8-1,0,What is the significance of the phase diagrams in the context of 1-bit CS?
+SciGraphQA,1607.00675v1-Figure3.8-1,1,What are the key differences between the phase diagrams of noisy 1-bit CS and 1-bit CS of binary variables?
+SciGraphQA,1607.00675v1-Figure3.8-1,2,What are the implications of the phase diagrams for the design of 1-bit CS algorithms?
+SciGraphQA,1903.05084v3-Figure4-1,0,What is the significance of the x-axis and y-axis in this graph?
+SciGraphQA,1903.05084v3-Figure4-1,1,What does the graph show about the performance of the DREAM-NAPr models?
+SciGraphQA,1903.05084v3-Figure4-1,2,What does the graph suggest about the importance of early stopping?
+SciGraphQA,1903.05084v3-Figure4-1,3,What are the implications of the results presented in this graph?
+SciGraphQA,1609.01475v1-Figure14-1,0,What does the graph show about the average travel time for the mesoscopic and microscopic models?
+SciGraphQA,1609.01475v1-Figure14-1,1,What are the implications of the results of this graph?
+SciGraphQA,1609.01475v1-Figure14-1,2,What are some of the limitations of this graph?
+SciGraphQA,1609.01475v1-Figure14-1,3,What are some of the potential applications of this graph?
+SciGraphQA,2002.04237v2-Figure2-1,0,What is the main idea of the graph?
+SciGraphQA,2002.04237v2-Figure2-1,1,What are the key takeaways from the graph?
+SciGraphQA,2002.04237v2-Figure2-1,2,What are some of the limitations of the graph?
+SciGraphQA,2002.04237v2-Figure2-1,3,What are some of the implications of the graph?
+SciGraphQA,1611.00347v2-Figure5-1,0,What is the significance of the graph in terms of the binary classification application?
+SciGraphQA,1611.00347v2-Figure5-1,1,What are the key takeaways from the graph?
+SciGraphQA,1611.00347v2-Figure5-1,2,What are the limitations of the graph?
+SciGraphQA,1703.09157v1-Figure16-1,0,What is the purpose of the graph?
+SciGraphQA,1703.09157v1-Figure16-1,1,What are the key takeaways from the graph?
+SciGraphQA,1703.09157v1-Figure16-1,2,What are the implications of the findings in the graph?
+SciGraphQA,2009.05023v1-Figure5.9-1,0,What is the difference between the two plots in the graph?
+SciGraphQA,2009.05023v1-Figure5.9-1,1,"What is the significance of the 10, 20, 30, 40, and 50 epochs on the x-axis?"
+SciGraphQA,2009.05023v1-Figure5.9-1,2,What are the implications of the results shown in the graph?
+SciGraphQA,1105.3459v1-Figure5-1,0,What does the graph show about the difference between publication date and the temporally closest archived copy?
+SciGraphQA,1105.3459v1-Figure5-1,1,How does the graph compare the behavior of UNT and arXiv?
+SciGraphQA,1105.3459v1-Figure5-1,2,What does the graph imply about the archiving process?
+SciGraphQA,2009.02001v1-Figure4-1,0,What are the two main components of the graph in Figure 4?
+SciGraphQA,2009.02001v1-Figure4-1,1,What does the graph illustrate?
+SciGraphQA,2009.02001v1-Figure4-1,2,Why is it important that the graph contains no 2-edge directed path?
+SciGraphQA,2001.05291v2-Figure3-1,0,What does the graph show about the performance of the base ranking algorithm?
+SciGraphQA,2001.05291v2-Figure3-1,1,What is the significance of the number of missions on the graph?
+SciGraphQA,2001.05291v2-Figure3-1,2,What is the significance of the CUDA times on the graph?
+SciGraphQA,2001.05291v2-Figure3-1,3,What are the implications of the results shown in the graph?
+SciGraphQA,1406.6959v7-Figure1-1,0,What does the graph show about the relationship between the value of lnn/ lnS and the ability to achieve consistent estimation of Fα(P ) using the MLE Fα(Pn)?
+SciGraphQA,1406.6959v7-Figure1-1,1,What is the significance of the thick curve in the graph?
+SciGraphQA,1406.6959v7-Figure1-1,2,What are some of the limitations of the graph?
+SciGraphQA,1609.02938v1-Figure6-1,0,What are the main features of the graph?
+SciGraphQA,1609.02938v1-Figure6-1,1,What is the significance of the graph?
+SciGraphQA,1609.02938v1-Figure6-1,2,What are some of the limitations of the graph?
+SciGraphQA,1609.02938v1-Figure6-1,3,What are some of the implications of the graph?
+SciGraphQA,1707.09865v1-Figure11-1,0,What does the graph show about the distribution of tree heights in the Robinson Forest?
+SciGraphQA,1707.09865v1-Figure11-1,1,How does the graph compare to the results of field measurements?
+SciGraphQA,1707.09865v1-Figure11-1,2,What are the limitations of the graph?
+SciGraphQA,1707.09865v1-Figure11-1,3,What are the implications of the graph for forest management?
+SciGraphQA,2005.14713v1-Figure4-1,0,What is the difference between the two lines in the graph?
+SciGraphQA,2005.14713v1-Figure4-1,1,What is the significance of the x-axis?
+SciGraphQA,2005.14713v1-Figure4-1,2,What are the implications of the results shown in the graph?
+SciGraphQA,1709.07149v2-Figure3-1,0,The graph shows the performance of different algorithms on the MNIST dataset. What can you tell me about the results?
+SciGraphQA,1709.07149v2-Figure3-1,1,What are the implications of the results shown in the graph?
+SciGraphQA,1709.07149v2-Figure3-1,2,What are the limitations of the results shown in the graph?
+SciGraphQA,1711.06930v1-Figure8-1,0,What does the graph show about the performance of the algorithms in terms of compute time?
+SciGraphQA,1711.06930v1-Figure8-1,1,What are the implications of the results shown in the graph?
+SciGraphQA,1711.06930v1-Figure8-1,2,What are some of the limitations of the results shown in the graph?
+SciGraphQA,1711.06930v1-Figure8-1,3,What are some of the future research directions that could be explored based on the results shown in the graph?
+SciGraphQA,1710.09513v4-Figure2-1,0,What is the main takeaway from the graph?
+SciGraphQA,1710.09513v4-Figure2-1,1,What are some of the limitations of the graph?
+SciGraphQA,1710.09513v4-Figure2-1,2,What are some of the implications of the graph?
+SciGraphQA,1712.07924v2-Figure4-1,0,What is the purpose of the graph?
+SciGraphQA,1712.07924v2-Figure4-1,1,What are the key takeaways from the graph?
+SciGraphQA,1712.07924v2-Figure4-1,2,What are the implications of the graph for the study?
+SciGraphQA,1805.02396v2-Figure3-1,0,What is the main goal of the graph?
+SciGraphQA,1805.02396v2-Figure3-1,1,What are the main takeaways from the graph?
+SciGraphQA,1805.02396v2-Figure3-1,2,What are some of the limitations of the graph?
+SciGraphQA,1809.09547v2-Figure4-1,0,What is the difference between the graphs in Figure 2 and Figure 4?
+SciGraphQA,1809.09547v2-Figure4-1,1,What is the significance of the gray and blue lines in the graph?
+SciGraphQA,1809.09547v2-Figure4-1,2,What does the graph suggest about the performance of the restricted MCwM algorithm?
+SciGraphQA,1809.09547v2-Figure4-1,3,What are the implications of the results in the graph for the use of the restricted MCwM algorithm in practice?
+SciGraphQA,1912.02503v1-Figure4-1,0,What is the main message of the graph?
+SciGraphQA,1912.02503v1-Figure4-1,1,What are the key takeaways from the graph?
+SciGraphQA,1912.02503v1-Figure4-1,2,What are some of the limitations of the graph?
+SciGraphQA,1912.02503v1-Figure4-1,3,What are some of the implications of the graph?
+SciGraphQA,1806.07755v2-Figure7-1,0,What is the main focus of the graph?
+SciGraphQA,1806.07755v2-Figure7-1,1,What are some of the limitations of the graph?
+SciGraphQA,1806.07755v2-Figure7-1,2,What are some of the potential applications of the graph?
+SciGraphQA,1908.11749v1-Figure2-1,0,What does the graph show?
+SciGraphQA,1908.11749v1-Figure2-1,1,What are the key takeaways from the graph?
+SciGraphQA,1908.11749v1-Figure2-1,2,How can the graph be used to solve problems?
+SciGraphQA,1908.11749v1-Figure2-1,3,What are some limitations of the graph?
+SciGraphQA,1712.08585v3-Figure6-1,0,What is the main goal of the graph?
+SciGraphQA,1712.08585v3-Figure6-1,1,What are the implications of the results shown in the graph?
+SciGraphQA,1712.08585v3-Figure6-1,2,What are some of the limitations of the graph?
+SciGraphQA,1510.08867v1-Figure3-1,0,What are the key takeaways from this graph?
+SciGraphQA,1510.08867v1-Figure3-1,1,What are some of the limitations of this graph?
+SciGraphQA,1510.08867v1-Figure3-1,2,What are some of the implications of this graph for researchers?
+SciGraphQA,2010.12427v3-Figure5-1,0,What does the graph show?
+SciGraphQA,2010.12427v3-Figure5-1,1,What are the key takeaways from the graph?
+SciGraphQA,2010.12427v3-Figure5-1,2,What does the graph suggest about the effectiveness of the bait classifier and the splitting mechanism?
+SciGraphQA,1509.03005v1-Figure1-1,0,What does the graph show about the performance of GProp and COPDAC-Q on the SARCOS and Barrett benchmarks?
+SciGraphQA,1509.03005v1-Figure1-1,1,What is the significance of the number of epochs in the context of this graph?
+SciGraphQA,1509.03005v1-Figure1-1,2,What are the implications of the results shown in this graph?
+SciGraphQA,2007.06281v1-Figure5-1,0,What is the purpose of the graph?
+SciGraphQA,2007.06281v1-Figure5-1,1,What are the key takeaways from the graph?
+SciGraphQA,2007.06281v1-Figure5-1,2,What are some of the limitations of the graph?
+SciGraphQA,2007.06281v1-Figure5-1,3,What are some of the implications of the graph?
+SciGraphQA,2010.14903v1-Figure1-1,0,What are the main takeaways from the graph?
+SciGraphQA,2010.14903v1-Figure1-1,1,What are the limitations of the graph?
+SciGraphQA,2010.14903v1-Figure1-1,2,What are the implications of the graph?
+SciGraphQA,1611.01487v3-Figure3-1,0,What is the main focus of the graph?
+SciGraphQA,1611.01487v3-Figure3-1,1,What are the key takeaways from the graph?
+SciGraphQA,1611.01487v3-Figure3-1,2,What are the implications of the findings in the graph?
+SciGraphQA,1611.01487v3-Figure3-1,3,What are the limitations of the graph?
+SciGraphQA,1911.09636v1-Figure4-1,0,What is the purpose of the graph in Figure 4?
+SciGraphQA,1911.09636v1-Figure4-1,1,What is the significance of the different colors in the graph?
+SciGraphQA,1911.09636v1-Figure4-1,2,What is the significance of the time step size in the graph?
+SciGraphQA,1911.09636v1-Figure4-1,3,What is the significance of the stopping criterion in the graph?
+SciGraphQA,1908.09501v2-Figure12-1,0,What are the different frequency bands and elevation angles that are considered in the graph?
+SciGraphQA,1908.09501v2-Figure12-1,1,What are the implications of the results in the graph?
+SciGraphQA,1908.09501v2-Figure12-1,2,What are some of the limitations of the graph?
+SciGraphQA,1910.09309v1-Figure15-1,0,What is the main takeaway from the graph?
+SciGraphQA,1910.09309v1-Figure15-1,1,What are some of the other key findings from the graph?
+SciGraphQA,1910.09309v1-Figure15-1,2,What are some of the limitations of the graph?
+SciGraphQA,1907.11771v1-Figure7-1,0,What does the graph show about the convergence of the various methods to the analytic solution?
+SciGraphQA,1907.11771v1-Figure7-1,1,What is the significance of the horizontal axis in the graph?
+SciGraphQA,1907.11771v1-Figure7-1,2,What is the significance of the vertical axis in the graph?
+SciGraphQA,1907.11771v1-Figure7-1,3,What are the implications of the results shown in the graph?
+SciGraphQA,1509.00374v2-Figure8-1,0,What is the relationship between the total energy consumption and the data size in this graph?
+SciGraphQA,1509.00374v2-Figure8-1,1,"What are the different values of T Tri,max that are considered in this graph?"
+SciGraphQA,1509.00374v2-Figure8-1,2,What is the significance of the data size Fi = 1500 in this graph?
+SciGraphQA,1509.00374v2-Figure8-1,3,What are the implications of the results in this graph for the design of energy-efficient communication systems?
+SciGraphQA,1205.6855v1-Figure1-1,0,"What is the difference between the top, middle, and bottom graphs in Figure 1?"
+SciGraphQA,1205.6855v1-Figure1-1,1,What do the thin red and thick blue lines in the middle and bottom graphs represent?
+SciGraphQA,1205.6855v1-Figure1-1,2,What are some observations that can be made from the graphs?
+SciGraphQA,1304.5827v1-Figure5-1,0,What is the purpose of the graph?
+SciGraphQA,1304.5827v1-Figure5-1,1,What are the key takeaways from the graph?
+SciGraphQA,1304.5827v1-Figure5-1,2,What are the implications of the graph for the design of future wireless systems?
+SciGraphQA,1006.3688v1-Figure2-1,0,What is the significance of the red line in the graph?
+SciGraphQA,1006.3688v1-Figure2-1,1,What does the graph show about the relationship between the target character and the eight non–target characters?
+SciGraphQA,1006.3688v1-Figure2-1,2,What does the graph show about the spatial distribution of the ERP for the target character?
+SciGraphQA,1601.02191v1-Figure11-1,0,What is the purpose of the graph?
+SciGraphQA,1601.02191v1-Figure11-1,1,What are the key takeaways from the graph?
+SciGraphQA,1601.02191v1-Figure11-1,2,What are the implications of the graph for the power system?
+SciGraphQA,1601.02191v1-Figure11-1,3,How does the graph support the claims made in the paragraph?
+SciGraphQA,1901.07046v2-Figure6-1,0,What does the graph show about the number of views for Elsagate-related videos?
+SciGraphQA,1901.07046v2-Figure6-1,1,What does the graph show about the number of likes for Elsagate-related videos?
+SciGraphQA,1901.07046v2-Figure6-1,2,What does the graph show about the number of comments for Elsagate-related videos?
+SciGraphQA,1910.03472v2-Figure8-1,0,What is the main purpose of this graph?
+SciGraphQA,1910.03472v2-Figure8-1,1,What are the key takeaways from this graph?
+SciGraphQA,1910.03472v2-Figure8-1,2,What are the limitations of this graph?
+SciGraphQA,1409.0952v1-Figure2-1,0,What is the purpose of the graph?
+SciGraphQA,1409.0952v1-Figure2-1,1,What are the implications of the graph for the design of linear codes?
+SciGraphQA,1409.0952v1-Figure2-1,2,What are the limitations of the graph?
+SciGraphQA,1811.04912v1-Figure2-1,0,What does the graph show?
+SciGraphQA,1811.04912v1-Figure2-1,1,What are the key features of the graph?
+SciGraphQA,1811.04912v1-Figure2-1,2,What does the graph imply about the performance of the system?
+SciGraphQA,1904.05279v1-Figure12-1,0,What is the purpose of the graph?
+SciGraphQA,1904.05279v1-Figure12-1,1,What are the key takeaways from the graph?
+SciGraphQA,1904.05279v1-Figure12-1,2,What are the implications of the graph for the design of sampler circuits?
+SciGraphQA,1808.09129v1-Figure1-1,0,What does the graph show?
+SciGraphQA,1808.09129v1-Figure1-1,1,What does the x-axis and y-axis represent?
+SciGraphQA,1808.09129v1-Figure1-1,2,What are the key takeaways from the graph?
+SciGraphQA,1412.3139v2-Figure1-1,0,What is the significance of the lines in the graph?
+SciGraphQA,1412.3139v2-Figure1-1,1,What does the shape of the graph represent?
+SciGraphQA,1412.3139v2-Figure1-1,2,What are the implications of the results shown in the graph?
+SciGraphQA,1803.01307v2-Figure7-1,0,What is the difference between the two lines in the graph?
+SciGraphQA,1803.01307v2-Figure7-1,1,What is the significance of the x-axis in this graph?
+SciGraphQA,1803.01307v2-Figure7-1,2,What is the significance of the y-axis in this graph?
+SciGraphQA,1803.01307v2-Figure7-1,3,What is the overall conclusion that can be drawn from this graph?
+SciGraphQA,1701.06190v1-Figure8-1,0,The graph shows the performance of the proposed method on the Pratheepan dataset. What is the main conclusion that can be drawn from this graph?
+SciGraphQA,1701.06190v1-Figure8-1,1,What is the significance of the fact that the proposed method has better performance than others even in the case of using only gray channel image?
+SciGraphQA,1701.06190v1-Figure8-1,2,What does the table show about the proposed method?
+SciGraphQA,1803.08114v2-Figure2-1,0,What is the significance of the graph on the left side of the image?
+SciGraphQA,1803.08114v2-Figure2-1,1,What is the significance of the graph on the right side of the image?
+SciGraphQA,1803.08114v2-Figure2-1,2,What is the significance of the graph in the lower left corner of the image?
+SciGraphQA,1803.08114v2-Figure2-1,3,What is the significance of the graph in the lower right corner of the image?
+SciGraphQA,1903.03695v1-Figure9-1,0,What is the purpose of the precision-recall curves in Figure 9?
+SciGraphQA,1903.03695v1-Figure9-1,1,What are the key takeaways from the precision-recall curves in Figure 9?
+SciGraphQA,1903.03695v1-Figure9-1,2,What are the implications of the precision-recall curves in Figure 9 for the use of ResNet features in privacy-preserving image classification?
+SciGraphQA,1805.11934v1-Figure9-1,0,What is the difference between the two controllers in the graph?
+SciGraphQA,1805.11934v1-Figure9-1,1,What are the performance indices in Table 2?
+SciGraphQA,1805.11934v1-Figure9-1,2,What does the graph in Figure 10 illustrate?
+SciGraphQA,1812.09747v3-Figure5-1,0,What does the graph show about the relationship between the number of neurons in the densely connected layer and the likelihood and beta values?
+SciGraphQA,1812.09747v3-Figure5-1,1,What does the graph show about the MNL ratios for n=0 neurons?
+SciGraphQA,1812.09747v3-Figure5-1,2,What does the graph show about the overfit effect?
+SciGraphQA,1812.09747v3-Figure5-1,3,What conclusions can be drawn from the graph?
+SciGraphQA,1610.08098v2-Figure2-1,0,What is the purpose of the graph in Figure 2?
+SciGraphQA,1610.08098v2-Figure2-1,1,What are the key takeaways from the graph?
+SciGraphQA,1610.08098v2-Figure2-1,2,How can the graph be used to improve the performance of the system?
+SciGraphQA,2003.07017v2-Figure4-1,0,What is the significance of the 0.95 and 0.9 reference coverage lines in the graph?
+SciGraphQA,2003.07017v2-Figure4-1,1,What is the significance of the red and blue curves in the graph?
+SciGraphQA,2003.07017v2-Figure4-1,2,What are the implications of the results in Figure 4 for the construction of confidence intervals?
+SciGraphQA,2003.07017v2-Figure4-1,3,What are some of the limitations of the results in Figure 4?
+SciGraphQA,2006.01935v1-Figure6.1-1,0,What is the main focus of the graph? What are the key takeaways?
+SciGraphQA,2006.01935v1-Figure6.1-1,1,What are the implications of the results shown in the graph?
+SciGraphQA,2006.01935v1-Figure6.1-1,2,What are some of the limitations of the graph?
+SciGraphQA,1510.01155v1-Figure4-1,0,What is the difference between the two graphs in the image?
+SciGraphQA,1510.01155v1-Figure4-1,1,What does the graph suggest about the performance of the ASGD algorithm for problems with small message sizes?
+SciGraphQA,1510.01155v1-Figure4-1,2,What is the significance of the results shown in the graph?
+SciGraphQA,2009.07756v1-Figure5-1,0,What does the graph show about the effectiveness measure and the transitional surprise?
+SciGraphQA,2009.07756v1-Figure5-1,1,What does the graph suggest about the use of postdictive surprise as a metric for terminating training?
+SciGraphQA,2009.07756v1-Figure5-1,2,What does the graph suggest about the value of the joint threshold in equation 17?
+SciGraphQA,1911.09792v1-Figure14-1,0,What is the significance of the graph's title?
+SciGraphQA,1911.09792v1-Figure14-1,1,What does the graph show about the performance of the different algorithms?
+SciGraphQA,1911.09792v1-Figure14-1,2,What conclusions can be drawn from the graph?
+SciGraphQA,1905.11781v1-Figure8-1,0,What is the main purpose of the graph?
+SciGraphQA,1905.11781v1-Figure8-1,1,What are the key takeaways from the graph?
+SciGraphQA,1905.11781v1-Figure8-1,2,How does the graph support the claims made in the paragraph?
+SciGraphQA,1804.03648v1-Figure3-1,0,What are the two main axes of the graph?
+SciGraphQA,1804.03648v1-Figure3-1,1,What does the graph show about the relationship between the number of colluders and the false alarm rate?
+SciGraphQA,1804.03648v1-Figure3-1,2,"What does the graph show about the effectiveness of the (31, 6, 1)-BIBD ACC codebook?"
+SciGraphQA,1804.03648v1-Figure3-1,3,What are the limitations of the graph?
+SciGraphQA,1608.03983v5-Figure6-1,0,What is the main idea of the graph?
+SciGraphQA,1608.03983v5-Figure6-1,1,What are the conclusions that can be drawn from the graph?
+SciGraphQA,1608.03983v5-Figure6-1,2,What are some of the limitations of the graph?
+SciGraphQA,1903.09799v3-Figure3-1,0,What is the purpose of the graph?
+SciGraphQA,1903.09799v3-Figure3-1,1,What does the graph show?
+SciGraphQA,1903.09799v3-Figure3-1,2,What are some of the limitations of the graph?
+SciGraphQA,1903.09799v3-Figure3-1,3,What are some of the strengths of the graph?
+SciGraphQA,1910.13174v1-Figure11-1,0,What is the significance of the vertical distance between the drone and the object depicted in the graph?
+SciGraphQA,1910.13174v1-Figure11-1,1,What is the difference between the black and red lines in the graph?
+SciGraphQA,1910.13174v1-Figure11-1,2,What are the implications of the results shown in the graph?
+SciGraphQA,1912.06767v1-Figure3-1,0,What is the purpose of the graph in Figure 3?
+SciGraphQA,1912.06767v1-Figure3-1,1,What does the graph show about the performance of GME and GME-H?
+SciGraphQA,1912.06767v1-Figure3-1,2,What does the graph show about the effectiveness of the tree structure with time levels?
+SciGraphQA,1712.05385v3-Figure6-1,0,What is the significance of the dotted lines in the graph?
+SciGraphQA,1712.05385v3-Figure6-1,1,What does the graph show about the relationship between the average costs of transactions issued under S0 and S1?
+SciGraphQA,1712.05385v3-Figure6-1,2,What does the graph show about the relationship between the average costs of transactions issued under S0 and the gain of the strategy S1 over S0?
+SciGraphQA,1912.00827v1-Figure1-1,0,The graph shows the spectral density of a neural network with ReLU activation function. What is the significance of this graph?
+SciGraphQA,1912.00827v1-Figure1-1,1,What are the different types of bias distributions shown in the graph?
+SciGraphQA,1912.00827v1-Figure1-1,2,What are the implications of the results shown in the graph?
+SciGraphQA,2002.03371v1-Figure1-1,0,What can you tell me about the graph?
+SciGraphQA,2002.03371v1-Figure1-1,1,What are the implications of the results shown in the graph?
+SciGraphQA,2002.03371v1-Figure1-1,2,What are some of the limitations of the graph?
+SciGraphQA,2002.03371v1-Figure1-1,3,What are some of the strengths of the graph?
+SciGraphQA,1509.04043v1-Figure2-1,0,What is the main purpose of the graph?
+SciGraphQA,1509.04043v1-Figure2-1,1,What are the key takeaways from the graph?
+SciGraphQA,1509.04043v1-Figure2-1,2,What are the implications of the results shown in the graph?
+SciGraphQA,1709.06222v1-Figure4-1,0,What is the purpose of the graph?
+SciGraphQA,1709.06222v1-Figure4-1,1,What are the key takeaways from the graph?
+SciGraphQA,1709.06222v1-Figure4-1,2,What are the implications of the findings in the graph?
+SciGraphQA,1709.06222v1-Figure4-1,3,What are the limitations of the graph?
+SciGraphQA,1710.06963v3-Figure6-1,0,What is the significance of the number of clients per round in the context of the graph?
+SciGraphQA,1710.06963v3-Figure6-1,1,What are the implications of the results shown in the graph?
+SciGraphQA,1710.06963v3-Figure6-1,2,What are some of the limitations of the graph?
+SciGraphQA,2001.07591v1-Figure3-1,0,What is the significance of the x-axis in this graph?
+SciGraphQA,2001.07591v1-Figure3-1,1,What is the significance of the y-axis in this graph?
+SciGraphQA,2001.07591v1-Figure3-1,2,What is the relationship between the x-axis and the y-axis in this graph?
+SciGraphQA,2001.07591v1-Figure3-1,3,What are the key takeaways from this graph?
+SciGraphQA,1804.02624v1-Figure6-1,0,What is the purpose of the graph?
+SciGraphQA,1804.02624v1-Figure6-1,1,What is the significance of the data points in the graph?
+SciGraphQA,1804.02624v1-Figure6-1,2,What are the implications of the graph for data abstraction?
+SciGraphQA,1312.6119v1-Figure3-1,0,What is the purpose of the Bode diagram in Figure 3?
+SciGraphQA,1312.6119v1-Figure3-1,1,What are the different services that are shown in the Bode diagram?
+SciGraphQA,1312.6119v1-Figure3-1,2,What are the dashed lines in the Bode diagram?
+SciGraphQA,1312.6119v1-Figure3-1,3,What are the implications of the Bode diagram?
+SciGraphQA,1509.02054v1-Figure12-1,0,What does the graph show about the convergence of the DVL scale factor estimate?
+SciGraphQA,1509.02054v1-Figure12-1,1,What does the graph show about the convergence of the misalignment angles?
+SciGraphQA,1509.02054v1-Figure12-1,2,What does the graph show about the convergence of the roll angle?
+SciGraphQA,1509.02054v1-Figure12-1,3,What does the graph show about the convergence of the inertial sensor bias estimates?
+SciGraphQA,1311.4547v1-Figure8-1,0,What is the significance of the graph in Figure 8?
+SciGraphQA,1311.4547v1-Figure8-1,1,What are the different factors that affect the extractable bit rate?
+SciGraphQA,1311.4547v1-Figure8-1,2,How does the extractable bit rate change as the different factors change?
+SciGraphQA,1311.4547v1-Figure8-1,3,What are the implications of the results shown in Figure 8?
+SciGraphQA,2005.06725v1-Figure1-1,0,What is the meaning of the x-axis and y-axis in the graph?
+SciGraphQA,2005.06725v1-Figure1-1,1,What is the significance of the small figure inside each subplot?
+SciGraphQA,2005.06725v1-Figure1-1,2,What are the conclusions that can be drawn from the graph?
+SciGraphQA,1304.2109v1-Figure2-1,0,What does the graph show about the relationship between the number of minutiae points in poor images and improved images?
+SciGraphQA,1304.2109v1-Figure2-1,1,What does the graph show about the intensity variation of the steps in the image processing pipeline?
+SciGraphQA,1304.2109v1-Figure2-1,2,What does the graph suggest about the effectiveness of the image processing pipeline?
+SciGraphQA,1207.0163v3-Figure7-1,0,What is the main objective of the graph?
+SciGraphQA,1207.0163v3-Figure7-1,1,What are the key takeaways from the graph?
+SciGraphQA,1207.0163v3-Figure7-1,2,What are the implications of the findings in the graph?
+SciGraphQA,1207.0163v3-Figure7-1,3,Can you provide any additional context or explanation that might help to understand the graph?
+SciGraphQA,1610.09460v1-Figure6-1,0,What does the graph show about the performance of the proposed architecture on the training dataset?
+SciGraphQA,1610.09460v1-Figure6-1,1,How do the results shown in the graph compare to the results shown in [6] by using FCRBM?
+SciGraphQA,1610.09460v1-Figure6-1,2,What is the overall conclusion that can be drawn from the graph?
+SciGraphQA,1703.08252v2-Figure15-1,0,What is the purpose of the graph?
+SciGraphQA,1703.08252v2-Figure15-1,1,What are the key takeaways from the graph?
+SciGraphQA,1703.08252v2-Figure15-1,2,How can the information in the graph be used to improve the performance of machine learning algorithms?
+SciGraphQA,2006.00900v1-Figure4-1,0,The graph shows the performance of PlanGAN compared to existing methods. What is the most striking difference between PlanGAN and the other methods?
+SciGraphQA,2006.00900v1-Figure4-1,1,"What is the significance of the ""Environment Interactions"" axis?"
+SciGraphQA,2006.00900v1-Figure4-1,2,What are the implications of the results shown in the graph?
+SciGraphQA,1411.4867v1-Figure3-1,0,What is the purpose of this graph?
+SciGraphQA,1411.4867v1-Figure3-1,1,What are the key takeaways from this graph?
+SciGraphQA,1411.4867v1-Figure3-1,2,What are some of the limitations of this graph?
+SciGraphQA,1411.4867v1-Figure3-1,3,What are some of the implications of this graph?
+SciGraphQA,1711.05541v5-Figure3-1,0,What does the graph show about the training process of the counterfactual Oracle?
+SciGraphQA,1711.05541v5-Figure3-1,1,"Why does the horizontal axis track the number of episodes where an erasure occured, rather than the total number of episodes?"
+SciGraphQA,1711.05541v5-Figure3-1,2,What is the significance of the red and green triangles and squares on the graph?
+SciGraphQA,1711.05541v5-Figure3-1,3,What are the implications of the results shown in the graph?
+SciGraphQA,1302.2869v2-Figure7-1,0,What does the graph show about the relationship between the agent payoffs and the function f(δ)?
+SciGraphQA,1302.2869v2-Figure7-1,1,What is the significance of the equilibrium point in the graph?
+SciGraphQA,1302.2869v2-Figure7-1,2,What are the implications of the graph for the design of incentive mechanisms?
+SciGraphQA,2011.06242v1-Figure16-1,0,What is the purpose of the graph?
+SciGraphQA,2011.06242v1-Figure16-1,1,What are the key takeaways from the graph?
+SciGraphQA,2011.06242v1-Figure16-1,2,What are the limitations of the graph?
+SciGraphQA,2011.06242v1-Figure16-1,3,What are the implications of the graph for the design of fluid models?
+SciGraphQA,2011.04227v1-Figure14-1,0,What is the purpose of the red line in the graph?
+SciGraphQA,2011.04227v1-Figure14-1,1,What is the significance of the green and yellow dots in the graph?
+SciGraphQA,2011.04227v1-Figure14-1,2,What does the graph show about the relationship between the predicted layer thickness and the one graphically estimated?
+SciGraphQA,1910.00110v2-Figure1-1,0,What does the graph show about the relationship between the mean of error and the standard deviation of noise?
+SciGraphQA,1910.00110v2-Figure1-1,1,What does the graph show about the number of test points that violate condition (11) of Theorem 1?
+SciGraphQA,1910.00110v2-Figure1-1,2,What does the graph show about the mean of error for n = 28?
+SciGraphQA,1903.02075v4-Figure4-1,0,What is the purpose of the graph? What information does it convey?
+SciGraphQA,1903.02075v4-Figure4-1,1,What can be inferred from the graph?
+SciGraphQA,1903.02075v4-Figure4-1,2,What are some of the limitations of the graph?
+SciGraphQA,1912.02906v2-Figure1-1,0,What is the purpose of the left graph in Figure 1?
+SciGraphQA,1912.02906v2-Figure1-1,1,What is the purpose of the right graph in Figure 1?
+SciGraphQA,1912.02906v2-Figure1-1,2,What is the significance of the results shown in Figure 1?
+SciGraphQA,2002.12489v3-Figure4-1,0,What does the graph show about the influence of the auxiliary set on the performance of the model?
+SciGraphQA,2002.12489v3-Figure4-1,1,What is the significance of the dashed lines in the graph?
+SciGraphQA,2002.12489v3-Figure4-1,2,What are the implications of these findings for the design of future image retrieval systems?
+SciGraphQA,1211.0390v1-Figure5-1,0,What does the graph show?
+SciGraphQA,1211.0390v1-Figure5-1,1,What are the implications of the graph?
+SciGraphQA,1211.0390v1-Figure5-1,2,What are the limitations of the graph?
+SciGraphQA,1611.04706v2-Figure17-1,0,What does the graph show about the convergence diagnostics for the one-way multigrid strategy?
+SciGraphQA,1611.04706v2-Figure17-1,1,What does the graph show about the maximum rank FT rank?
+SciGraphQA,1611.04706v2-Figure17-1,2,What does the graph show about the relationship between the number of discretization nodes and the convergence rate?
+SciGraphQA,1411.5881v2-Figure19-1,0,What does the graph show about the membrane voltage of the two neurons?
+SciGraphQA,1411.5881v2-Figure19-1,1,What does the graph show about the effect of a low Vthr value?
+SciGraphQA,1411.5881v2-Figure19-1,2,What is the overall purpose of this graph?
+SciGraphQA,1810.04824v1-Figure1-1,0,What is the purpose of the graph?
+SciGraphQA,1810.04824v1-Figure1-1,1,What is the significance of the different colors in the graph?
+SciGraphQA,1810.04824v1-Figure1-1,2,What does the graph show about the relationship between user statuses and observed activity logs?
+SciGraphQA,1810.04824v1-Figure1-1,3,What are the implications of the graph for predicting user statuses?
+SciGraphQA,2003.02174v1-Figure7-1,0,What is the purpose of the graph?
+SciGraphQA,2003.02174v1-Figure7-1,1,What are the key takeaways from the graph?
+SciGraphQA,2003.02174v1-Figure7-1,2,What are some of the limitations of the graph?
+SciGraphQA,2003.02174v1-Figure7-1,3,What are some of the implications of the graph?
+SciGraphQA,1304.7971v2-Figure3-1,0,What is the significance of the graph in the context of the paper?
+SciGraphQA,1304.7971v2-Figure3-1,1,What are the key takeaways from the graph?
+SciGraphQA,1304.7971v2-Figure3-1,2,What are the limitations of the graph?
+SciGraphQA,1904.09237v1-Figure1-1,0,What is the purpose of the graph?
+SciGraphQA,1904.09237v1-Figure1-1,1,What are the key features of the graph?
+SciGraphQA,1904.09237v1-Figure1-1,2,What conclusions can be drawn from the graph?
+SciGraphQA,1904.09237v1-Figure1-1,3,What are the implications of the graph for the design of optimization algorithms?
+SciGraphQA,1610.06806v1-Figure8-1,0,What is the purpose of the graph?
+SciGraphQA,1610.06806v1-Figure8-1,1,What are the key takeaways from the graph?
+SciGraphQA,1610.06806v1-Figure8-1,2,How does the graph support the claims made in the paper?
+SciGraphQA,1706.05681v2-Figure4-1,0,What is the significance of the shaded envelope in the graph?
+SciGraphQA,1706.05681v2-Figure4-1,1,Why is the ergodic average of Xn plotted as a dashed red line?
+SciGraphQA,1706.05681v2-Figure4-1,2,What are the implications of the results shown in the graph?
+SciGraphQA,1605.08108v2-Figure7-1,0,What is the significance of the graph? What does it show?
+SciGraphQA,1605.08108v2-Figure7-1,1,What are the key takeaways from the graph?
+SciGraphQA,1605.08108v2-Figure7-1,2,What are the implications of the results shown in the graph?
+SciGraphQA,1605.08108v2-Figure7-1,3,What are the limitations of the graph?
+SciGraphQA,1808.01745v1-Figure10-1,0,The graph shows the average number of holes drilled per minute among all users. What can you tell me about the results?
+SciGraphQA,1808.01745v1-Figure10-1,1,What is the significance of the error bars in the graph?
+SciGraphQA,1808.01745v1-Figure10-1,2,What other information can you provide about the graph?
+SciGraphQA,2007.04560v2-Figure4.6-1,0,What is the purpose of the graph?
+SciGraphQA,2007.04560v2-Figure4.6-1,1,What does the graph indicate about the performance of the NKS solver?
+SciGraphQA,2007.04560v2-Figure4.6-1,2,What are the implications of the results shown in the graph?
+SciGraphQA,2006.06867v2-Figure10-1,0,What does the graph illustrate?
+SciGraphQA,2006.06867v2-Figure10-1,1,What can be inferred from the graph?
+SciGraphQA,2006.06867v2-Figure10-1,2,What are the implications of the graph?
+SciGraphQA,2009.00111v1-Figure5-1,0,What is the significance of the graph in the context of the paragraph?
+SciGraphQA,2009.00111v1-Figure5-1,1,What are some of the key takeaways from the graph?
+SciGraphQA,2009.00111v1-Figure5-1,2,What are some of the limitations of the graph?
+SciGraphQA,1805.02787v1-Figure4-1,0,What is the purpose of the user interface shown in the graph?
+SciGraphQA,1805.02787v1-Figure4-1,1,What are the main takeaways from the graph?
+SciGraphQA,1805.02787v1-Figure4-1,2,What are some of the limitations of the graph?
+SciGraphQA,1311.0396v1-Figure1-1,0,What is the significance of the noise signal eu in the context of this graph?
+SciGraphQA,1311.0396v1-Figure1-1,1,What is the significance of the dashed lines in the graph?
+SciGraphQA,1311.0396v1-Figure1-1,2,What is the significance of the closed-loop simulation in the context of this graph?
+SciGraphQA,1311.0396v1-Figure1-1,3,What are the main takeaways from this graph?
+SciGraphQA,1906.04206v1-Figure2-1,0,What is the purpose of the graph?
+SciGraphQA,1906.04206v1-Figure2-1,1,What are the main takeaways from the graph?
+SciGraphQA,1906.04206v1-Figure2-1,2,How does the graph support the claims made in the paragraph?
+SciGraphQA,1910.00913v1-Figure11-1,0,What is the purpose of the graph?
+SciGraphQA,1910.00913v1-Figure11-1,1,What are the key takeaways from the graph?
+SciGraphQA,1910.00913v1-Figure11-1,2,What are the implications of the graph?
+SciGraphQA,1711.02290v1-Figure1.12-1,0,What is the purpose of the graph?
+SciGraphQA,1711.02290v1-Figure1.12-1,1,What are the different axes of the graph?
+SciGraphQA,1711.02290v1-Figure1.12-1,2,What are the different colors in the graph?
+SciGraphQA,1711.02290v1-Figure1.12-1,3,What are the key takeaways from the graph?
+SciGraphQA,2008.10439v1-Figure4-1,0,What is the significance of the graph in terms of the overall study?
+SciGraphQA,2008.10439v1-Figure4-1,1,What are the key takeaways from the graph?
+SciGraphQA,2008.10439v1-Figure4-1,2,What are some of the limitations of the graph?
+SciGraphQA,2008.10439v1-Figure4-1,3,How could the graph be improved?
+SciGraphQA,1807.08300v1-Figure40-1,0,What is the significance of the Bode diagram in this context?
+SciGraphQA,1807.08300v1-Figure40-1,1,What are the key takeaways from the Bode diagram?
+SciGraphQA,1807.08300v1-Figure40-1,2,What are some of the limitations of the Bode diagram?
+SciGraphQA,1910.04267v5-Figure4-1,0,The graph shows the relative error of the estimate U for covariance estimation with missing data. What does this error measure?
+SciGraphQA,1910.04267v5-Figure4-1,1,What are the three factors that are varied in the graph?
+SciGraphQA,1910.04267v5-Figure4-1,2,What can be concluded from the graph?
+SciGraphQA,1910.04267v5-Figure4-1,3,What is the significance of the results in the graph?
+SciGraphQA,1310.1366v1-Figure3-1,0,What is the significance of the graph in the context of the research paper?
+SciGraphQA,1310.1366v1-Figure3-1,1,What are the main takeaways from the graph?
+SciGraphQA,1310.1366v1-Figure3-1,2,What are some of the limitations of the graph?
+SciGraphQA,1310.1366v1-Figure3-1,3,What are some of the implications of the graph?
+SciGraphQA,1511.04110v1-Figure3-1,0,What are the key takeaways from the graph?
+SciGraphQA,1511.04110v1-Figure3-1,1,What does the graph suggest about the training time and number of epochs required to train the model?
+SciGraphQA,1511.04110v1-Figure3-1,2,What are the limitations of the graph?
+SciGraphQA,1912.06282v1-Figure3-1,0,What is the purpose of the graph?
+SciGraphQA,1912.06282v1-Figure3-1,1,What are the key takeaways from the graph?
+SciGraphQA,1912.06282v1-Figure3-1,2,What are the limitations of the graph?
+SciGraphQA,1912.06282v1-Figure3-1,3,What are the implications of the graph for future research?
+SciGraphQA,1808.00956v1-Figure10-1,0,What is the main focus of the graph?
+SciGraphQA,1808.00956v1-Figure10-1,1,What are the different parameters that are being varied in the graph?
+SciGraphQA,1808.00956v1-Figure10-1,2,What are the key takeaways from the graph?
+SciGraphQA,1808.00956v1-Figure10-1,3,What are the implications of the results in the graph?
+SciGraphQA,1709.09803v2-Figure3-1,0,Can you explain the relationship between the reconstruction error and the bit rate in this graph?
+SciGraphQA,1709.09803v2-Figure3-1,1,What are the limitations of this graph?
+SciGraphQA,1709.09803v2-Figure3-1,2,What are the implications of this graph for the design of reconstruction algorithms?
+SciGraphQA,1607.08112v1-Figure2-1,0,The graph shows the runtime of different PnP algorithms. What are the main takeaways from this graph?
+SciGraphQA,1607.08112v1-Figure2-1,1,What is the difference between the two plots in the graph?
+SciGraphQA,1607.08112v1-Figure2-1,2,What are the implications of the results of this graph?
+SciGraphQA,1607.08112v1-Figure2-1,3,What are the limitations of this graph?
+SciGraphQA,1504.04465v1-Figure3-1,0,What is the significance of the two different distributions in the graph?
+SciGraphQA,1504.04465v1-Figure3-1,1,What is the significance of the frame length in the graph?
+SciGraphQA,1504.04465v1-Figure3-1,2,What are the key takeaways from the graph?
+SciGraphQA,1812.08319v2-Figure3-1,0,What is the purpose of the graph?
+SciGraphQA,1812.08319v2-Figure3-1,1,What are the different components of the graph?
+SciGraphQA,1812.08319v2-Figure3-1,2,What does the graph show?
+SciGraphQA,1812.08319v2-Figure3-1,3,What are the implications of the graph?
+SciGraphQA,2007.09082v1-Figure3-1,0,What is the purpose of the graph? What does it show?
+SciGraphQA,2007.09082v1-Figure3-1,1,What are the key takeaways from the graph?
+SciGraphQA,2007.09082v1-Figure3-1,2,What are some of the limitations of the graph?
+SciGraphQA,2007.09082v1-Figure3-1,3,What are some of the implications of the graph?
+SciGraphQA,1807.04067v1-Figure8-1,0,What is the significance of the graph in the context of the paper?
+SciGraphQA,1807.04067v1-Figure8-1,1,What are the key takeaways from the graph?
+SciGraphQA,1807.04067v1-Figure8-1,2,What are the implications of the graph for future research in this area?
+SciGraphQA,1404.0812v1-Figure9-1,0,What is the significance of the x-axis and y-axis in this graph?
+SciGraphQA,1404.0812v1-Figure9-1,1,What can be concluded from the graph?
+SciGraphQA,1404.0812v1-Figure9-1,2,What are the limitations of this graph?
+SciGraphQA,1404.0812v1-Figure9-1,3,What are the implications of this graph for future research?
+SciGraphQA,1110.2230v1-Figure1-1,0,What is the significance of the state-symbol plot in Figure 1?
+SciGraphQA,1110.2230v1-Figure1-1,1,What are the different types of simulation techniques used in the machines in Figure 1?
+SciGraphQA,1110.2230v1-Figure1-1,2,What are some of the key takeaways from Figure 1?
+SciGraphQA,1901.08627v1-Figure6-1,0,What is the significance of the graph's title?
+SciGraphQA,1901.08627v1-Figure6-1,1,What is the significance of the x-axis and y-axis labels?
+SciGraphQA,1901.08627v1-Figure6-1,2,What are the key takeaways from the graph?
+SciGraphQA,1901.08627v1-Figure6-1,3,What are the implications of the graph's findings?
+SciGraphQA,1810.03742v1-Figure10-1,0,"What does the graph show about the variation of the backbone fraction with the clue density of random ensembles of a hundred 9 × 9, 16 × 16 and 25×25 puzzles?"
+SciGraphQA,1810.03742v1-Figure10-1,1,What does the inset of the graph show?
+SciGraphQA,1810.03742v1-Figure10-1,2,What does the graph suggest about the relationship between the backbone fraction and the clue density of Sudoku puzzles?
+SciGraphQA,2008.10931v2-Figure4-1,0,What is the purpose of the graph?
+SciGraphQA,2008.10931v2-Figure4-1,1,What are the key takeaways from the graph?
+SciGraphQA,2008.10931v2-Figure4-1,2,How does the graph help students understand the concept of numerical diffusion?
+SciGraphQA,1301.4862v1-Figure2-1,0,What is the goal of the learning process depicted in the graph?
+SciGraphQA,1301.4862v1-Figure2-1,1,What is the significance of the time axis in the graph?
+SciGraphQA,1301.4862v1-Figure2-1,2,What is the significance of the different colors in the graph?
+SciGraphQA,1404.7472v1-Figure3.5-1,0,What is the main purpose of the graph?
+SciGraphQA,1404.7472v1-Figure3.5-1,1,What are the key takeaways from the graph?
+SciGraphQA,1404.7472v1-Figure3.5-1,2,What are the implications of the results shown in the graph?
+SciGraphQA,2007.11446v1-Figure6-1,0,What is the main takeaway from the graph?
+SciGraphQA,2007.11446v1-Figure6-1,1,What does the graph show about the effect of noise on the performance of the different algorithms?
+SciGraphQA,2007.11446v1-Figure6-1,2,What is the significance of the purity p in the context of this graph?
+SciGraphQA,1910.11334v3-Figure7-1,0,What is the purpose of the graph?
+SciGraphQA,1910.11334v3-Figure7-1,1,What are the key takeaways from the graph?
+SciGraphQA,1910.11334v3-Figure7-1,2,What are the implications of the results shown in the graph?
+SciGraphQA,1802.03830v1-Figure3-1,0,What does the graph show about the performance of stochastic algorithms with various minibatch sizes?
+SciGraphQA,1802.03830v1-Figure3-1,1,What is the difference between the left and right plots?
+SciGraphQA,1802.03830v1-Figure3-1,2,What is the significance of the Local and Centralized lines in the graph?
+SciGraphQA,1802.03830v1-Figure3-1,3,What are the implications of the results shown in the graph?
+SciGraphQA,1711.10563v2-Figure4-1,0,What is the purpose of the graph?
+SciGraphQA,1711.10563v2-Figure4-1,1,What are the different methods being compared in the graph?
+SciGraphQA,1711.10563v2-Figure4-1,2,What are the key takeaways from the graph?
+SciGraphQA,1906.03168v2-Figure4-1,0,What does the graph show in terms of the relationship between the depth of the tree and the mtry parameter?
+SciGraphQA,1906.03168v2-Figure4-1,1,What does the graph suggest about the possibility of over-fitting?
+SciGraphQA,1906.03168v2-Figure4-1,2,What is the overall conclusion that can be drawn from the graph?

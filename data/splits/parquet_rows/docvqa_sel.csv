@@ -1,0 +1,801 @@
+row,docId,question,image_rgb_md5,answers_md5
+0,4733,What is the name of the company?,094d642360799961_1701x2386,babe3a46f4ae
+1,4733,What is ITC's brand of Atta featured in the advertisement?,094d642360799961_1701x2386,b7feb7a2c750
+2,4733,What is the name of the choco fills advertised?,094d642360799961_1701x2386,b81489558f53
+3,4733,What is the name of the fashion wear/clothing advertise,094d642360799961_1701x2386,4ed4bc28b5d1
+4,4780,Who was the director having the highest number of options ?,ff96b3acbaf4f10d_1653x2339,8d35d21cdebb
+5,4780,What is the no. of options held by S. H. Khan?,ff96b3acbaf4f10d_1653x2339,05e49750ed29
+6,4780,What is the no. of Ordinary shares held by Y. C. Deveshwar?,ff96b3acbaf4f10d_1653x2339,6f09291419ec
+7,4780,What is the no. of Ordinary shares held by N. Anand?,ff96b3acbaf4f10d_1653x2339,07d50c95c796
+8,4826,What is the name of the company?,11dcb09f58c79f3b_1701x2386,f41fc8c85f17
+9,4826,What is the name on the building in the last picture?,11dcb09f58c79f3b_1701x2386,d076f84df592
+10,9265,What is the population in the county 'Scott' ?,70f99c9cc6f47f78_2284x1786,4313ae72ac73
+11,9265,What % of families are in poverty in the county 'Stoddard' ?,70f99c9cc6f47f78_2284x1786,5810bc5cffe4
+12,4826,What type of financial information of ITC Ltd. is this?,11dcb09f58c79f3b_1701x2386,0798660eccdb
+13,9265,How many public assistance recipients in the county Lawrence?,70f99c9cc6f47f78_2284x1786,a37173beb6a4
+14,9265,What is the population in the 'Newton' county ?,70f99c9cc6f47f78_2284x1786,2447058e2550
+15,9257,"As per NIH's belief, who are the persons most capable of evaluating a scientific field?",8fb5c0bfb502b769_3238x2136,638330acd9eb
+16,9257,Who was the chief of the scientific evaluation section?,8fb5c0bfb502b769_3238x2136,deaacd48de18
+17,9257,Who was the Associate director for research analysis and evaluation then?,8fb5c0bfb502b769_3238x2136,f98470bd9bc8
+18,9257,how many conferences were held in the fall of 1968 ?,8fb5c0bfb502b769_3238x2136,6f71c645bcf6
+19,9419,What is the subject of the memorandum ?,e96aeb4b6e93c528_1784x2284,199d2970dbed
+20,9419,TO whom is the memorandum addressed ?,e96aeb4b6e93c528_1784x2284,778a510f7dd5
+21,9419,Who has sent the memorandum ?,e96aeb4b6e93c528_1784x2284,a930054eb0b4
+22,9419,Where is the meeting of the steering committee planned at ?,e96aeb4b6e93c528_1784x2284,5111633237b7
+23,4843,What is the name of the company?,4a82f1f6f1701ec3_1701x2386,f41fc8c85f17
+24,4843,What is the brand name for ITC biscuit category?,4a82f1f6f1701ec3_1701x2386,1232245461f9
+25,4843,"Which is the Sunfeast biscuIt sub brand,  first from top?",4a82f1f6f1701ec3_1701x2386,fe73a9fae994
+26,4843,"Which is the Sunfeast biscuIt sub brand, placed first at the bottom?",4a82f1f6f1701ec3_1701x2386,8fc6b38b2e7d
+27,4850,What is the brand name of the first set of personal care products advertised?,161ec44e3c42b4fc_1701x2386,c553411477d8
+28,4850,What is the brand name of the second set of personal care products advertised?,161ec44e3c42b4fc_1701x2386,cdf0265ec103
+29,4850,Which range of products is 'designed to make consumers look and feel young'?,161ec44e3c42b4fc_1701x2386,cdf0265ec103
+30,4850,Which range of products includes 'fine fragrances'?,161ec44e3c42b4fc_1701x2386,c553411477d8
+31,266,"Who is the R&D customer for the project  ""Water on Tobacco"" ?",9c8258f24617c5cb_2104x1606,154b2175fea7
+32,266,Who is the project leader for the last project listed in the table?,9c8258f24617c5cb_2104x1606,46043c95538b
+33,266,What is the priority of the first project?,9c8258f24617c5cb_2104x1606,b3ecafac6888
+34,266,"What is the duration for the project,  ""Replace Flex Tester"" ?",9c8258f24617c5cb_2104x1606,995deacd28fc
+35,284,what is the no of cut tobacco?,14282d881e97a075_1714x2214,f454b78825a3
+36,284,What is the description?,14282d881e97a075_1714x2214,38a3b1a76c33
+37,284,What is the LBS at 12.5% for WB1B?,14282d881e97a075_1714x2214,59dffc459476
+38,284,What is the yield M.C % for MGC-817?,14282d881e97a075_1714x2214,649e2ee36f62
+39,289,What is the paper code of 1I/1NI/4SE?,4b0e474a7d75ccf8_1600x2100,9ab36e1773a2
+40,289,what is the porosity for paper code 99103A?,4b0e474a7d75ccf8_1600x2100,b3e8c14e7149
+41,289,On IP effect of which cmpound is determined?,4b0e474a7d75ccf8_1600x2100,883dd6f57945
+42,289,What are the different CIG Name?,4b0e474a7d75ccf8_1600x2100,a5b026d3605d
+43,1841,Who is the founder of CEI?,958eeb49d7343f60_2209x1711,c62b553dc033
+44,1841,Who Is president of CEI?,958eeb49d7343f60_2209x1711,c935076e57c2
+45,308,What is the name in the letter head?,8e6dbc978878ea35_2276x1713,edb60250d256
+46,308,Name of the logo in the heading,8e6dbc978878ea35_2276x1713,583ed9d74aa9
+47,308,what percentage of Menthol is mentinoed,8e6dbc978878ea35_2276x1713,6f4296932bb2
+48,308,What is the year mentioned in the Status?,8e6dbc978878ea35_2276x1713,e74826ab3663
+49,350,what is the name of the program ?,799e0c8dda7d0abb_2148x1695,ca934575f27f
+50,350,What is the name of the research program?,799e0c8dda7d0abb_2148x1695,4ce545327b5a
+51,350,Interdepartmental study comes under which heading,799e0c8dda7d0abb_2148x1695,9d5008fbdd4e
+52,350,what is the code number mentioned at the bottom of the page in reverse manner,799e0c8dda7d0abb_2148x1695,6f73a68a478c
+53,14388,Which university is referred in this page?,c2d7331a3127deff_1195x854,ff3433560f29
+54,14388,When was the 'Frank R. Blood Memorial Fund' begun?,c2d7331a3127deff_1195x854,56e7468bfba2
+55,306,Two cases each of Bucks Full Flavor and Lights have been received and submitted for which determinations.,d6ca27e67e068f6e_1706x2198,7373b0759455
+56,306,National starch is attempting to assess the adhesive incorporating Aromatek-150 with regard to which issue,d6ca27e67e068f6e_1706x2198,447772c2013c
+57,1982,Who is the Originator?,dcb864a38bd0eb6a_1728x2221,d403bf36fb99
+58,1982,What is the Delivery Date?,dcb864a38bd0eb6a_1728x2221,21e39a2dbdb3
+59,14388,What is the No specified at the bottom right corner?,c2d7331a3127deff_1195x854,d46bae2683bd
+60,1982,What is the General Ledger No.?,dcb864a38bd0eb6a_1728x2221,32da6ca706cc
+61,14388,What is the document date specified at the bottom right of document?,c2d7331a3127deff_1195x854,a1abddb92ece
+62,4891,What is the progress Report number?,97a870eaa1cb5843_1700x2280,729c39b09b14
+63,4891,Who is the client?,97a870eaa1cb5843_1700x2280,620928c70b20
+64,4891,Name the first Contact of Wyeth?,97a870eaa1cb5843_1700x2280,33dd9b576c3c
+65,4891,What is the email id of Jim Gurr?,97a870eaa1cb5843_1700x2280,f2d992326122
+66,349,What is the primary like of VSSS?,8b9df480fc9c141e_1706x2198,bb79aec76528
+67,349,what are the dislikes of VSSS?,8b9df480fc9c141e_1706x2198,6c9e7c97ad85
+68,349,What is the circumference of a regular Virginia Slims ?,8b9df480fc9c141e_1706x2198,c7af55a63ea7
+69,349,What was the second suggestion to improve the product?,8b9df480fc9c141e_1706x2198,186d9f536fe4
+70,4915,What is the page number?,d0f30c9a8ebcdb9b_6913x5382,1575c4cfd3ad
+71,4915,Was the treatment effective in treating hot flushes vs placebo?,d0f30c9a8ebcdb9b_6913x5382,f1c614ab4df2
+72,4915,Who has administered the treatment?,d0f30c9a8ebcdb9b_6913x5382,80cd2d791718
+73,4915,What is the type of data representation used (graph/table/list)?,d0f30c9a8ebcdb9b_6913x5382,7c9c8d5fb789
+74,361,What is the consumption of soft drink per capita?,78268403caf80ff5_1700x2280,40045c7d7866
+75,361,In which year did eight companies account for 84.1% of total soft drink sales?,78268403caf80ff5_1700x2280,7d94e822c944
+76,361,What is the sales percentage of The Coco Cola Company ?,78268403caf80ff5_1700x2280,2e11c3c519bb
+77,361,Which soft drink company has the lowest sales percentage ?,78268403caf80ff5_1700x2280,542d91f21035
+78,5523,What is the Page Number?,2c3d7d2d84883df4_1695x2200,1f3ba7324fd5
+79,5523,What is the brand name for the 23rd question?,2c3d7d2d84883df4_1695x2200,1f6aa8ba2313
+80,5523,What is the brand name for the 22nd question?,2c3d7d2d84883df4_1695x2200,c7a60724c5c0
+81,5523,What is the 9-digit number at the bottom?,2c3d7d2d84883df4_1695x2200,db4d72e23081
+82,7224,How many participants were selected from each school?,5b6f9a6c7970e3ea_1792x2290,aae8b588ebba
+83,7224,How many participants selected from University of California?,5b6f9a6c7970e3ea_1792x2290,0cd80d97de05
+84,7224,How many schools were represented by one student each?,5b6f9a6c7970e3ea_1792x2290,a126d299b940
+85,7224,How many parts are there in Final report?,5b6f9a6c7970e3ea_1792x2290,93642bf55d63
+86,7245,What are the dates of meeting?,beadac198d238872_1784x2285,b8242e4bee20
+87,7245,Where is the place of meeting ?,beadac198d238872_1784x2285,07dfdbef55d5
+88,7245,What are the timings of inauguration of meeting?,beadac198d238872_1784x2285,aca1589ed41b
+89,7245,What is the time duration of coffee break ?,beadac198d238872_1784x2285,affe09a65901
+90,4973,How many were given IVUS?,167b256831bd9c5f_2208x1716,f14cdba888d2
+91,4973,How many refused to continue in the study?,167b256831bd9c5f_2208x1716,eb8661f07279
+92,4973,"From the 100, how many of them had baseline angiogram?",167b256831bd9c5f_2208x1716,291306f5e616
+93,4973,"From the 103 who signed the consent form, how many were enrolled?",167b256831bd9c5f_2208x1716,e10dd9e00163
+94,4975,What is the text on the top right corner of the page?,135c038007a4b39b_1710x2203,b09a313f3c40
+95,4975,Which is the biweekly journal?,135c038007a4b39b_1710x2203,a20acf12e53e
+96,4975,Which journal has the highest circulation?,135c038007a4b39b_1710x2203,48a54124ca20
+97,4975,Which is the new journal?,135c038007a4b39b_1710x2203,0a37821abe6f
+98,4981,What was the medication given in the first treatment?,97c444631aebe0a9_6915x5386,76cda2a75a22
+99,4981,What was the medication given in the second treatment?,97c444631aebe0a9_6915x5386,359ef665e5d7
+100,4981,Was the first treatment effective?,97c444631aebe0a9_6915x5386,f1c614ab4df2
+101,4981,What is the adverse effects of using megestrol acetate?,97c444631aebe0a9_6915x5386,9f628be6cf23
+102,5297,How much is the Total Program Budget in $?,0288fb86f217f06b_1709x2202,7146ac2fe9f3
+103,5297,"Which Program has a Budget of $5,000?",0288fb86f217f06b_1709x2202,b5f2db125935
+104,5297,How much is the buget for '7 Posters (including production)' ?,0288fb86f217f06b_1709x2202,a3c5b4d1d2f7
+105,5297,What is the first budget listed under Publication Program Budget?,0288fb86f217f06b_1709x2202,27c3c38c888c
+106,5293,What is written within parentheses?,23bf49efdb2202e0_1712x2204,99f5c5a2053e
+107,5293,What is the budget for Symposia?,23bf49efdb2202e0_1712x2204,5603da191f45
+108,5293,What is the budget for Development of direct mail letter/visual to mechanical?,23bf49efdb2202e0_1712x2204,a059332e0fd9
+109,5655,What is violation of the law?,4184bd7eb7c668e7_1692x2245,80943dd54862
+110,5293,What is the heading of the page?,23bf49efdb2202e0_1712x2204,46d8d81692b6
+111,5655,"What causes lung cancer,according to surgeon general’s warning?",4184bd7eb7c668e7_1692x2245,d5c9ff6d4181
+112,5655,"What causes heart disease,according to surgeon general’s warning?",4184bd7eb7c668e7_1692x2245,e6035cc31cd3
+113,5655,"What may complicate pregnancy,according to surgeon general ‘s warning?",4184bd7eb7c668e7_1692x2245,1b5e92ae0d5d
+114,13850,Who is ‘serving the meat industry since 1906’?,c86b65bfc9fe1a67_1778x2284,f4b3afe67eb5
+115,13850,From which year onwards AMERICAN MEAT INSTITUTE serving the meat industry?,c86b65bfc9fe1a67_1778x2284,be4cad159584
+116,13850,To whom the ‘memorandum ’ is written ?,c86b65bfc9fe1a67_1778x2284,066e0a5f3111
+117,13850,What is the date on the memorandum?,c86b65bfc9fe1a67_1778x2284,0453bcdc9ad8
+118,7321,Who is the staff representative mentioned in the document?,9935c02fed318ca5_1775x2284,a55a432f06f1
+119,7319,what is the date of orientation meeting ?,f75c27fb1f21001f_1777x2282,ae5007e098e2
+120,7321,"What is the designation of John T. Shepherd, M.D.?",9935c02fed318ca5_1775x2284,e5b8c4b574af
+121,7319,who is the director of department of undergraduate medical education ?,f75c27fb1f21001f_1777x2282,62d69e653afa
+122,7319,what is the schedule time given for lunch in the given agenda ?,f75c27fb1f21001f_1777x2282,bf5d26a6918c
+123,5746,What is the ‘heading’?,a73cd00b28c481fe_1695x2200,f25d0fbd4194
+124,5746,Which is the ‘date prepared’?,a73cd00b28c481fe_1695x2200,663d62863d0f
+125,5746,What is the department name?,a73cd00b28c481fe_1695x2200,0a182a754dad
+126,5746,What is the ‘telephone number ‘?,a73cd00b28c481fe_1695x2200,df1dbcaf357b
+127,5326,What is the page number?,2ae04ec54f8be2d1_1700x2200,aa2393b424f2
+128,5326,What is SERM?,2ae04ec54f8be2d1_1700x2200,3f6f5070a0e1
+129,5326,What is subheading I ?,2ae04ec54f8be2d1_1700x2200,32f92156abd0
+130,5326,For which family of products is the Publication program being initiated?,2ae04ec54f8be2d1_1700x2200,af9d28a25725
+131,6144,What does the first picture show?,f64ae834d78f4c70_1653x2339,39db031a98dc
+132,6144,What is the name of the 'ready-to-eat gourmet cusine' range?,f64ae834d78f4c70_1653x2339,8c2abf56b8d7
+133,6144,What is the brand name of ITC's Atta?,f64ae834d78f4c70_1653x2339,55b517b58ab9
+134,6144,What is the brand name of ITC's snack food?,f64ae834d78f4c70_1653x2339,8bc52ea80e7b
+135,5374,"Which team has prepared the proposal based on the ""INTRODUCTION"" section?",f0b0ffbd48f8ae35_1696x2201,be8c08baba45
+136,5374,"From which year onwards ""Design Write"" started working with HRT Management Team based on ""INTRODUCTION"" second section?",f0b0ffbd48f8ae35_1696x2201,22e569a6c1c7
+137,5374,What is the first program developed and implemented by Design Write based on 'INTRODUCTION' second section?,f0b0ffbd48f8ae35_1696x2201,f733625a417c
+138,5374,"What is the program listed after ""Internal white papers"", based on 'INTRODUCTION' second section?",f0b0ffbd48f8ae35_1696x2201,72c7110b41b7
+139,536,in which year agency will come out with guidelines ?,c89bf4239db8f093_1700x2236,ec13715f11cd
+140,555,What type of policy is decribed in this document?,336b96ee63f31c76_1700x2236,a8c3047b848c
+141,555,What is the Policy No mentioned in the document heading?,336b96ee63f31c76_1700x2236,56a9a31e2454
+142,555,What does Policy No. 18  signifies?,336b96ee63f31c76_1700x2236,9305130d634f
+143,11955,What is the title of the given form?,274dcc340af9f282_1705x2267,9397db4c361f
+144,11955,What is the name of process owner?,274dcc340af9f282_1705x2267,e2473c8b9b16
+145,11955,What is the extension number?,274dcc340af9f282_1705x2267,f30fde08afd9
+146,11955,What is the name of Group Manager Marketing Operation?,274dcc340af9f282_1705x2267,b199aef0077c
+147,14601,What is the title of table 17?,0f6d11233607f772_1752x2250,80730ddb8c1f
+148,555,What is described in Article 3 of Chapter 1?,336b96ee63f31c76_1700x2236,6047efadb458
+149,10938,What is plotted along the y axis of fig 1?,9a403257aea78a84_1786x2284,3d87b1f0933e
+150,14601,What is the fat% for females in gymnastics?,0f6d11233607f772_1752x2250,942ea1caa843
+151,14601,"In which sport, do females have 20-30%  body fat?",0f6d11233607f772_1752x2250,684705e02579
+152,14601,What is the table number?,0f6d11233607f772_1752x2250,5af615add279
+153,1761,What is the % sucrose of sugar beets as the irrigation terminated by Aug 10?,81ad2dcf0e7a1c1f_1616x2094,700d54833822
+154,2362,What is the account no mentioned in this document?,2421500bbd5fa450_1692x2245,c66c88ca6fa5
+155,2362,What is the amount paid?,2421500bbd5fa450_1692x2245,6ec20dee86b6
+156,1761,What is the % sucrose of sugar beets as the irrigation terminated by Aug 21?,81ad2dcf0e7a1c1f_1616x2094,f4d423e94013
+157,6153,What is the number of Investor Services Committee meetings attended by A. V. Girija Kumar?,fd999aed50dd5b3c_1653x2339,6a07645d8d72
+158,6153,Who has attended the most no. Of Investor Services Committee meetings?,fd999aed50dd5b3c_1653x2339,cf0bb2a69f34
+159,1761,What is the % sucrose of sugar beets as the irrigation terminated by sep 1?,81ad2dcf0e7a1c1f_1616x2094,ea5221e96486
+160,6153,"What is the committee strength for the meeting held on 12th April, 2011?",fd999aed50dd5b3c_1653x2339,8b2f2930cac0
+161,6153,How many meetings did B. Sen attend?,fd999aed50dd5b3c_1653x2339,3c57bb254348
+162,5645,"In the first line, what is the first check box for?",549ece9fe70d3b83_1692x2245,f68c50d1ceda
+163,5645,Who is required to fill in the 'brand name'?,549ece9fe70d3b83_1692x2245,98d03b21cb0d
+164,5645,What is the heading of the first column of the table?,549ece9fe70d3b83_1692x2245,4f98c6bde079
+165,5645,If a 'new brand is replacing the existing brand' then what should be filled into the blank provided?,549ece9fe70d3b83_1692x2245,0cbd846ba88e
+166,5717,What is the planning form no.?,9dc822904c818673_1695x2159,4d8a15e3cc35
+167,5717,What is the department?,9dc822904c818673_1695x2159,7c9e60c26c70
+168,5717,What is the area of focus?,9dc822904c818673_1695x2159,e22810c568fd
+169,5717,What is the date of the form?,9dc822904c818673_1695x2159,0809256f9956
+170,5806,What is the first heading?,2fdff7988e9679f8_1692x2245,40920ef82428
+171,5806,How many program components are mentioned?,2fdff7988e9679f8_1692x2245,aa2393b424f2
+172,5806,What is the third 'objective'?,2fdff7988e9679f8_1692x2245,87251a7d9816
+173,5806,Of which program is this study guide a part of?,2fdff7988e9679f8_1692x2245,06b15ac5db6b
+174,536,Which place is good to start discussion on Global Safety Meeting?,c89bf4239db8f093_1700x2236,dbc71971c9f1
+175,377,What are the 2 'low-calorie sweetners that add to our enjoyment and choice of diet foods'?,900a3e30d0c2a96c_1522x3909,f9007d438a77
+176,2362,What is the account number?,2421500bbd5fa450_1692x2245,c66c88ca6fa5
+177,2362,What is the voucher number?,2421500bbd5fa450_1692x2245,cf6e15e32240
+178,2367,At what time is the arrival ?,6cf8a1487b71e3ff_1692x2245,7f386154c358
+179,6098,What is the name of the company mentioned just below the logo?,f384c7f7c9b05503_1800x2300,a908888868ab
+180,6098,What is the first heading?,f384c7f7c9b05503_1800x2300,ec911bdb41a2
+181,6098,What are the names of the 4 states mentioned in the end?,f384c7f7c9b05503_1800x2300,807627ed9c99
+182,6098,What is the page number?,f384c7f7c9b05503_1800x2300,303d7c623da1
+183,2367,What is date of arrival?,6cf8a1487b71e3ff_1692x2245,e3290a5c8ff8
+184,2367,How many calls is possible to Super market ?,6cf8a1487b71e3ff_1692x2245,e07a7a0626e4
+185,5940,What is the page number?,efb67cdcd4dc6833_1756x2258,542a1db437c5
+186,5940,What all are needed for energy?,efb67cdcd4dc6833_1756x2258,99370cdaf2ed
+187,5940,Which is pure carbohydrate?,efb67cdcd4dc6833_1756x2258,4f67b3358bc7
+188,5940,Which is the ‘milk sugar’?,efb67cdcd4dc6833_1756x2258,c5b00e1920b9
+189,2367,How many calls is possible to Banner ?,6cf8a1487b71e3ff_1692x2245,ba189cca10eb
+190,344,What type of 'correspondence' is this?,7508ce3b48923e95_1706x2198,62c74aa66cfc
+191,344,What is the date of correspondence?,7508ce3b48923e95_1706x2198,36ec89bea936
+192,344,To whom is the correspondence addressed to?,7508ce3b48923e95_1706x2198,3a2c6d5e3a70
+193,344,What is the 'subject' of correspondence?,7508ce3b48923e95_1706x2198,247e2f7a85a3
+194,377,What is the percentage of saccharin mentioned?,900a3e30d0c2a96c_1522x3909,9d5418997096
+195,377,What is the name of the center to which ingredient related queries can be sent?,900a3e30d0c2a96c_1522x3909,6858355d6a65
+196,377,Which company is the Coca-Cola USA a division of?,900a3e30d0c2a96c_1522x3909,8a4996ae93e1
+197,14759,"In the map what is at the top left corner, depicted using a symbol of a deer?",66295dcf8ff0617b_1428x1342,5de250e32559
+198,14759,Which city's map is this?,66295dcf8ff0617b_1428x1342,cf00ce145cd1
+199,14759,"Give the number of the road on the North eastern side, which runs north-south?",66295dcf8ff0617b_1428x1342,ed2bf97c0d81
+200,14759,Which landmark is numbered 2?,66295dcf8ff0617b_1428x1342,6fca7018ceeb
+201,693,Is Michael the corresponding author?,d05166ae5197c76e_1700x2200,720aa6324194
+202,693,What is the form name?,d05166ae5197c76e_1700x2200,540221eebdd4
+203,693,How many sections does the form have?,d05166ae5197c76e_1700x2200,aa2393b424f2
+204,693,What is the corresponding author's name?,d05166ae5197c76e_1700x2200,4045f1931f27
+205,14753,What is the fare amount?,6f7fcb1804ca84d6_1772x2264,d9f24822d3ce
+206,14753,What is the taxt amount?,6f7fcb1804ca84d6_1772x2264,47c091be7a6c
+207,14753,What is the total including tax?,6f7fcb1804ca84d6_1772x2264,452fe891c15e
+208,14753,What is the name of the airline company?,6f7fcb1804ca84d6_1772x2264,e98809f6906c
+209,14743,How much is the handling charge?,7958909ab8c6225f_1589x1632,c8a3544b9a9c
+210,14743,What is the invoice no.?,7958909ab8c6225f_1589x1632,66f926a6d14b
+211,14743,What kind of slip is this?,7958909ab8c6225f_1589x1632,10db0f804bbb
+212,14743,What is the weight of the shipment?,7958909ab8c6225f_1589x1632,69b09f03c879
+213,14814,What is the invoice number or date on the ‘statement of remittance’?,4da8e71eb644ad53_1520x636,ebcaf34e80ce
+214,14814,What is the net amount  on the ‘statement of remittance’?,4da8e71eb644ad53_1520x636,04002ee4efac
+215,14814,What is the reference number for correspondence?,4da8e71eb644ad53_1520x636,5e79c6ed7095
+216,14814,What is the date on the ‘statement of remittance’?,4da8e71eb644ad53_1520x636,a84674c58a92
+217,14731,What is the shaded segment in the pie chart?,a085f9f8d6956e91_1782x2298,761cd38083f3
+218,14731,What is the largest expense component in the year 1969?,a085f9f8d6956e91_1782x2298,a1c71797311b
+219,14731,What is the percentage of expenses for materials?,a085f9f8d6956e91_1782x2298,356ba8f84f0a
+220,14731,What is the name of the association ?,a085f9f8d6956e91_1782x2298,f2161c42229f
+221,3203,What does the heading of the document say?,0962c5741ac40a9f_1692x2245,91b551799799
+222,3203,What is the name of the Brand?,0962c5741ac40a9f_1692x2245,dcbba1795a69
+223,3203,Are there any CONSUMER OFFERS?,0962c5741ac40a9f_1692x2245,72cde66d9fb3
+224,3203,Who is on the CC list?,0962c5741ac40a9f_1692x2245,65e238a5d8f2
+225,14685,What time is the swimming?,2ccc13d3b6a8df31_1756x2254,22f68f95f92d
+226,14685,At what time does the lunch start?,2ccc13d3b6a8df31_1756x2254,2f65f6fa2604
+227,14685,What is scheduled at 7:00?,2ccc13d3b6a8df31_1756x2254,ed03365acf22
+228,14685,What is scheduled at 12:15?,2ccc13d3b6a8df31_1756x2254,e27dcda6fd45
+229,592,What is the column no.?,298f43dcbbf2b6fd_2200x1736,de735575068c
+230,592,What is the strategic Intent?,298f43dcbbf2b6fd_2200x1736,1fb9fbaef9c7
+231,592,What is the name of the organization?,298f43dcbbf2b6fd_2200x1736,80afa6488731
+232,885,"What is the name of the second creditor listed in the table under ""Liabilities""?",8f426a6d19d4acc0_2339x1653,629cd8c3dc88
+233,885,"How much is the interest rate for the second credit listed under ""Liabilities""?",8f426a6d19d4acc0_2339x1653,9b726de5dbe0
+234,592,What is written above 'ACTOS' ?,298f43dcbbf2b6fd_2200x1736,1329a684bb49
+235,885,What is the term for the first liability listed here?,8f426a6d19d4acc0_2339x1653,048a277ed7f2
+236,885,What type of liability is the second one according to the table at the end?,8f426a6d19d4acc0_2339x1653,3d3afda5c750
+237,1787,What is the date mentioned in the top of the document ?,bc791f61288c1d2e_926x1678,7abba7b17bae
+238,6128,What is the name of the company?,826f0dc461400ed4_1653x2339,031e312be370
+239,6128,What does OGL denote?,826f0dc461400ed4_1653x2339,be13e15cc6dd
+240,6128,What is the full form of GATS?,826f0dc461400ed4_1653x2339,ddbc78380706
+241,6128,What is the page number?,826f0dc461400ed4_1653x2339,8264d4680a46
+242,758,What is footnote 36?,83d432edd340f6fd_1700x2200,bb17a6eff9fe
+243,758,What is the page number?,83d432edd340f6fd_1700x2200,06881e01b7bf
+244,758,What is subheading A?,83d432edd340f6fd_1700x2200,a127e5798fd9
+245,758,What is subheading B?,83d432edd340f6fd_1700x2200,7820c0b2ce48
+246,6206,Whose name has been striked out from the list?,5533ab55c9093db8_1759x2253,1669ff0bc457
+247,6206,Which category does Mitchell Brock come under?,5533ab55c9093db8_1759x2253,e405f6a8d214
+248,6206,Which category does Mr. Ramon Castroviejo come under?,5533ab55c9093db8_1759x2253,54c4f0b7e34e
+249,6206,At what time was the meeting called to order?,5533ab55c9093db8_1759x2253,bbaab03facfb
+250,764,What type of information should EPA use to identify conditions of use for inclusion in scoping?,6427e4fbd5eb4f8e_1700x2200,b398912ccc9c
+251,764,What is the page number?,6427e4fbd5eb4f8e_1700x2200,97413096778a
+252,764,In tort cases what is the limit of liability?,6427e4fbd5eb4f8e_1700x2200,4fb4f90a257a
+253,764,What is the full form of EPA?,6427e4fbd5eb4f8e_1700x2200,d7e9059b5824
+254,768,What is the date at the top of the page?,373edf59c9a5add8_1700x2200,2fea67e90cbb
+255,768,What is the page number?,373edf59c9a5add8_1700x2200,c75f0e0e797a
+256,768,What is the name of the lady mentioned at the top left of the page? ?,373edf59c9a5add8_1700x2200,fb0722979276
+257,768,What is the name of the gentleman mentioned at the top of the page?,373edf59c9a5add8_1700x2200,7834fa888f25
+258,13633,"How much is the total expenditures of Swanson Center for Nutrition,Inc. in working 1982 budget?",34c592ab5c0521d2_1770x2270,7fbfeec2e77f
+259,13633,"How much is the total income of Swanson Center for Nutrition,Inc. in working 1982 budget?",34c592ab5c0521d2_1770x2270,f2cb52a7162b
+260,13633,"How much is the total project support expenditure  of Swanson Center for Nutrition,Inc. in working 1982 budget?",34c592ab5c0521d2_1770x2270,cee6116c686f
+261,13633,"How much is the total center support expenditure of Swanson Center for Nutrition,Inc. in working 1982 budget?",34c592ab5c0521d2_1770x2270,765da02fed27
+262,14284,What is written at the bottom of the ‘flowchart’?,4235b4084590cb14_2181x1678,0df326b3a7ac
+263,14284,What is written inside  the bottom right end box of the ‘flowchart’?,4235b4084590cb14_2181x1678,209c51097798
+264,5687,What is the subject mentioned in this document?,a6606c7cee36ddca_1695x2200,0e3e25dbe810
+265,5687,Who is the Originator as per the dcoument?,a6606c7cee36ddca_1695x2200,177e098db650
+266,5687,What is the Date prepared as per the document?,a6606c7cee36ddca_1695x2200,a8b6570710c1
+267,12420,What is printed below the logo in the bottom left corner?,b40fde8f1ec75aa7_2000x1500,148712856677
+268,8505,Which agency's Nutrition survey is this?,c667ce852c52734a_1662x2133,7e526f1469bc
+269,12420,What is the page number written in the bottom right corner?,b40fde8f1ec75aa7_2000x1500,b373436e858c
+270,12420,What is the minimum wage rate in Montana?,b40fde8f1ec75aa7_2000x1500,040aaba9afaa
+271,6573,"Which label is printed on the right of ""SUBJECT"" ?",92e4c4a2bdf8b955_904x725,ab14ba606607
+272,6573,"Which description comes under the label ""NAME""?",92e4c4a2bdf8b955_904x725,f2037b5cda62
+273,12420,What is the name of a person given in the title?,b40fde8f1ec75aa7_2000x1500,90c3d9170ebc
+274,6573,"Which country's document is this based on the ""Printed"" details at the footer?",92e4c4a2bdf8b955_904x725,0b0adc13590b
+275,8421,When is the Opening : Invocation?,445436c7da74c6a4_1787x2284,e67ac78a3bed
+276,306,which study was done to evaluate the MUL blend with 50% expanded,d6ca27e67e068f6e_1706x2198,2d1180e2f05b
+277,306,Monadic Menthol pOL-0637 cigarettes shipment is scheduled for which week,d6ca27e67e068f6e_1706x2198,d8e557a398c2
+278,4826,What is the year mentioned on the page?,11dcb09f58c79f3b_1701x2386,f64e1e3411cc
+279,2192,What is the SUBJECT mentioned in the document?,f2cabc7697aa1c87_1692x2245,69f09a031442
+280,2192,What is the Objective given in the document?,f2cabc7697aa1c87_1692x2245,fa2136283d79
+281,2192,What is the promotion timing as per the document?,f2cabc7697aa1c87_1692x2245,7e2abde1f15e
+282,2192,Who are the ‘eligible participants’ according to the document?,f2cabc7697aa1c87_1692x2245,f1dc03fa4437
+283,1286,Who is J.R.O’ Connell?,b267e8bbc8ff85ae_1712x2206,72ac204dd1a0
+284,1286,What is the telephone number given?,b267e8bbc8ff85ae_1712x2206,701cfc55ef29
+285,1286,Who is the letter addressed to?,b267e8bbc8ff85ae_1712x2206,cf43c216034b
+286,1286,What is the zip code given?,b267e8bbc8ff85ae_1712x2206,6b6aea4cfb82
+287,1982,What is the PPS No. ?,dcb864a38bd0eb6a_1728x2221,840de459f885
+288,5743,What is the title of the document ?,5fcac91c78206432_1695x2159,3e5038391484
+289,5743,What is the R&D TEST NO?,5fcac91c78206432_1695x2159,70aa37530149
+290,5743,What is the quantity that is required?,5fcac91c78206432_1695x2159,c2237f27abd7
+291,5743,What is substrate type ?,5fcac91c78206432_1695x2159,89cc2c3150e6
+292,1125,Who is Sharon David?,a5ed9d6d3707c25c_1763x2264,97863bba2099
+293,1125,How many rooms have been reserved  by ‘the great western sugar company ‘?,a5ed9d6d3707c25c_1763x2264,bbcffde47f10
+294,1125,Who is Mr.R.T.Makie?,a5ed9d6d3707c25c_1763x2264,7bf3eb4263de
+295,1125,What is the designation of the person who has signed this letter?,a5ed9d6d3707c25c_1763x2264,236c0e45c783
+296,5755,What is the RFC number ?,3c3a261fee913b5f_1695x2200,35725efc3042
+297,5755,What is the Telephone No. ?,3c3a261fee913b5f_1695x2200,eb234c552f60
+298,5755,What is the date of preparation ?,3c3a261fee913b5f_1695x2200,a8578dd4fb4c
+299,5755,What is the name of the originator ?,3c3a261fee913b5f_1695x2200,c76166d00138
+300,6751,To Whom is this  addressed to?,1e2925ae478db1b2_898x1144,3a6a29b10450
+301,6751,What was the date on the slip?,1e2925ae478db1b2_898x1144,be7ca8172e33
+302,6751,What time is mentioned on the slip?,1e2925ae478db1b2_898x1144,a175679d27c0
+303,6751,"What is the phone number given in the ""Phone"" field?",1e2925ae478db1b2_898x1144,bb2128427abf
+304,5759,What type of receipt is the document ?,148fc06a8b262c49_1692x2245,93693414adc1
+305,5759,How many number of copies is mentioned in the document?,148fc06a8b262c49_1692x2245,4d8a15e3cc35
+306,5759,What is the name of the person to whom the receipt should be delivered ?,148fc06a8b262c49_1692x2245,521648bce421
+307,5759,What is the name of the person who has send the receipt?,148fc06a8b262c49_1692x2245,c3c40cef0889
+308,6743,What is the date stamped on the letter?,19251af28c70c434_1686x2386,a988cc1f6bdd
+309,6743,How has Dr. Allen addressed Dr. Darby in the salutation?,19251af28c70c434_1686x2386,50824ded4d10
+310,6743,What is the subject of the letter ?,19251af28c70c434_1686x2386,6929d5ed8fdc
+311,6743,Who is going with Dr. Allen to San Diego?,19251af28c70c434_1686x2386,8732fcbd6ebd
+312,12473,What image is given on the right in Fig 1?,9dc785c22788ea73_1653x2339,848e22938f95
+313,3361,What is the Fax Number ?,b87242fb1ad9d3ec_1692x2245,3a4d2deaca1e
+314,12473,What number is printed at the bottom middle of the page?,9dc785c22788ea73_1653x2339,02e2e3d87ed7
+315,6793,What is the title of the table?,d7d073fdf6620245_1761x2245,400de4702cc7
+316,6793,What does ND denote?,d7d073fdf6620245_1761x2245,93c1921a67d0
+317,6793,What is the first Amino Acid in the table?,d7d073fdf6620245_1761x2245,989bcf8e3b3a
+318,6793,What is the last Amino Acid in the table?,d7d073fdf6620245_1761x2245,8a26e0a49a95
+319,12473,What does Fig.2 represent?,9dc785c22788ea73_1653x2339,00389621a4a3
+320,1217,What type of analysis is this?,8e77b1c1db36cb25_1660x2166,21fa7b703c01
+321,1217,What is the ‘kind of water’ given in water analysis form?,8e77b1c1db36cb25_1660x2166,b485ab53f590
+322,1217,What is the pH?,8e77b1c1db36cb25_1660x2166,6885ef8f31df
+323,1217,What is the ‘description of sample’ in the form ?,8e77b1c1db36cb25_1660x2166,b9c285754fcb
+324,1298,Who is Charlotte McDaniel?,5fcf8531ec91e3d4_1686x2170,07f1af647526
+325,1298,To whom the letter is addressed to?,5fcf8531ec91e3d4_1686x2170,9e71435734f9
+326,1298,How much currency is enclosed with the ‘letter’?,5fcf8531ec91e3d4_1686x2170,7855bf57972d
+327,1298,What is the zip code?,5fcf8531ec91e3d4_1686x2170,1622e5d20a80
+328,1841,Who is Policy analyst in CEI?,958eeb49d7343f60_2209x1711,226f1d7b1efd
+329,6855,Who was the chairman of the meeting?,349725eb7a5c28d5_1795x2297,ad60f05dbc25
+330,6855,What is the short form for Esquire?,349725eb7a5c28d5_1795x2297,193d08ad1422
+331,6855,Who is the guest at the meeting?,349725eb7a5c28d5_1795x2297,9be840f055c6
+332,6855,Was Mr. William J. Darby present or absent for the meeting?,349725eb7a5c28d5_1795x2297,403d1cca37d6
+333,5791,What is the name of the board on the form ?,a0d26cbc04cfe6a9_1692x2245,f5cafa9672f0
+334,5791,What is the name of the Lobbyist ?,a0d26cbc04cfe6a9_1692x2245,b935f05a3abd
+335,5791,What is the business telephone number ?,a0d26cbc04cfe6a9_1692x2245,426491142f6e
+336,3361,What is the date on which the letter was mailed?,b87242fb1ad9d3ec_1692x2245,614232340486
+337,5791,What is the name of the city ?,a0d26cbc04cfe6a9_1692x2245,9d85e6b01cce
+338,7040,What is date mentioned at the top of the document?,8ab4663084c89fc7_1613x2109,d1eef5fa9137
+339,7040,What is the title of the page?,8ab4663084c89fc7_1613x2109,aee99312c6dd
+340,7040,who is the Editor?,8ab4663084c89fc7_1613x2109,8e7455590268
+341,7040,Who is Dr. Robert Good by profession?,8ab4663084c89fc7_1613x2109,0d1482af3bb3
+342,1340,To whom the ‘letter’ is written ?,4e50a0154e1954a4_1670x2171,6999295969ff
+343,1340,Who wrote the ‘letter’?,4e50a0154e1954a4_1670x2171,9eda95f3cb1d
+344,1340,Who is Carolyn Walden?,4e50a0154e1954a4_1670x2171,bb747d567f29
+345,1340,What is the telephone number given at the bottom of the ‘letter’?,4e50a0154e1954a4_1670x2171,b43ac954fa46
+346,1861,What is the room number mentioned?,d96f8e0b31ed82a0_1649x2133,7289f9c87ec0
+347,1216,What is the deposit account number?,657751ea736d919e_1705x2218,e1027fcc2c03
+348,1216,What is the Not number ?,657751ea736d919e_1705x2218,dde171fcbae3
+349,1216,To which divison is the document been send?,657751ea736d919e_1705x2218,10aaad594014
+350,1216,What ist the name of the printing office?,657751ea736d919e_1705x2218,45c8acb01c6e
+351,9679,What is hotel bill?,742d4207603d49f0_1786x2286,d9fad2ad1d06
+352,7232,Which food category do juices come under?,0ac4cc1b4e83badb_3042x1164,65c6a15c97f3
+353,7232,Which food category do biscuits come under?,0ac4cc1b4e83badb_3042x1164,bc95c2e36e7e
+354,7232,Which food category do sherbets come under?,0ac4cc1b4e83badb_3042x1164,aceed9cb18a1
+355,7232,What meats are not acceptable?,0ac4cc1b4e83badb_3042x1164,dde00bb7e077
+356,7277,What is the main heading on the page?,5fa9addbc50dfe4f_1782x2281,5eedf21d157f
+357,7277,What is the first subheading ?,5fa9addbc50dfe4f_1782x2281,f4e2c48ff792
+358,7277,What is the last subheading?,5fa9addbc50dfe4f_1782x2281,f567b182364d
+359,7277,How many points are there under 'Present functions'?,5fa9addbc50dfe4f_1782x2281,345a83050400
+360,1284,What is the date mentioned in the document?,03ed9557d50a2ce9_1697x2209,d8a1150a432b
+361,1284,Who is the Director ?,03ed9557d50a2ce9_1697x2209,41255992f14a
+362,5687,Which Company's Authorization Request is this?,a6606c7cee36ddca_1695x2200,744c2177bd50
+363,10467,What is the table number?,896f060be840c5ab_3340x2192,9b3c5211c983
+364,10467,How many children are attending school?,896f060be840c5ab_3340x2192,0a76baafe9da
+365,7332,What is the problem mentioned?,c1fa29f09792a3de_1690x2188,4bed7d6b2a11
+366,7332,What is the group no.?,c1fa29f09792a3de_1690x2188,cd314db7dfba
+367,7332,Which is the first level of technical personnel mentioned?,c1fa29f09792a3de_1690x2188,a93987b92aa0
+368,7332,Where is Hebrew University located?,c1fa29f09792a3de_1690x2188,38362c7dbea7
+369,10467,What is the percentage of Bilateral edema of male children between 15-19 years?,896f060be840c5ab_3340x2192,d12fbe15838e
+370,10022,When is single intravenous injection administered?,913bbe103f3c6af6_1784x2284,10c40ec2e26b
+371,10467,Whats is the year on the table?,896f060be840c5ab_3340x2192,0fda7ad4fb7f
+372,7373,How many points are there in the sub-agenda?,3e5103c4e748d5b1_1785x2284,07f7f85b2a38
+373,7373,What is GPC?,3e5103c4e748d5b1_1785x2284,9f78590d8a63
+374,7373,What is the day and date mentioned?,3e5103c4e748d5b1_1785x2284,0b2bea32beb8
+375,7373,What is the time mentioned?,3e5103c4e748d5b1_1785x2284,ed11055dd788
+376,12473,Specify the picture shown on the left in Fig 1?,9dc785c22788ea73_1653x2339,2828d7e68c0f
+377,8421,When is the Registration and coffee?,445436c7da74c6a4_1787x2284,325ec19b3459
+378,8421,When is the break?,445436c7da74c6a4_1787x2284,5c2d59b37cce
+379,8421,When is the Adjournment?,445436c7da74c6a4_1787x2284,ae1c03d66574
+380,7374,Which group's report is it?,6d68e9ce80cdf133_1689x2184,5c22f4eed9e8
+381,7374,What is the group no.?,6d68e9ce80cdf133_1689x2184,cf18118be144
+382,7374,What is the problem of group one?,6d68e9ce80cdf133_1689x2184,8650e5e763ed
+383,7374,How many suggestions are offered for the problem?,6d68e9ce80cdf133_1689x2184,445fded764e8
+384,1432,In which hotel are the reservations made ?,ff996269baac6542_1712x2210,cd04f0a39ac2
+385,1432,Who has the first reservation at Aspen Square?,ff996269baac6542_1712x2210,ff19509464e0
+386,1432,For which dates are the reservations made for?,ff996269baac6542_1712x2210,adcfd48b2a09
+387,1432,Who is the first couple in the reservation list?,ff996269baac6542_1712x2210,31b4419239a1
+388,1431,"What is the mailing address of D. LaMar Christy, Jr.?",511e6dd9f9236b9f_2216x1702,8a7509d93976
+389,1431,What is the title of Richard Crawfis?,511e6dd9f9236b9f_2216x1702,a587d2c1b8c6
+390,1431,What is the 'Name of Guest'  who comes from Ohio Power Organisation?,511e6dd9f9236b9f_2216x1702,00827004a3a5
+391,1431,Which city does all the guests come from ?,511e6dd9f9236b9f_2216x1702,56b383b8f5a0
+392,1911,what is the effective date ?,5d91ac7666484810_1716x2213,3e2aa611f9e9
+393,1911,who is the RJRT authorised agent?,5d91ac7666484810_1716x2213,3290b7ecb936
+394,7666,What is the page number?,4266cc75800356d6_1689x2240,06881e01b7bf
+395,7666,What is the name of the island mentioned at the top?,4266cc75800356d6_1689x2240,a4ef54f1e040
+396,7666,What is the famous Hawaiian quilting patterns?,4266cc75800356d6_1689x2240,d0d0d438fa53
+397,7666,How many different styles of Hawaiian clothes are advertised?,4266cc75800356d6_1689x2240,e10dd9e00163
+398,6209,In which place the event was scheduled?,b73712e536983fc2_1768x2255,ff356699a3d9
+399,1911,to whom terry whitson is delivering ?,5d91ac7666484810_1716x2213,4ce7f4a897e8
+400,1911,who is the grower?,5d91ac7666484810_1716x2213,fd0f829d001c
+401,6209,In which date the OPENING SESSION was planned?,b73712e536983fc2_1768x2255,c596964e7b32
+402,6209,Which event was arranged at 7:00 P.M.?,b73712e536983fc2_1768x2255,3ffc4d737c0c
+403,12966,What is the name of the city printed on the top right corner of the page?,88f7067096a74798_838x1090,c9bdb989986c
+404,12966,Which date is printed on this mail?,88f7067096a74798_838x1090,5e7809f22be2
+405,6209,What is the number(#) given at the bottom of the document ?,b73712e536983fc2_1768x2255,3e78946368bf
+406,12966,Who is the sender of this mail?,88f7067096a74798_838x1090,433b1b7e7425
+407,12966,Who is the recipient of the mail?,88f7067096a74798_838x1090,edb4faa24a26
+408,1284,What is the name of the company?,03ed9557d50a2ce9_1697x2209,9ca1c0d31266
+409,1284,What is the number of the street?,03ed9557d50a2ce9_1697x2209,f67eb7934ead
+410,14284,What is written inside  the bottom left end box of the ‘flowchart’?,4235b4084590cb14_2181x1678,f7431d86b683
+411,14284,What is the name written next to ‘Director’?,4235b4084590cb14_2181x1678,53e40f3aedd9
+412,4024,Who has sent the Fax ?,2a159a65c1fb2c02_1692x2245,954b53e76e66
+413,4024,what does HEPA stand for ?,2a159a65c1fb2c02_1692x2245,551e377101e5
+414,4024,EVAP is the name of what program ?,2a159a65c1fb2c02_1692x2245,b6ec3eea8a0e
+415,4024,When is the letter dated ?,2a159a65c1fb2c02_1692x2245,3f57cf7f8dac
+416,3361,What is the name of the addressee?,b87242fb1ad9d3ec_1692x2245,03a5895a8e83
+417,10703,Which U.S. department is mentioned in the document?,5821833ae8e901f6_1272x1916,d7e81e1c4947
+418,1997,What is the birth date of the person who filled this form?,b2e9793d5b72b858_1692x2245,269a3d592450
+419,1997,When did this person fill this form?,b2e9793d5b72b858_1692x2245,e0351e1154be
+420,1997,What is this person's regular brand?,b2e9793d5b72b858_1692x2245,9b102f0a30b6
+421,1997,Who filled this form?,b2e9793d5b72b858_1692x2245,f2067a5697ac
+422,2031,What is the objective for segment 1A?,e4e865dd98420e1e_2201x1700,e7e7f07aed7c
+423,2031,What is the objective for markets where KOOL is weak?,e4e865dd98420e1e_2201x1700,af5fa62ce597
+424,2031,In which segment does the state which is on the north western corner fall?,e4e865dd98420e1e_2201x1700,3b09f52a6052
+425,2031,Southern states are mostly in which segment?,e4e865dd98420e1e_2201x1700,80c20b115d6e
+426,1971,Which day is 1 September 2006?,87a5c19d1a301a92_2201x1702,4f4256b1787d
+427,1971,On which day of the week is the only holiday in this month?,87a5c19d1a301a92_2201x1702,dbd9b270fda7
+428,1971,How many days are there in this month?,87a5c19d1a301a92_2201x1702,6a07645d8d72
+429,1971,Which year is this?,87a5c19d1a301a92_2201x1702,4abdd8e40fef
+430,2002,When was RJRT/BAT meeting held?,99b2ab1ec475a6a7_1700x2200,7f87122e07fb
+431,2002,"Where in Winston-Salem ,NC accommodation arranged?",99b2ab1ec475a6a7_1700x2200,a857e563074d
+432,2002,What is the phone number of ‘Brookstown Inn’?,99b2ab1ec475a6a7_1700x2200,deb96e6fd629
+433,2002,What is the Fax number of ‘Brookstown Inn’?,99b2ab1ec475a6a7_1700x2200,564dad200048
+434,13163,What was the name of the person the letter written to?,09a36704e65e28b7_844x1106,f1a55940361f
+435,13163,"Among the names given at the bottom, who is from New York?",09a36704e65e28b7_844x1106,80cd4b29204b
+436,13163,Which city is  mr. manuel E. Rionda from?,09a36704e65e28b7_844x1106,69c362059acd
+437,13163,Which place Louis V.Place jr. from?,09a36704e65e28b7_844x1106,374a2b222758
+438,10771,What is the name of president?,9b4abaf98585b053_2271x1790,ce95ab8bb5f5
+439,10771,National Academy of Sciences - National Research is administrated by which Division?,9b4abaf98585b053_2271x1790,9aba2bc54cf9
+440,10771,In which year National Research Council was organised ?,9b4abaf98585b053_2271x1790,a0e62c251037
+441,10771,What is the year shown inside the right side box,9b4abaf98585b053_2271x1790,e456c2dfa412
+442,2092,What is the 12 digit Marketing Card Number?,7a7ba637ea2ca9e6_2213x1717,dcdd9bfaa571
+443,2092,"What is the ""Payee Name""?",7a7ba637ea2ca9e6_2213x1717,0f82c4a30634
+444,2092,"How much is  ""Pay Percent%""?",7a7ba637ea2ca9e6_2213x1717,e05cbb33c8d0
+445,13182,What is the name of the person to whom the letter is addressed?,a6bacacfb269ad40_841x1096,71e1d465a6e5
+446,13182,What copy of the wage order is enclosed with the letter?,a6bacacfb269ad40_841x1096,58d0f5c062bd
+447,13182,Which is the industry for which the wage order is set at a minimum of 40 cents per hour?,a6bacacfb269ad40_841x1096,62c26549dfcb
+448,13182,Which is the city from where the letter is send?,a6bacacfb269ad40_841x1096,7ff29928652e
+449,2092,Is the farm irrigated?,7a7ba637ea2ca9e6_2213x1717,0cb77623dfc1
+450,1942,Which year's data is this?,5d3b9bb806952947_2200x1701,2291c9a8a26d
+451,1981,what is the name of the market?,3b0455cc07061460_1715x2212,991617f8dc48
+452,1981,what is the name of the corporation?,3b0455cc07061460_1715x2212,95dbe02f9445
+453,1981,What is the venue address?,3b0455cc07061460_1715x2212,3c187e2bab0c
+454,1981,what is the venue office phone#,3b0455cc07061460_1715x2212,2fa12af2bba2
+455,8322,What is the page number?,599560bb6a35d7e5_1770x2265,8a1a55db7f49
+456,8322,What is the day and time of the session?,599560bb6a35d7e5_1770x2265,258b5a69f0c3
+457,8322,What is the meeting on?,599560bb6a35d7e5_1770x2265,3a61e7247a23
+458,8322,Who is the moderator?,599560bb6a35d7e5_1770x2265,c4990175deed
+459,14620,What time is the ‘registration’ according to the program?,b8a0c57b5bf659d2_1764x2260,26c34af4dd87
+460,14620,What time is the ‘General discussion ’ according to the program?,b8a0c57b5bf659d2_1764x2260,9863648dbbcd
+461,14620,"Where is ‘ joint meeting- Chairman, W.J.Darby’ held?",b8a0c57b5bf659d2_1764x2260,c927777b64d7
+462,6275,What is name of company?,baab9b8beb3c9a2c_1752x2248,70f54e8e4b6d
+463,6275,What is date of document?,baab9b8beb3c9a2c_1752x2248,21be4b4e7713
+464,6275,What is value of Swanson Interests ?,baab9b8beb3c9a2c_1752x2248,7482a5357d5d
+465,6275,What is total firm income?,baab9b8beb3c9a2c_1752x2248,5e248d58da42
+466,14620,Who is the “speaker” in the 14th annual meeting of FPC and the Liaison panel?,b8a0c57b5bf659d2_1764x2260,e98e660ab35b
+467,3444,What is the first subheading on the page?,84cfd887e4364633_1692x2245,1f434e4f31c7
+468,3444,"Among the subheadings, which one is concerning the newly enacted government laws ?",84cfd887e4364633_1692x2245,0dc864c930fa
+469,3444,In which state is RJRT located ?,84cfd887e4364633_1692x2245,c0a84bcf5bf2
+470,3444,In which state is Speedway located ?,84cfd887e4364633_1692x2245,7e9ab1e266db
+471,13573,When is the Meeting?,3d5dfb98858f1c05_1702x2319,f1d02b9cf5cc
+472,13573,What time is the Meeting?,3d5dfb98858f1c05_1702x2319,e2d3ef6b5ab7
+473,13573,"Who is the author for publication ""Climacteric""?",3d5dfb98858f1c05_1702x2319,3eff14eab3da
+474,13573,"Who is the author for publication ""Maturitas""?",3d5dfb98858f1c05_1702x2319,e4d372395d0d
+475,2006,What is the Email mentioned in the header?,bf14ef68f2a623e2_1702x2202,b08fef228d32
+476,2006,What is the email id of Ryan James Potts?,bf14ef68f2a623e2_1702x2202,b08fef228d32
+477,1952,"What is the ""Payee Name""?",33162159ca826964_2214x1717,eafc4d607640
+478,1952,"What is the ""Payee City""?",33162159ca826964_2214x1717,11c4a9e4bf32
+479,1952,What is the Zip Code?,33162159ca826964_2214x1717,9bd40adf5730
+480,1952,What is the Effective date?,33162159ca826964_2214x1717,51bec92b0a8a
+481,1954,What is the Total Volume?,66707b82bb264949_2223x1730,ce4c32f76b09
+482,1954,"What is the ""Conversion Rate"" for ""Retail BSGSF""",66707b82bb264949_2223x1730,cd8b642d2fcf
+483,1954,"What is the ""Conversion Rate"" for ""Event""?",66707b82bb264949_2223x1730,99944bf07088
+484,1954,"What is the ""Volume (MM)"" for ""Retail BSGSF""?",66707b82bb264949_2223x1730,dea0f3260c51
+485,2006,"In which university, Ryan James Potts did his Post Doctoral Research?",bf14ef68f2a623e2_1702x2202,b89137b5eb29
+486,1961,What is the Venue Name?,eff9328d9a1c5477_1705x2204,670e52aea4ab
+487,1961,What is the Venue Owner Name?,eff9328d9a1c5477_1705x2204,bde4c22efee9
+488,1961,What is the Venue Address?,eff9328d9a1c5477_1705x2204,0037d3e11460
+489,1961,What is the Venue Code?,eff9328d9a1c5477_1705x2204,513a77b2f6d7
+490,2006,Where was Ryan working during 2001-2004?,bf14ef68f2a623e2_1702x2202,2b414272b6d5
+491,1966,What is the Proposal # ?,cc564e6ebeca9b59_1718x2214,04527ba0710b
+492,1966,Who is the supplier?,cc564e6ebeca9b59_1718x2214,ac2aaff33098
+493,10305,What is the alphabet at the top right corner of the page?,ce92d077a8c8f6a9_840x1098,5c24fc1df56d
+494,8451,What is the name of the person at the top of the page?,faf33000792d5937_1775x2281,25f09622c090
+495,8451,When is the first talk on the first day?,faf33000792d5937_1775x2281,6330d174ca47
+496,1966,"What is the Total ""M/A/R/C Cost""?",cc564e6ebeca9b59_1718x2214,e7715b621944
+497,1966,"What is the ""M/A/R/C Cost"" for ""Study Preparation""?",cc564e6ebeca9b59_1718x2214,f14bf931eb75
+498,10305,What is the source of information?,ce92d077a8c8f6a9_840x1098,fa1a0c80a2d1
+499,8451,When is the first talk on 2nd day of meeting?,faf33000792d5937_1775x2281,3aef8313ca22
+500,8451,When does the talk end on the final day of the meeting?,faf33000792d5937_1775x2281,ae1d1304a030
+501,2101,what  is the date of updated?,ea0507d2d708cf47_1703x2202,0d01f0f80e67
+502,10307,What % of the respondents said No ?,c9f89f0e9e58e1d4_1830x2305,41b5e4a6ba2c
+503,10307,What % of the men said No ?,c9f89f0e9e58e1d4_1830x2305,e109016fcff6
+504,8505,What is survey period?,c667ce852c52734a_1662x2133,c69ac27250d5
+505,10307,What % of the women said No ?,c9f89f0e9e58e1d4_1830x2305,291306f5e616
+506,10307,What does the symbol * indicate?,c9f89f0e9e58e1d4_1830x2305,4fc80d7c2f1d
+507,8535,Who is the sponsoring organization?,959a7a3731cb5e7f_1767x2249,7393d99abdf8
+508,8505,What is the report date?,c667ce852c52734a_1662x2133,3c97398c2129
+509,8535,Which is the sponsoring council of the AMA?,959a7a3731cb5e7f_1767x2249,fe6a9fe82dc1
+510,8535,Which is the venue of the conference?,959a7a3731cb5e7f_1767x2249,c33813aa4a38
+511,8505,Which department's report is this?,c667ce852c52734a_1662x2133,63c581793f25
+512,8535,What is the name of the University?,959a7a3731cb5e7f_1767x2249,16a971c49c9d
+513,3361,What is the Company Name ?,b87242fb1ad9d3ec_1692x2245,9c891ba78152
+514,6573,"What is the tag given under ""WALLET SIZE COPIES"" ?",92e4c4a2bdf8b955_904x725,b1be617eedc4
+515,8585,What is the standard form no.?,434086b90f135c50_1689x2187,3b3c75e48ab5
+516,8585,Who is the Voucher to?,434086b90f135c50_1689x2187,63fe2df2483d
+517,8585,Who has prepared the Voucher?,434086b90f135c50_1689x2187,1136d66c31c1
+518,8585,What is the total amount to be paid?,434086b90f135c50_1689x2187,f4901703cd07
+519,1761,What is the % sucrose of sugar beets as the irrigation terminated by sep 11?,81ad2dcf0e7a1c1f_1616x2094,03833d77e157
+520,8268,"What is the total, animal husbandry research amount, decreases recommended by Department in fiscal year 1967 budget ?",c15ad966e29ef15f_1890x1262,d4e84c299c83
+521,8268,"What is the amounts recommended for elimination in fiscal year 1967 budget for closing sheep breeding research station at Fort Wingate, N. Mex ?",c15ad966e29ef15f_1890x1262,d54e27c068bb
+522,8268,"What is the amounts recommended for elimination in fiscal year 1967 budget for Miles City, Mont ?",c15ad966e29ef15f_1890x1262,ed7144d2f864
+523,8268,"What is the amounts recommended for elimination in fiscal year 1967 budget, for Jeanerette, La ?",c15ad966e29ef15f_1890x1262,9e106bf39685
+524,536,what has to be conducted starting at the preclinical development stage ?,c89bf4239db8f093_1700x2236,1e8bb1a847da
+525,1784,What is the Permit No given in this document?,5a763f1318fa1279_1606x1052,1dc63d92ba2a
+526,1784,What is the total number of PIECES in mailing?,5a763f1318fa1279_1606x1052,810f52afff11
+527,1784,What is the total number of POUNDS in mailing?,5a763f1318fa1279_1606x1052,da4cd9a26042
+528,13351,Which date is printed on the bottom right corner of the page?,25c40e40b5a74055_1706x2286,1c04c79c3fa2
+529,13351,What is the page number printed at the bottom of the page?,25c40e40b5a74055_1706x2286,9991c68ddcea
+530,1784,Which department's statement of mailing matter with permit imprints is this?,5a763f1318fa1279_1606x1052,a8e395e224d1
+531,13351,Who is the author of the article 'Leisure World Cohort: Update and Review'?,25c40e40b5a74055_1706x2286,6c6f34bbec27
+532,13351,What is the title of the fifth column of the table?,25c40e40b5a74055_1706x2286,88d3ad129bad
+533,13352,What is printed on the bottom right corner of the page?,32d53841aad82b16_1722x2212,48d8e554ee26
+534,13352,What is printed against the serial number 1 in the 2nd column?,32d53841aad82b16_1722x2212,5806d02b19e0
+535,1787,What is the Company Name ?,bc791f61288c1d2e_926x1678,807be0a2d99b
+536,1787,What is the Area Code ?,bc791f61288c1d2e_926x1678,799ceb1553a5
+537,13352,What is printed against the serial number 2 in the 2nd column?,32d53841aad82b16_1722x2212,eb3a32360419
+538,13352,What is printed against the serial number 3 in the 2nd column?,32d53841aad82b16_1722x2212,0331b822c9d8
+539,1787,What is the J.O Number  ?,bc791f61288c1d2e_926x1678,30c6247d93c4
+540,1840,What kind of document is this?,4a8abfaa99631c30_1716x2220,833237a2cdfa
+541,1840,What is the date mentioned in the correspondence?,4a8abfaa99631c30_1716x2220,94c6bda168a6
+542,13478,What is the title of Table 1 ?,206da4e312a9f7d9_1709x2202,097f8e821c97
+543,1840,Who is the sender of the correspondence ?,4a8abfaa99631c30_1716x2220,cb7fe71d1d75
+544,1840,What is the subject of this correspondence?,4a8abfaa99631c30_1716x2220,5d44c4007ce0
+545,1841,What does CEI stands for?,958eeb49d7343f60_2209x1711,3aa7036dc324
+546,1861,What is the date mentioned in stamp?,d96f8e0b31ed82a0_1649x2133,eb5e07f90691
+547,1861,Who signed the memorandum?,d96f8e0b31ed82a0_1649x2133,8d9c651a5f0a
+548,1861,What is the name of the department mentioned at the top right of the document?,d96f8e0b31ed82a0_1649x2133,ce6a79ceb5a2
+549,12445,Which company’s annual report is shown?,78c254eaa81a0ab3_1700x2200,2132a18d9725
+550,12445,"Under which symbol , Johnson & Johnson company’s common stock listed on the ‘New York stock exchange ‘?",78c254eaa81a0ab3_1700x2200,b287669c2b43
+551,12445,How much was the ‘year-end close’ for Johnson&Johnson common stock market price during the year 2012?,78c254eaa81a0ab3_1700x2200,3c6a128f4be1
+552,12445,How much was the ‘year-end close’ for Johnson&Johnson common stock market price during the year 2011?,78c254eaa81a0ab3_1700x2200,396592276f4e
+553,13097,What is the ‘heading’ typed at the top of the page?,0050df45329dc0aa_812x1072,1c756a0ea514
+554,13097,How many events are listed in the agenda of the enforcement committee meeting?,0050df45329dc0aa_812x1072,60cad69e0cfc
+555,1888,Whta is this document about?,b8277021dd6e5dbc_1711x2208,1050f1b6cdbc
+556,1888,Who is RJRT's Authorized Agent?,b8277021dd6e5dbc_1711x2208,1835bbdd9ba5
+557,13097,What is the first item listed in the ‘agenda’?,0050df45329dc0aa_812x1072,f8c62e7dade4
+558,1888,What is the Effective Date mentioned in this document?,b8277021dd6e5dbc_1711x2208,6daaaefabd11
+559,1888,What is the page no mentioned in this document?,b8277021dd6e5dbc_1711x2208,cbe7dbf16f7f
+560,13097,What is the no:2 item listed in the ‘agenda’?,0050df45329dc0aa_812x1072,0540079fe37f
+561,10401,What is the first option under 'students present scholastic record'?,f9d3ad0ca871ae3a_1786x2286,bf712dba7c9f
+562,10401,What is the first option for 'relative class standing' ?,f9d3ad0ca871ae3a_1786x2286,49d26657ee87
+563,8946,How many stories?,708eb55cf6654744_823x1918,303d7c623da1
+564,8946,How many guest rooms?,708eb55cf6654744_823x1918,0d645ffdea44
+565,8946,How many suites?,708eb55cf6654744_823x1918,6e1c1acd8761
+566,8946,What size is the swimming pool?,708eb55cf6654744_823x1918,6b9ba643c775
+567,1918,which country's tobacco brand tracker?,2495e41917e2cbd2_2203x1704,3ea86beca740
+568,1918,what is the rate of usual brand  for roll-your-own ?,2495e41917e2cbd2_2203x1704,e3516383d850
+569,1918,what is the rate of usual brand  for factory-made?,2495e41917e2cbd2_2203x1704,a6089ac3df13
+570,1918,what is the rate of no usual brand?,2495e41917e2cbd2_2203x1704,d7c18838fda2
+571,13478,What is the page number of the document?,206da4e312a9f7d9_1709x2202,f2133b6bf592
+572,13478,"What is the value against 'Hypercholesterolemia (Serum Chol> 200mg/dL), n' in second column?",206da4e312a9f7d9_1709x2202,b3e8c14e7149
+573,13478,Which clinical characteristics is having a value ' 7 ' ?,206da4e312a9f7d9_1709x2202,19d55b695b3d
+574,1940,What is the name mentioned?,9ae63f079a3c61c5_1711x2209,99b1a0480b63
+575,1940,What is the amount of Owned Pounds mentioned?,9ae63f079a3c61c5_1711x2209,13d7306d9fbd
+576,1940,What is the amount of Leased Pounds mentioned?,9ae63f079a3c61c5_1711x2209,bfefef14bf12
+577,1940,What is the name of the city mentioned?,9ae63f079a3c61c5_1711x2209,2c30b91562d9
+578,1942,What is the heading of the document?,5d3b9bb806952947_2200x1701,b96e55b8318a
+579,1942,What is the Estimated Eclipse Cartons Sold in Ohio?,5d3b9bb806952947_2200x1701,1f6cfe02969a
+580,1996,Whats the Venue Name?,54e0cdaf5faf4dbf_1701x2200,e9e37dd28e28
+581,9088,What is the population of St Louis in 1960?,12ea95fd7a97b927_1787x2287,f66b9fa0f6bf
+582,9088,Which are the five Health districts?,12ea95fd7a97b927_1787x2287,c48c18a5bfd9
+583,1996,Whats the Venue Address?,54e0cdaf5faf4dbf_1701x2200,751a4bfb9b9e
+584,9088,What is the total population of health district 21?,12ea95fd7a97b927_1787x2287,60871a28b815
+585,9088,What is the number of males in 21-A?,12ea95fd7a97b927_1787x2287,a1b3f2da8812
+586,1996,Telephone Number given?,54e0cdaf5faf4dbf_1701x2200,aa902a1f4d01
+587,1996,Name of Licensor?,54e0cdaf5faf4dbf_1701x2200,5fc75f293859
+588,1942,What is the amount of Stores Selling Eclipse of Georgia?,5d3b9bb806952947_2200x1701,bcf4bd6ecda1
+589,9105,What is the page number?,06e93b545e0f861c_1790x2294,9ab1070dec27
+590,9105,What is the title?,06e93b545e0f861c_1790x2294,a03ab0a47289
+591,9105,How many objectives are there?,06e93b545e0f861c_1790x2294,337e612cc6ad
+592,9105,What are the words in double quotes in first objective?,06e93b545e0f861c_1790x2294,1493b6d10abb
+593,2101,what is the name of brand?,ea0507d2d708cf47_1703x2202,0eb16df549ab
+594,2101,what is the DTS Date ?,ea0507d2d708cf47_1703x2202,552ee8cf950e
+595,2101,what is the number of 2001 program?,ea0507d2d708cf47_1703x2202,6581799cd38c
+596,6483,Which university is mentioned?,3d5c0d34de2426ea_1745x2238,add8c287ddc2
+597,6483,What is the telephone number given?,3d5c0d34de2426ea_1745x2238,746b78af6a46
+598,6483,When is the document dated?,3d5c0d34de2426ea_1745x2238,0c307274de0d
+599,6483,Where is the university located?,3d5c0d34de2426ea_1745x2238,5172f87a3182
+600,4224,Who is this message addressing?,34297bdaabfb2f1a_2337x1762,6966b8cdea5a
+601,4224,Who have been trying to take advantage of the smokers for years?,34297bdaabfb2f1a_2337x1762,321c962e8774
+602,4224,Who are the Smokers writing letters to?,34297bdaabfb2f1a_2337x1762,c430e5582393
+603,4224,What is written within parentheses?,34297bdaabfb2f1a_2337x1762,4616c463ccbd
+604,4344,What is the ‘heading’?,925980203b46ae31_1700x2200,f0711ba81c5b
+605,4344,What is ‘percentage of equity shares held up by government’ from’01/04/2012 to 31/03/2013’?,925980203b46ae31_1700x2200,b7aa300860c1
+606,4344,What is ‘percentage of equity shares held up by government companies ’ from’01/04/2012 to 31/03/2013’?,925980203b46ae31_1700x2200,b7aa300860c1
+607,4344,What is ‘percentage of equity shares held up by public financial companies’ from’01/04/2012 to 31/03/2013’?,925980203b46ae31_1700x2200,b7aa300860c1
+608,538,When was FDA Conference Call held?,a3ae45bdeb9163b7_1700x2236,925ea4b7fb68
+609,2134,How many number of duplicate keys are mentioned?,49d3904590738866_1774x2259,68b434ff88ae
+610,538,What is the designation of Jeri El-Hage?,a3ae45bdeb9163b7_1700x2236,fc32775e11d1
+611,2134,What is the total bill amount?,49d3904590738866_1774x2259,536ebe090718
+612,2134,What is the post office (PO)box number?,49d3904590738866_1774x2259,99c8638ed1b0
+613,2134,What is the invoice number?,49d3904590738866_1774x2259,93e651950833
+614,538,when was teleconference held  as a follow up to discuss between TPNA and the agency ?,a3ae45bdeb9163b7_1700x2236,5b437bbd61fb
+615,538,What is the name of TPNA Consultant ?,a3ae45bdeb9163b7_1700x2236,7ffd9db206cd
+616,4259,Who is the report addressed to?,8704a889f6841933_1654x2340,22c1e67a6049
+617,4259,In which year is the Gross Revenue comparatively higher?,8704a889f6841933_1654x2340,d89d79ac9a43
+618,4259,In which year is the Reserves & Surplus comparatively higher?,8704a889f6841933_1654x2340,d89d79ac9a43
+619,4259,What was the production of Polymer Sacks/Fabrics as on 31.3.2008?,8704a889f6841933_1654x2340,8a56b25aef11
+620,4261,What is the designation of Mr. Lalit Bhasin ?,d68018fb9cf8ff93_1653x2275,ce40b303f8f9
+621,4261,From which University did Mr. R. Ramamurthy graduate?,d68018fb9cf8ff93_1653x2275,07f333cedd66
+622,4261,What is the page number?,d68018fb9cf8ff93_1653x2275,a77bc9a30933
+623,4261,Who holds directorship/chairmanship/membership in Samkap Chemicals Limited?,d68018fb9cf8ff93_1653x2275,abe51fc2332a
+624,10475,What is the second heading?,dce5d7ad9f62d97b_1774x2274,4e0f79c3dc47
+625,10475,When did Owens receive treatment?,dce5d7ad9f62d97b_1774x2274,8011475fe944
+626,10475,What was the restriction on Dahl's treatment?,dce5d7ad9f62d97b_1774x2274,f6356b5c4632
+627,6531,What is the Page Number ?,cc69c2c04cfe0303_1756x2260,c754979598dc
+628,6531,When is the Memorandum dated on ?,cc69c2c04cfe0303_1756x2260,821ae0bc9d31
+629,6531,What is written in the Division field ?,cc69c2c04cfe0303_1756x2260,360aa0e22cfb
+630,6531,What is the Medical School Name ?,cc69c2c04cfe0303_1756x2260,e041154fbca6
+631,4274,What is the page number?,b9dca2190e290bce_1700x2200,4e885ead68ff
+632,4274,What relationship does Ceejay Finance Limited have with the company?,b9dca2190e290bce_1700x2200,ef306846e0cb
+633,4274,What is subheading A?,b9dca2190e290bce_1700x2200,56f4d7da36b5
+634,4274,How many parties(companies) are mentioned under subheading A?,b9dca2190e290bce_1700x2200,cd314db7dfba
+635,9376,What type of statement is it?,37ed88b5e271c502_1862x2353,ca950a8cf59a
+636,9376,What is the actual salaries?,37ed88b5e271c502_1862x2353,d9d3448ae838
+637,9376,What is the budgeted salaries?,37ed88b5e271c502_1862x2353,af8d69757c8c
+638,9376,How much more is actual salaries more than budget?,37ed88b5e271c502_1862x2353,df704763b793
+639,9385,What is the table number?,b5688bb04bb4f022_1790x2285,ea27a3787a32
+640,9385,Which is clinical center A ?,b5688bb04bb4f022_1790x2285,167e3b3d9502
+641,9385,What is the no.of UC participants lost to follow-up in New York?,b5688bb04bb4f022_1790x2285,68b434ff88ae
+642,9385,What is the total number of participants lost to follow-up in Baltimore?,b5688bb04bb4f022_1790x2285,25465bed0b83
+643,11266,what is the title of the document?,e38c36a6744d20b4_1786x2283,3d23a3e2aa4a
+644,11266,What is written in the top right most corner of the document?,e38c36a6744d20b4_1786x2283,a7ab0f8a2a68
+645,11266,what is the name of candidate?,e38c36a6744d20b4_1786x2283,c4c18b0eff70
+646,9387,What is the page number?,803c630b93c5a9a0_1783x2282,fc11355d0328
+647,9387,When does the afternoon session begin on June 29?,803c630b93c5a9a0_1783x2282,71210a67fc41
+648,9387,Who is the leader for group I ?,803c630b93c5a9a0_1783x2282,71cc72c9656c
+649,9387,What is the room no. for Group I ?,803c630b93c5a9a0_1783x2282,f8516b8b5cc2
+650,11266,is the address of the candidate different?,e38c36a6744d20b4_1786x2283,0cb77623dfc1
+651,7321,"What is the designation of Richard S. Ross, M.D.?",9935c02fed318ca5_1775x2284,f2c044626477
+652,13653,Which department is this?,68b6a349b8967793_2239x1741,3ed01db8ce49
+653,7326,When was the statement issued on proposed regulation of medical devices?,488256fa93dd9e56_1786x2277,f80320fb830b
+654,13653,Which fund is marked with * in the year 1965-66?,68b6a349b8967793_2239x1741,35c005a78339
+655,13653,How much is the 'proposed' institute General Fund in the year 1976-77?,68b6a349b8967793_2239x1741,b23ab138bb74
+656,7326,Which association endorsed strict enforcement of manufacturing standards on devices in widespread use?,488256fa93dd9e56_1786x2277,95eac435744b
+657,7326,What is the fullform of NHLI?,488256fa93dd9e56_1786x2277,1d5c3885e5a4
+658,7326,When was the first AHA Public Policy Reference Paper presented to Board of Directors for ratification?,488256fa93dd9e56_1786x2277,ef2d7ba608dd
+659,13729,What are the 4 types of financial support administered by the American dietetic association and the American dietetic association foundation ?,92b3aaaec5ab8dbc_2124x1501,71de4e1f3276
+660,13729,"Who is responsible for the selection of Scholarship, fellowship and loan recipients ?",92b3aaaec5ab8dbc_2124x1501,8d848b25f4e8
+661,13729,Which competition is judged by a special committee ?,92b3aaaec5ab8dbc_2124x1501,5b41f1eda0c3
+662,13729,To whom are special thanks and appreciation given ?,92b3aaaec5ab8dbc_2124x1501,8a27d78ad8c8
+663,13653,How much was the 'Institute General Fund' in the year 1970-71?,68b6a349b8967793_2239x1741,a70a9cfe62d3
+664,2356,What type of documentation is this?,4f12eb8bf8b7deb5_1692x2245,004d68251bc1
+665,2356,What is the account number?,4f12eb8bf8b7deb5_1692x2245,a20a9755bac2
+666,2356,What is the status of voucher?,4f12eb8bf8b7deb5_1692x2245,215850205afb
+667,2356,What is the voucher number?,4f12eb8bf8b7deb5_1692x2245,54ea1e10225f
+668,536,What is the name of the company that can approach to create awareness of safety issues?,c89bf4239db8f093_1700x2236,9f0942f9a698
+669,2359,To whom is the fax addressed?,9ef31af0ec6ed1c4_1692x2245,461f8b0d2201
+670,2359,What is the subject of the letter?,9ef31af0ec6ed1c4_1692x2245,a1d5546cf436
+671,2359,In total how many pieces have been faxed?,9ef31af0ec6ed1c4_1692x2245,4d8a15e3cc35
+672,2359,Who has sent the fax?,9ef31af0ec6ed1c4_1692x2245,b4403bef8b94
+673,4386,What is the page number?,c038cbf0ceded4c7_1577x2134,4e885ead68ff
+674,4386,What is the first month in the first table?,c038cbf0ceded4c7_1577x2134,3fd22fa51a80
+675,4386,What is the fourth point in Table B?,c038cbf0ceded4c7_1577x2134,962134070384
+676,4386,What is the 'number of shares physical' for mutual funds?,c038cbf0ceded4c7_1577x2134,dd0d47ad19c5
+677,9679,What is the date and time of leaving the official station?,742d4207603d49f0_1786x2286,d9250811cdbd
+678,9679,What is the taxi fare to depot?,742d4207603d49f0_1786x2286,32f4d0b12925
+679,9679,What is the baggage tip given?,742d4207603d49f0_1786x2286,7855bf57972d
+680,9851,What is the T. A. for Glutemic Acid?,363744d7e93268ca_2283x1782,25465bed0b83
+681,9851,Which Amino Acid shows increase in T. A.?,363744d7e93268ca_2283x1782,a398479d8b89
+682,9851,Which Amino Acid shows decrease in pH?,363744d7e93268ca_2283x1782,a398479d8b89
+683,9851,What is the table number?,363744d7e93268ca_2283x1782,ae816755f588
+684,5026,What is the contact number of Rick Winneker?,d9d3458b5b453d9f_1700x2280,ff3653bfb3bf
+685,5026,What is the email id of Dave Downey?,d9d3458b5b453d9f_1700x2280,511555269441
+686,5026,What is the name of the client?,d9d3458b5b453d9f_1700x2280,41e81eab5dd4
+687,9859,What is the table number?,8e29558d0efd6700_1694x2192,1749cec598f9
+688,9859,What is footnote 3?,8e29558d0efd6700_1694x2192,4db98378c6ce
+689,9859,What is the Prothrombin time of the rat fed with Beef irradiated at 5.58 megarad?,8e29558d0efd6700_1694x2192,937e7f63f20e
+690,9859,On which animals is the study conducted?,8e29558d0efd6700_1694x2192,bddd8e3a59ae
+691,5026,What is the name of the person whose email id is balevaj@wai.wyeth.com?,d9d3458b5b453d9f_1700x2280,ed6842a15936
+692,9866,Who is the first animal caretaker mentioned?,cf14688974d52bdf_2966x2286,f7f196266c6c
+693,9866,Who is the admin assistant?,cf14688974d52bdf_2966x2286,5d431ed4ec3d
+694,9866,What is the amount paid to Mr. Carter?,cf14688974d52bdf_2966x2286,4ad5412ee767
+695,9866,Who is receiving the highest amount?,cf14688974d52bdf_2966x2286,5d431ed4ec3d
+696,10022,What is the title of the table?,913bbe103f3c6af6_1784x2284,b131d4b3991c
+697,10022,For how many days is intraperitoneal injection given?,913bbe103f3c6af6_1784x2284,f3685745b890
+698,10022,What were the animals used for the test?,913bbe103f3c6af6_1784x2284,37a69753c5e5
+699,10703,"Which ""Act"" is dealt with in the document?",5821833ae8e901f6_1272x1916,f405018c8d29
+700,10121,What is the name of the Pharmaceutical company?,d48321d5b3dacc7c_1714x2201,38c4a56887e0
+701,10121,What is the underlined word in question no. 2?,d48321d5b3dacc7c_1714x2201,3063390dbe9f
+702,10121,What is the underlined word in question no. 3?,d48321d5b3dacc7c_1714x2201,082001a0b01c
+703,10121,What is the working protocol inc. amendment no.?,d48321d5b3dacc7c_1714x2201,cd314db7dfba
+704,4797,"What is the committee strength on 5th April , 2010 ?",3a3f73166ea4ff17_1811x2497,8b2f2930cac0
+705,4797,How many number of members were present for the meeting on 22nd July 2010?,3a3f73166ea4ff17_1811x2497,8b2f2930cac0
+706,4797,"What is the committee strength for the meeting on 21st January, 2011 ?",3a3f73166ea4ff17_1811x2497,60cad69e0cfc
+707,4797,"How many number of members where present for 29th October , 2010 meeting ?",3a3f73166ea4ff17_1811x2497,aa2393b424f2
+708,10149,What is the page number of Glossary?,116c6936444bb33a_1720x2198,951f40ce1c72
+709,10149,What is the page number of Appendix A?,116c6936444bb33a_1720x2198,8264d4680a46
+710,10149,What is the page number of Appendix B?,116c6936444bb33a_1720x2198,8608d5d88138
+711,10149,What is the name of the Pharmaceutical company?,116c6936444bb33a_1720x2198,c007e42710c0
+712,2390,What is the Title Name ?,1c158435ed1bfb15_1692x2245,34884b85b9c5
+713,2390,What is the date mentioned on the top of the document ?,1c158435ed1bfb15_1692x2245,366f5a0246a6
+714,2390,What is the name of the Authorized Designee ?,1c158435ed1bfb15_1692x2245,ec9dca248e1f
+715,2390,On what date will the commision expire ?,1c158435ed1bfb15_1692x2245,72ec5c8906ce
+716,10703,"What type of ""announcements"" are communicated in the document?",5821833ae8e901f6_1272x1916,d6095cf9d593
+717,10703,"What is the ""revision"" number mentioned?",5821833ae8e901f6_1272x1916,aa2393b424f2
+718,10230,Is Satellite Symposia permitted in AAMP?,4d0f3bea7caddd2c_2200x1700,720aa6324194
+719,10230,Is Satellite Symposia permitted in APS?,4d0f3bea7caddd2c_2200x1700,277962ea3b82
+720,10230,What % of AAMP's target audience are physicians?,4d0f3bea7caddd2c_2200x1700,3a638d4c9012
+721,10230,What is the total number of attendans for AAMP?,4d0f3bea7caddd2c_2200x1700,961d478f8cfb
+722,5060,What is the index for virile segment?,c4dfb2ceaaf9bc31_1695x2175,3b526f4fb7e2
+723,5060,What is the performance and index for brands Winston/Camel ?,c4dfb2ceaaf9bc31_1695x2175,1821314fe1e7
+724,5060,Which brand is responsible for PM's strength?,c4dfb2ceaaf9bc31_1695x2175,cee2ad9781e2
+725,5060,What is the performance and index for Vantage?,c4dfb2ceaaf9bc31_1695x2175,bc7088bb25f0
+726,4869,What is the name of the puja aggarbatti launched by ITC?,f387d5874753886c_1701x2386,093af935f5e8
+727,4869,What is the tagline of ITC HOTELS?,f387d5874753886c_1701x2386,e6f35634e28b
+728,4869,What is the tagline of classmate?,f387d5874753886c_1701x2386,8baaae869afb
+729,4869,What is the tagline of ESSENZA DI WILLLS?,f387d5874753886c_1701x2386,1bdb8d65c184
+730,10305,What were the deliveries of mainland cane in 1941?,ce92d077a8c8f6a9_840x1098,ffd427d063c0
+731,10305,What is the average % of 3 best years for refiners?,ce92d077a8c8f6a9_840x1098,08ff4f4b02e5
+732,8648,What is the name of the room?,6dff9c15fdca8efa_1785x2279,bbf7be790289
+733,8648,What is the price of 1597D ?,6dff9c15fdca8efa_1785x2279,951bdc2a4b9e
+734,8648,How many units of 30B are ordered?,6dff9c15fdca8efa_1785x2279,4d8a15e3cc35
+735,8648,What is the price of item 30B?,6dff9c15fdca8efa_1785x2279,bb7a8c652745
+736,10327,What is on the X ( horizontal) axis?,2d9f807c3c1cf3cb_895x564,66166e0e376d
+737,10327,What is on the Y (vertical) axis?,2d9f807c3c1cf3cb_895x564,bdcc870c0ef2
+738,10327,Upto how many weeks' data is plotted?,2d9f807c3c1cf3cb_895x564,6e1c1acd8761
+739,10327,What is the title of this figure?,2d9f807c3c1cf3cb_895x564,6861071e69bd
+740,10401,Who is it addressed to?,f9d3ad0ca871ae3a_1786x2286,1b398192c122
+741,10401,"By what date, would the student have completed work?",f9d3ad0ca871ae3a_1786x2286,91863632b089
+742,14800,"What is ""BALANCE DUE""?",e0a3e8c0c21399eb_1441x1572,3faf7bff2fe0
+743,14800,"What is ""PAGE""  number mentioned in top left?",e0a3e8c0c21399eb_1441x1572,4d8a15e3cc35
+744,14800,"What is the ""DATE"" mentioned in top right?",e0a3e8c0c21399eb_1441x1572,a9791a4a7b26
+745,14800,"What is the ""ACCOUNT NO.""?",e0a3e8c0c21399eb_1441x1572,6005556242ed
+746,10446,What is the total fat in butter(g)?,5b77f7bde43b071d_1772x2272,be653ba6e8f6
+747,10446,What is the total fat in lard?,5b77f7bde43b071d_1772x2272,d16896e155a3
+748,10446,What is the total fat in margarine (g)?,5b77f7bde43b071d_1772x2272,b6c6c19f1683
+749,10446,What is the total cholesterol in butter (g)?,5b77f7bde43b071d_1772x2272,34f23a8626c5
+750,10449,What is the Acceptable Haemoglobin level(g/100ml)?,c03182599313002c_3276x2190,fcbdc6a1a1b4
+751,10449,What is the deficiency level for Haemoglobin in blood?,c03182599313002c_3276x2190,a0e225a5a6f4
+752,10449,What is the acceptable level of Thiamine in Urine?,c03182599313002c_3276x2190,e015b2f2806a
+753,10449,What is the acceptable level of Riboflavin in Urine?,c03182599313002c_3276x2190,0d51713bc5d4
+754,10460,What is the recommended intake of Energy in men?,8ecb387e555778a6_1786x2284,4a92c8bc08be
+755,10460,What is the recommended intake of Energy in women?,8ecb387e555778a6_1786x2284,051dafb94163
+756,10460,What is the recommended intake of calcium in women?,8ecb387e555778a6_1786x2284,dc7421a4dc54
+757,10460,How many men and women were in the population sample?,8ecb387e555778a6_1786x2284,28ac911454b4
+758,10465,What is the table number?,3b9e4441a85f004b_1790x2291,9ab1070dec27
+759,10465,What is the lower limit of VLDL Triglyceride in Pregnant women?,3b9e4441a85f004b_1790x2291,ab664136a7f8
+760,10465,What is the upper limit of VLDL Triglyceride in Pregnant women?,3b9e4441a85f004b_1790x2291,71b2391eccda
+761,10465,What is the lower limit of VLDL Triglyceride during postpartum?,3b9e4441a85f004b_1790x2291,aa2393b424f2
+762,5157,What is the title of the flowchart?,d0f89841aa57c16e_2164x1695,89e86cbcf03a
+763,5157,which division of the company does 'In flight magazine' department come under?,d0f89841aa57c16e_2164x1695,ad8565436cfe
+764,5157,which division of the company does 'catalog sales' department come under?,d0f89841aa57c16e_2164x1695,262c19877a36
+765,5157,What is the first box of the flowchart?,d0f89841aa57c16e_2164x1695,28002a1ff217
+766,10475,What is the first heading?,dce5d7ad9f62d97b_1774x2274,345a721323d3
+767,5191,Which are the 2 months compared for measuring performance ?,a1f9fbdf60f40a1e_1695x2178,85d8b9057c8a
+768,5191,What is the Index for Camel?,a1f9fbdf60f40a1e_1695x2178,2942885f14a3
+769,5191,Which brand shows a decline in performance?,a1f9fbdf60f40a1e_1695x2178,836b244eb95a
+770,5191,What is the Index for Marlboro?,a1f9fbdf60f40a1e_1695x2178,fec99e810901
+771,5205,What is the title of the document?,fce2b4b445da617b_1695x2164,8ca53712a785
+772,5205,What is the first subheading ?,fce2b4b445da617b_1695x2164,a16fa53e95c2
+773,5205,What is the second subheading?,fce2b4b445da617b_1695x2164,d900721443c8
+774,5205,How much share points higher was the RJR Pack sales?,fce2b4b445da617b_1695x2164,57c523b9365a
+775,14792,"Is this travel order original, amendment or cancellation?",2b5b8ecd53a0b135_1790x2293,c058cb36117a
+776,14792,"In temporary field, which option is ticked?",2b5b8ecd53a0b135_1790x2293,d680d56554b2
+777,14792,"What is ""APPROX. DATE OF RETURN"" ?",2b5b8ecd53a0b135_1790x2293,e007d236072c
+778,14792,"How much is the ""other"" estimated cost  under ""ESTIMATED COST""?",2b5b8ecd53a0b135_1790x2293,7098dca64ae3
+779,10515,What is the name of the sightseeing train?,01a49c5c77581e9f_1670x1891,076c2e16eb37
+780,10515,What is the name of the resort?,01a49c5c77581e9f_1670x1891,112bd7088475
+781,10515,How far is the resort from Hollywood International airport?,01a49c5c77581e9f_1670x1891,ea2da6752e2b
+782,10515,Which place has more than 200 fine restaurants?,01a49c5c77581e9f_1670x1891,51783ebac8d3
+783,10560,In which year Old Age assistance program was established?,e8e924b415f5c6d8_3712x1290,3a29798e19ff
+784,10560,Which age range of persons are eligible for Old Age assistance program?,e8e924b415f5c6d8_3712x1290,496ea25cf430
+785,6896,What type of business communication is this?,bfe26589c667c3da_1695x1653,9f71cc000670
+786,6896,Who is the principal investigator?,bfe26589c667c3da_1695x1653,add92c006b6d
+787,6896,What is the summer stipend received by the principal investigator?,bfe26589c667c3da_1695x1653,088430a53d2d
+788,6896,What is the amount for photocopies?,bfe26589c667c3da_1695x1653,3f8fd5fb224e
+789,10560,Which category of old age persons are getting a maximum of $125 a month?,e8e924b415f5c6d8_3712x1290,0f1b135c2491
+790,10560,How much $ is the maximum grant for a patient in a licensed domiciliary nursing home/month?,e8e924b415f5c6d8_3712x1290,0b8fa05d8397
+791,10780,"What is the percentage of deaths of Indians in 1951-53 period, caused by accidents?",d1f01d23dddfd0b5_1671x2170,2217dd99feeb
+792,10780,Which is the cause of death that contributed the most to deaths of indians?,d1f01d23dddfd0b5_1671x2170,3cf7e38a62d6
+793,10780,What percentage of deaths of indians in 1951-53 period were caused by homicide and legal execution?,d1f01d23dddfd0b5_1671x2170,d1cf6f7f9614
+794,10780,What percentage of deaths of indians in 1951-53 period were caused by heart diseases?,d1f01d23dddfd0b5_1671x2170,2e75a935a343
+795,7321,"What is the contact no of George D. Miller, Ph.D. given in the document?",9935c02fed318ca5_1775x2284,c4e6f558b60a
+796,7319,who is the director of department of Allied medical professions and services ?,f75c27fb1f21001f_1777x2282,cf6cb147eddd
+797,10938,What is the title of figure 1?,9a403257aea78a84_1786x2284,dd7c1218b594
+798,10938,What is the page number?,9a403257aea78a84_1786x2284,76d8695dda7c
+799,10938,What is plotted along the x axis of fig1?,9a403257aea78a84_1786x2284,488c119f6fc2

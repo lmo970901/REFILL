@@ -1,0 +1,3001 @@
+task,doc,turn,question
+VisDial,446774,0,what age does the girl look?
+VisDial,446774,1,is she wearing a beanie or helmet?
+VisDial,446774,2,is she wearing a snowsuit?
+VisDial,446774,3,what color is her beanie?
+VisDial,446774,4,is she wearing snow boots?
+VisDial,446774,5,are there any tree's in the photo?
+VisDial,446774,6,is the girl wearing any gloves?
+VisDial,446774,7,are there any mountains visible?
+VisDial,446774,8,is there a ski jump visible?
+VisDial,446774,9,are there any other people in the photo?
+VisDial,270476,0,are there people in the shop?
+VisDial,270476,1,is this a large bagel?
+VisDial,270476,2,is there anything else on the table?
+VisDial,270476,3,what color is the table?
+VisDial,270476,4,what color is the donut?
+VisDial,270476,5,are there chairs at the table?
+VisDial,270476,6,can you see out a window?
+VisDial,270476,7,is there a counter in the shop?
+VisDial,270476,8,is this an old photo?
+VisDial,270476,9,is the rack made of metal?
+VisDial,112033,0,what color is the car?
+VisDial,112033,1,can you see the person in the car?
+VisDial,112033,2,does the car have 2 doors or 4?
+VisDial,112033,3,are there any other cars?
+VisDial,112033,4,are there any buildings?
+VisDial,112033,5,can you see the sky?
+VisDial,112033,6,is the car facing the camera or away?
+VisDial,112033,7,are there any trees?
+VisDial,112033,8,do you see any people?
+VisDial,112033,9,can you see the lines of the parking space?
+VisDial,438502,0,how old is the woman?
+VisDial,438502,1,is she cute?
+VisDial,438502,2,what color hair?
+VisDial,438502,3,what shade of blue is the dress?
+VisDial,438502,4,how many other people are there?
+VisDial,438502,5,is it sunny?
+VisDial,438502,6,what kind of food is it?
+VisDial,438502,7,does she look happy?
+VisDial,438502,8,can you see flowers?
+VisDial,438502,9,are there tablecloths?
+VisDial,290176,0,how many people do you see?
+VisDial,290176,1,how many dogs?
+VisDial,290176,2,do you see cats?
+VisDial,290176,3,are the dog eating?
+VisDial,290176,4,do you see windows?
+VisDial,290176,5,does the dogs have tags?
+VisDial,290176,6,what colors are the tag?
+VisDial,290176,7,are the dog on a leash?
+VisDial,290176,8,is the man wearing a hat?
+VisDial,290176,9,can you see the wall?
+VisDial,236663,0,what color is the coffee cup?
+VisDial,236663,1,what color is the teddy bear?
+VisDial,236663,2,is the teddy bear small?
+VisDial,236663,3,is there any people?
+VisDial,236663,4,what is the coffee cup sitting on?
+VisDial,236663,5,can you see a kitchen?
+VisDial,236663,6,is there anything else around it?
+VisDial,236663,7,what color is the counter?
+VisDial,236663,8,does the counter have any trim that you can see?
+VisDial,236663,9,is the teddy bear tiny?
+VisDial,113124,0,are there cars in the lot?
+VisDial,113124,1,is there food on the ground for the birds?
+VisDial,113124,2,what color is the car on the left?
+VisDial,113124,3,are the birds eating at the ground?
+VisDial,113124,4,what color is the other car?
+VisDial,113124,5,are any of the birds flapping their wings?
+VisDial,113124,6,is the lot paved?
+VisDial,113124,7,what is the weather like?
+VisDial,113124,8,about how many birds are there?
+VisDial,113124,9,are there trees?
+VisDial,31059,0,how old is the man?
+VisDial,31059,1,does he wear sunglasses?
+VisDial,31059,2,does he wear a hat?
+VisDial,31059,3,is he playing alone?
+VisDial,31059,4,is this outside?
+VisDial,31059,5,what color is his racket?
+VisDial,31059,6,is it sunny out?
+VisDial,31059,7,do you see the tennis ball?
+VisDial,31059,8,is he bent over?
+VisDial,31059,9,is he smiling?
+VisDial,414635,0,what color are the napkins?
+VisDial,414635,1,how many plates are there?
+VisDial,414635,2,is there a tablecloth?
+VisDial,414635,3,what color is tablecloth?
+VisDial,414635,4,is there writing on cake?
+VisDial,414635,5,what does it say?
+VisDial,414635,6,are there cups for drinking?
+VisDial,414635,7,are there any people?
+VisDial,414635,8,what room is cake in?
+VisDial,414635,9,how big is the cake?
+VisDial,16907,0,is the young boy a toddler?
+VisDial,16907,1,what color is his hair?
+VisDial,16907,2,is he wearing shorts?
+VisDial,16907,3,what color are his shorts?
+VisDial,16907,4,are there people watching the boy play?
+VisDial,16907,5,is his tennis racket up in the air swinging?
+VisDial,16907,6,what color is the court?
+VisDial,16907,7,is there a fence around it?
+VisDial,16907,8,are there trees outside the tennis court?
+VisDial,16907,9,what color is the net?
+VisDial,241556,0,is the woman holding the mixer?
+VisDial,241556,1,is she mixing ingredients in a bowl?
+VisDial,241556,2,what color is the bowl?
+VisDial,241556,3,is she baking a cake?
+VisDial,241556,4,can you see any appliances?
+VisDial,241556,5,does the kitchen look modern?
+VisDial,241556,6,is the bowl sitting on a counter?
+VisDial,241556,7,how old does the woman look?
+VisDial,241556,8,is she wearing a apron?
+VisDial,241556,9,what color is her hair?
+VisDial,429596,0,what color is the plate?
+VisDial,429596,1,is the chicken grilled?
+VisDial,429596,2,does the burger have bacon?
+VisDial,429596,3,is there any people around?
+VisDial,429596,4,do you see any tables?
+VisDial,429596,5,does it have any utensils?
+VisDial,429596,6,what color is the table?
+VisDial,429596,7,is there any drinks?
+VisDial,429596,8,is it daytime or night?
+VisDial,429596,9,is this image focus on the plate?
+VisDial,475704,0,is the man wearing a helmet?
+VisDial,475704,1,does he have shorts on?
+VisDial,475704,2,are there people watching?
+VisDial,475704,3,what color is the board?
+VisDial,475704,4,how old is the man?
+VisDial,475704,5,is he wearing knee or elbow pads?
+VisDial,475704,6,does he look like a professional?
+VisDial,475704,7,what color is the ramp?
+VisDial,475704,8,is this indoors or outdoors?
+VisDial,475704,9,is he balancing on the front wheels or back wheels?
+VisDial,178300,0,how many motorcycles are there?
+VisDial,178300,1,are there any children present?
+VisDial,178300,2,what time of day does it seen to be?
+VisDial,178300,3,is it sunny out?
+VisDial,178300,4,are there any dogs?
+VisDial,178300,5,are they in a parking lot?
+VisDial,178300,6,are they on the motorcycles?
+VisDial,178300,7,are there any buildings in view?
+VisDial,178300,8,does it appear to be a big city?
+VisDial,178300,9,are they dressed for warm or chilly weather?
+VisDial,181955,0,what color is the umbrella?
+VisDial,181955,1,is there a male?
+VisDial,181955,2,is there a female?
+VisDial,181955,3,are there 2 males?
+VisDial,181955,4,what color shirt is the child wearing?
+VisDial,181955,5,what color shirt is the woman wearing?
+VisDial,181955,6,what color shirt is the man wearing?
+VisDial,181955,7,do they appear happy?
+VisDial,181955,8,does the photo look professional?
+VisDial,181955,9,are there other people in the photo?
+VisDial,481302,0,can you see any people?
+VisDial,481302,1,are there curtains on the windows?
+VisDial,481302,2,does the shower curtain have any designs?
+VisDial,481302,3,can you see the door?
+VisDial,481302,4,does this look like a small bathroom?
+VisDial,481302,5,does it look new and updated bathroom?
+VisDial,481302,6,does it look clean?
+VisDial,481302,7,is there a mirror?
+VisDial,481302,8,is there anything on the walls?
+VisDial,481302,9,is it well lit?
+VisDial,195313,0,how many pizzas are there?
+VisDial,195313,1,what kind of pizza are they?
+VisDial,195313,2,are the pizza's being kept in a warmer?
+VisDial,195313,3,is this a store?
+VisDial,195313,4,can you see a counter?
+VisDial,195313,5,do you see any cars?
+VisDial,195313,6,do you see any people?
+VisDial,195313,7,are you looking from outside the store?
+VisDial,195313,8,are all the pizzas full pizzas?
+VisDial,195313,9,can you see the pizza oven?
+VisDial,123710,0,is the bookcase wood?
+VisDial,123710,1,how many shelves?
+VisDial,123710,2,what is on the bookcase?
+VisDial,123710,3,can you see any book titles?
+VisDial,123710,4,what time does the clock say?
+VisDial,123710,5,is there other furniture visible?
+VisDial,123710,6,what types?
+VisDial,123710,7,what color is the couch?
+VisDial,123710,8,is the tv turned on?
+VisDial,123710,9,are there cushions on the couch?
+VisDial,90932,0,is there any other topping?
+VisDial,90932,1,can you see the oven?
+VisDial,90932,2,what color is the cooking sheet?
+VisDial,90932,3,are there any people?
+VisDial,90932,4,what color is the counter?
+VisDial,90932,5,is there a lot of cheese?
+VisDial,90932,6,can you see pizza sauce?
+VisDial,90932,7,is the broccoli in big pieces?
+VisDial,90932,8,does the crust look thick?
+VisDial,90932,9,is this a personal sized pizza?
+VisDial,440578,0,are the men old or young?
+VisDial,440578,1,are they at a restaurant?
+VisDial,440578,2,are the glasses full?
+VisDial,440578,3,what color is the counter?
+VisDial,440578,4,is this inside?
+VisDial,440578,5,is the area bright?
+VisDial,440578,6,can you see windows?
+VisDial,440578,7,any lights?
+VisDial,440578,8,are the glasses clear?
+VisDial,440578,9,is there anyone else around?
+VisDial,577324,0,is the photo in color?
+VisDial,577324,1,how many people are in the photo?
+VisDial,577324,2,what color is the bus?
+VisDial,577324,3,what color is the fence?
+VisDial,577324,4,is it daytime?
+VisDial,577324,5,is there clouds in the sky?
+VisDial,577324,6,is there writing on the bus?
+VisDial,577324,7,is there other automobiles?
+VisDial,577324,8,what color is the writing on the bus?
+VisDial,577324,9,is there any animals in the photo?
+VisDial,545062,0,is the pic in color?
+VisDial,545062,1,how old is the man?
+VisDial,545062,2,is he dressed nice?
+VisDial,545062,3,are there other people around?
+VisDial,545062,4,is he at a party?
+VisDial,545062,5,are they outside?
+VisDial,545062,6,is it sunny?
+VisDial,545062,7,can you see the sky?
+VisDial,545062,8,can you see any clouds?
+VisDial,545062,9,can you see any trees?
+VisDial,28126,0,how many people are there?
+VisDial,28126,1,is the train at a station?
+VisDial,28126,2,what race is the person?
+VisDial,28126,3,what color is the train?
+VisDial,28126,4,is the train facing the camera?
+VisDial,28126,5,is there smoke coming from the train?
+VisDial,28126,6,is there grass?
+VisDial,28126,7,are there tracks visible?
+VisDial,28126,8,does the train look old?
+VisDial,28126,9,are there trees?
+VisDial,470648,0,any people?
+VisDial,470648,1,color picture?
+VisDial,470648,2,can you see a plane?
+VisDial,470648,3,how many birds?
+VisDial,470648,4,are they flying left or right?
+VisDial,470648,5,is it daytime?
+VisDial,470648,6,can you see the sun?
+VisDial,470648,7,any clouds in the sky?
+VisDial,470648,8,any buildings?
+VisDial,470648,9,any cars?
+VisDial,408462,0,is there just 1 boy?
+VisDial,408462,1,is he wearing a hat?
+VisDial,408462,2,how big is the board he is balancing on?
+VisDial,408462,3,is the inside or outside?
+VisDial,408462,4,can you see trees?
+VisDial,408462,5,what color shirt is he wearing?
+VisDial,408462,6,does his skateboard have a design on it?
+VisDial,408462,7,is he a teenager?
+VisDial,408462,8,is he wearing jeans or shorts?
+VisDial,408462,9,are there any animals around?
+VisDial,485732,0,what color is the apple?
+VisDial,485732,1,does the apple have a bite taken out of it?
+VisDial,485732,2,can you see the stem or leaf on the apple?
+VisDial,485732,3,what color is the table?
+VisDial,485732,4,does it look more like a coffee table or desk?
+VisDial,485732,5,is there anything else on the table?
+VisDial,485732,6,can you see a wall behind the table or what's the angle of the photo?
+VisDial,485732,7,can you see the floor?
+VisDial,485732,8,is the ipad turned on?
+VisDial,485732,9,does the table have dark or pronounces grain?
+VisDial,46673,0,are there any people in the picture?
+VisDial,46673,1,does the polar bear seem happy?
+VisDial,46673,2,are there any other bears in the pool?
+VisDial,46673,3,can you tell if it's a zoo?
+VisDial,46673,4,does the polar bear have any food?
+VisDial,46673,5,is it making any bubbles while swimming?
+VisDial,46673,6,is the bears mouth open?
+VisDial,46673,7,can you see all of the bear's paws?
+VisDial,46673,8,what color are the pads on the paws?
+VisDial,46673,9,is the bear all white?
+VisDial,300944,0,what kind of meat?
+VisDial,300944,1,is the meat breaded?
+VisDial,300944,2,is the food hot?
+VisDial,300944,3,has the food been eaten?
+VisDial,300944,4,is there a beverage?
+VisDial,300944,5,is this at a restaurant?
+VisDial,300944,6,is the plate the only thing in the photo?
+VisDial,300944,7,is there sauce on the chicken?
+VisDial,300944,8,is this a focused photo?
+VisDial,300944,9,would you eat what’s on the plate?
+VisDial,510821,0,is this outdoors?
+VisDial,510821,1,it is a real fire hydrant?
+VisDial,510821,2,it the entire hydrant red or just the knobs?
+VisDial,510821,3,what color is the rest of the hydrant?
+VisDial,510821,4,how many boxes are there?
+VisDial,510821,5,are the boxes open or closed?
+VisDial,510821,6,are they cardboard boxes?
+VisDial,510821,7,what are they made of?
+VisDial,510821,8,are there any people?
+VisDial,510821,9,is there any grass?
+VisDial,373612,0,are there people around?
+VisDial,373612,1,what color are the bikes?
+VisDial,373612,2,are the bikes chained to something?
+VisDial,373612,3,are the people the owners of the bikes?
+VisDial,373612,4,are there shops?
+VisDial,373612,5,do you see any trees?
+VisDial,373612,6,are there cars in motion?
+VisDial,373612,7,is this a city street?
+VisDial,373612,8,are there a lot of buildings?
+VisDial,373612,9,is it daytime?
+VisDial,33648,0,is this a world map on the wall?
+VisDial,33648,1,is the metal bed painted a color?
+VisDial,33648,2,what color is the frame of the bed?
+VisDial,33648,3,are there pillows?
+VisDial,33648,4,is this in a home or hotel?
+VisDial,33648,5,how many pillows?
+VisDial,33648,6,is the image well lit?
+VisDial,33648,7,can you see a window?
+VisDial,33648,8,is this a close up picture?
+VisDial,33648,9,can you see the floor?
+VisDial,311202,0,is the photo in color?
+VisDial,311202,1,is the pitcher wearing a uniform?
+VisDial,311202,2,is he the only person in the photo?
+VisDial,311202,3,is the pitcher wearing a hat?
+VisDial,311202,4,can you tell what team he is on?
+VisDial,311202,5,does he have a number on the uniform?
+VisDial,311202,6,does he have a glove on his hand?
+VisDial,311202,7,can you see the ball?
+VisDial,311202,8,do you see the pitching mound?
+VisDial,311202,9,is it sunny out?
+VisDial,519699,0,is the picture in color?
+VisDial,519699,1,are the scribblings in english?
+VisDial,519699,2,what color is the scribblings?
+VisDial,519699,3,is the toilet lid up or down?
+VisDial,519699,4,do you see a sink?
+VisDial,519699,5,do you see a window?
+VisDial,519699,6,does this look like a public restroom?
+VisDial,519699,7,does it look clean?
+VisDial,519699,8,is the toilet in a stall?
+VisDial,519699,9,do you see toilet paper?
+VisDial,163958,0,is there anyone with the woman?
+VisDial,163958,1,how old does she appear to be?
+VisDial,163958,2,what color is her hair?
+VisDial,163958,3,what is she wearing?
+VisDial,163958,4,does she look happy?
+VisDial,163958,5,is she at a restaurant?
+VisDial,163958,6,did she just start eating?
+VisDial,163958,7,is it very well lit inside?
+VisDial,163958,8,what color is her table?
+VisDial,163958,9,what color are the walls?
+VisDial,170315,0,is the bridge over water?
+VisDial,170315,1,are there other cars?
+VisDial,170315,2,do you see people?
+VisDial,170315,3,can you see the end of the freeway?
+VisDial,170315,4,what color is the sign?
+VisDial,170315,5,are there any other signs visible?
+VisDial,170315,6,is it daytime?
+VisDial,170315,7,is it sunny?
+VisDial,170315,8,can you tell if the picture is taken from a car?
+VisDial,170315,9,can you see anything else?
+VisDial,344787,0,how many people?
+VisDial,344787,1,who is taking the picture?
+VisDial,344787,2,how much pizza is remaining?
+VisDial,344787,3,what are the people wearing?
+VisDial,344787,4,what is the gender of the people?
+VisDial,344787,5,what is their genders?
+VisDial,344787,6,what else are they eating?
+VisDial,344787,7,is indoors or outdoors?
+VisDial,344787,8,furniture visible?
+VisDial,344787,9,what chair?
+VisDial,472918,0,is this indoors?
+VisDial,472918,1,is there a human?
+VisDial,472918,2,is this a house?
+VisDial,472918,3,is there a window?
+VisDial,472918,4,is this a store?
+VisDial,472918,5,is this a building?
+VisDial,472918,6,is it an american flag?
+VisDial,472918,7,is there clouds?
+VisDial,472918,8,is the clock new?
+VisDial,472918,9,is the clock brown?
+VisDial,257366,0,are the horses a solid brown?
+VisDial,257366,1,what other colors?
+VisDial,257366,2,are they wearing bridles?
+VisDial,257366,3,are they wearing saddles?
+VisDial,257366,4,are they in a fence?
+VisDial,257366,5,are they roaming free or tied up?
+VisDial,257366,6,what color is the barn?
+VisDial,257366,7,can you see the barn door?
+VisDial,257366,8,is the door open or closed?
+VisDial,257366,9,do you see any tractors?
+VisDial,325140,0,is this person a man or a woman?
+VisDial,325140,1,is this man wearing a shirt?
+VisDial,325140,2,what color is the man's hair?
+VisDial,325140,3,is there anyone else in the picture?
+VisDial,325140,4,is the person rowing using his arms?
+VisDial,325140,5,what color is the man's board?
+VisDial,325140,6,is the man wearing a wetsuit?
+VisDial,325140,7,is it sunny?
+VisDial,325140,8,is the sky visible?
+VisDial,325140,9,are there birds in the sky?
+VisDial,483532,0,how many workstation is there?
+VisDial,483532,1,how many monitors are there?
+VisDial,483532,2,is there a mouse?
+VisDial,483532,3,is there a keyboard?
+VisDial,483532,4,is it day time or night?
+VisDial,483532,5,do you see any windows?
+VisDial,483532,6,are there people around?
+VisDial,483532,7,is there any chairs?
+VisDial,483532,8,do you see a door?
+VisDial,483532,9,what color is the workstation?
+VisDial,163834,0,is he on a tennis court?
+VisDial,163834,1,is there anybody else?
+VisDial,163834,2,what color is the racket?
+VisDial,163834,3,is he wearing shorts?
+VisDial,163834,4,are there trees?
+VisDial,163834,5,can you see the net?
+VisDial,163834,6,can you see the ball?
+VisDial,163834,7,does the man have facial hair?
+VisDial,163834,8,what kind of facial hair?
+VisDial,163834,9,does he have a hat on?
+VisDial,529171,0,how many zebras are there?
+VisDial,529171,1,is there any water nearby?
+VisDial,529171,2,is it sunny outside?
+VisDial,529171,3,is the photo taken at a zoo?
+VisDial,529171,4,are there any people around?
+VisDial,529171,5,is there grass near the path?
+VisDial,529171,6,are any of the zebras grazing?
+VisDial,529171,7,do any of the zebras appear to be juveniles?
+VisDial,529171,8,do any of the zebras have discoloration?
+VisDial,529171,9,do the trees have leaves?
+VisDial,369282,0,is this a color photo?
+VisDial,369282,1,is it in a house?
+VisDial,369282,2,can you see anyone else?
+VisDial,369282,3,how old does he look?
+VisDial,369282,4,is there a table nearby?
+VisDial,369282,5,is there a trash can?
+VisDial,369282,6,has he peeled a lot of carrots?
+VisDial,369282,7,is he using a peeler?
+VisDial,369282,8,no knives around?
+VisDial,369282,9,can you see the floor?
+VisDial,152166,0,is the picture in color?
+VisDial,152166,1,is the painting on the wall?
+VisDial,152166,2,what color are the walls?
+VisDial,152166,3,how old does the woman look?
+VisDial,152166,4,what color is her hair?
+VisDial,152166,5,is she wearing glasses?
+VisDial,152166,6,what kind of fruit?
+VisDial,152166,7,are the apples red?
+VisDial,152166,8,how many apples?
+VisDial,152166,9,what room is this?
+VisDial,542967,0,is the vase clear?
+VisDial,542967,1,what color are the flowers?
+VisDial,542967,2,what color is the vase?
+VisDial,542967,3,what color are the containers?
+VisDial,542967,4,is the table wooden?
+VisDial,542967,5,are the flowers fresh?
+VisDial,542967,6,what color is the table?
+VisDial,542967,7,is the window open?
+VisDial,542967,8,is it daytime?
+VisDial,542967,9,is this in a kitchen?
+VisDial,362895,0,is this in a house?
+VisDial,362895,1,how old is the man?
+VisDial,362895,2,what color is the cat?
+VisDial,362895,3,what color is the laptop?
+VisDial,362895,4,is the cat awake?
+VisDial,362895,5,can you see the computer screen?
+VisDial,362895,6,does the cat have a collar?
+VisDial,362895,7,what is the man wearing?
+VisDial,362895,8,can you see a mouse?
+VisDial,362895,9,is the area well lit?
+VisDial,308846,0,is this photo in color?
+VisDial,308846,1,what color is the jet?
+VisDial,308846,2,can you see any people?
+VisDial,308846,3,how many people?
+VisDial,308846,4,is the vehicle a car or truck?
+VisDial,308846,5,is there anyone driving it?
+VisDial,308846,6,can you see the airport?
+VisDial,308846,7,can you see any luggage?
+VisDial,308846,8,is it sunny outside?
+VisDial,308846,9,is it raining?
+VisDial,123729,0,is it cold out?
+VisDial,123729,1,is it daytime?
+VisDial,123729,2,is it sunny?
+VisDial,123729,3,are they on a mountain?
+VisDial,123729,4,is he wearing goggles?
+VisDial,123729,5,what color is the snowboard?
+VisDial,123729,6,are there any trees?
+VisDial,123729,7,can you see any vehicles?
+VisDial,123729,8,are there any buildings?
+VisDial,123729,9,is this a ski lodge?
+VisDial,190925,0,are these on a table or counter?
+VisDial,190925,1,is there a tablecloth?
+VisDial,190925,2,are there people at the table?
+VisDial,190925,3,what color is the tablecloth?
+VisDial,190925,4,is it a restaurant?
+VisDial,190925,5,are there any main dishes?
+VisDial,190925,6,any drinks?
+VisDial,190925,7,are the carrots sliced?
+VisDial,190925,8,is there butter on the potatoes?
+VisDial,190925,9,is there any silverware?
+VisDial,513467,0,are the people male or female?
+VisDial,513467,1,do they look young?
+VisDial,513467,2,are they enjoying?
+VisDial,513467,3,do they have controllers in their hands?
+VisDial,513467,4,are they smiling or serious?
+VisDial,513467,5,are the controllers white?
+VisDial,513467,6,are they standing?
+VisDial,513467,7,is this indoors?
+VisDial,513467,8,is the place well lit?
+VisDial,513467,9,is the screen visible?
+VisDial,390715,0,is the photo in color?
+VisDial,390715,1,is it outdoors?
+VisDial,390715,2,is it a beach scene?
+VisDial,390715,3,are there people in the water?
+VisDial,390715,4,what is she wearing?
+VisDial,390715,5,what color is it?
+VisDial,390715,6,is she swimming?
+VisDial,390715,7,what color is the surfboard?
+VisDial,390715,8,are the waves big?
+VisDial,390715,9,is it a sunny day?
+VisDial,78919,0,is the picture in color?
+VisDial,78919,1,are there any blinds or curtains in the window?
+VisDial,78919,2,what color are the curtains?
+VisDial,78919,3,are there any designs on the curtain?
+VisDial,78919,4,is there a bathtub in the picture?
+VisDial,78919,5,is there a shower in the photo?
+VisDial,78919,6,can you see the toilet?
+VisDial,78919,7,is the toilet seat down or up?
+VisDial,78919,8,is the toilet paper hung or on the ground?
+VisDial,78919,9,is the floor made of wood or tiles?
+VisDial,439367,0,are the bowls the same size?
+VisDial,439367,1,can you see the table?
+VisDial,439367,2,does it have a tablecloth?
+VisDial,439367,3,what color is it?
+VisDial,439367,4,are there any flowers?
+VisDial,439367,5,is the food fresh?
+VisDial,439367,6,is there fruit in the bowls?
+VisDial,439367,7,can you see any cups?
+VisDial,439367,8,do the bowls have patterns on it?
+VisDial,439367,9,is there soup on a bowl?
+VisDial,412,0,how many people are there?
+VisDial,412,1,is it a male of female?
+VisDial,412,2,is he outside?
+VisDial,412,3,what is he doing?
+VisDial,412,4,what color is the giraffe?
+VisDial,412,5,is the man happy?
+VisDial,412,6,is it sunny?
+VisDial,412,7,what color is his shoes?
+VisDial,412,8,what color is his shirt?
+VisDial,412,9,is he white?
+VisDial,12200,0,is the picture in color?
+VisDial,12200,1,can you see people?
+VisDial,12200,2,what color is the fridge?
+VisDial,12200,3,is it a newer model?
+VisDial,12200,4,does it look clean?
+VisDial,12200,5,what color is the stove?
+VisDial,12200,6,is the stove a newer model?
+VisDial,12200,7,does the kitchen look clean?
+VisDial,12200,8,can you see the floor?
+VisDial,12200,9,is there a window?
+VisDial,224856,0,is there and cover over the area?
+VisDial,224856,1,is there any grass at all?
+VisDial,224856,2,do you see a fence?
+VisDial,224856,3,is there any trees?
+VisDial,224856,4,is the giraffe eating anything?
+VisDial,224856,5,is the giraffe standing tall?
+VisDial,224856,6,does the giraffe appear to be old?
+VisDial,224856,7,is there any other animals around?
+VisDial,224856,8,is there any water?
+VisDial,224856,9,are the animals covered in dirt?
+VisDial,566211,0,what color sign?
+VisDial,566211,1,what does the sign read?
+VisDial,566211,2,does this look like a middle eastern country?
+VisDial,566211,3,are there other signs around?
+VisDial,566211,4,is this on a street?
+VisDial,566211,5,is it day time?
+VisDial,566211,6,is it sunny?
+VisDial,566211,7,are there vehicles around?
+VisDial,566211,8,any people around?
+VisDial,566211,9,anything else around?
+VisDial,487030,0,is it sunny outside?
+VisDial,487030,1,is the water a deep blue?
+VisDial,487030,2,how many waves can you see?
+VisDial,487030,3,are there other people around?
+VisDial,487030,4,is he wearing shorts?
+VisDial,487030,5,what color are they?
+VisDial,487030,6,is he a young man?
+VisDial,487030,7,what color is his hair?
+VisDial,487030,8,is he wearing a shirt?
+VisDial,487030,9,does he appear to have a suntan?
+VisDial,125192,0,do you see grass?
+VisDial,125192,1,what color?
+VisDial,125192,2,is it sunny?
+VisDial,125192,3,do you see mountains?
+VisDial,125192,4,do you see any water around?
+VisDial,125192,5,what color are the cows?
+VisDial,125192,6,are the cows big?
+VisDial,125192,7,do you see any person around?
+VisDial,125192,8,do you see any milk?
+VisDial,125192,9,how many people are there?
+VisDial,549953,0,is the giraffe young or old?
+VisDial,549953,1,what color are the leaves?
+VisDial,549953,2,is there many trees?
+VisDial,549953,3,is there other giraffes?
+VisDial,549953,4,can you see grass?
+VisDial,549953,5,is it sunny or cloudy out?
+VisDial,549953,6,is the grass tall or short?
+VisDial,549953,7,see any people?
+VisDial,549953,8,is their branches on the trees?
+VisDial,549953,9,what kind of trees are they?
+VisDial,269240,0,are there people walking in the store?
+VisDial,269240,1,is the sink of the shopping room floor?
+VisDial,269240,2,are there other bathroom fixtures around?
+VisDial,269240,3,is there a mirror?
+VisDial,269240,4,can you see the walls?
+VisDial,269240,5,what color are they?
+VisDial,269240,6,is there tile on the floor?
+VisDial,269240,7,how many sinks do you see?
+VisDial,269240,8,are the sinks white?
+VisDial,269240,9,do they have storage underneath?
+VisDial,394802,0,is the person standing?
+VisDial,394802,1,what color is his suit?
+VisDial,394802,2,what color is his board?
+VisDial,394802,3,are the waves big?
+VisDial,394802,4,is he the only person to see?
+VisDial,394802,5,what the weather look like?
+VisDial,394802,6,do you see any sand?
+VisDial,394802,7,do you see any mountains?
+VisDial,394802,8,is there any vehicle in the ocean?
+VisDial,394802,9,is it dark?
+VisDial,433000,0,is it daytime?
+VisDial,433000,1,are there people?
+VisDial,433000,2,what color is the building?
+VisDial,433000,3,what is in the background?
+VisDial,433000,4,is the street visible?
+VisDial,433000,5,are there windows on the building?
+VisDial,433000,6,is the sky visible?
+VisDial,433000,7,does the sign look old?
+VisDial,433000,8,what shape is the sign?
+VisDial,433000,9,what is on the sign?
+VisDial,558990,0,are they outside?
+VisDial,558990,1,is the picture in color?
+VisDial,558990,2,can you see if it is sunny?
+VisDial,558990,3,any clouds?
+VisDial,558990,4,is the man smiling?
+VisDial,558990,5,is the women smiling?
+VisDial,558990,6,is the woman wearing a hat?
+VisDial,558990,7,what color is her hair?
+VisDial,558990,8,is the elephant wearing dressing?
+VisDial,558990,9,is the man leading the elephant with a rope?
+VisDial,12468,0,is this man young?
+VisDial,12468,1,is he dressed casual?
+VisDial,12468,2,is his hair short or longish?
+VisDial,12468,3,what color is his shirt?
+VisDial,12468,4,is he wearing jeans?
+VisDial,12468,5,is this in the city?
+VisDial,12468,6,are there any trees around?
+VisDial,12468,7,how about cars?
+VisDial,12468,8,are there any other people?
+VisDial,12468,9,is it sunny?
+VisDial,179378,0,are there any books in the photo?
+VisDial,179378,1,is the photo in color?
+VisDial,179378,2,can you read the title of 1 of the books?
+VisDial,179378,3,is the dresser wooden?
+VisDial,179378,4,does the photo look professional?
+VisDial,179378,5,does the bed look like a kid bed or a twin size?
+VisDial,179378,6,can you see the floor of the room?
+VisDial,179378,7,is there any pillows on the bed?
+VisDial,179378,8,does the bed have a blanket?
+VisDial,179378,9,are there any designs on the blanket?
+VisDial,367770,0,is there people seen?
+VisDial,367770,1,what color is the bird?
+VisDial,367770,2,any other birds seen?
+VisDial,367770,3,what color is the bench?
+VisDial,367770,4,is there any people seen?
+VisDial,367770,5,is there metal on the bench as well?
+VisDial,367770,6,any other vehicles seen?
+VisDial,367770,7,can you see grass?
+VisDial,367770,8,see any trees?
+VisDial,367770,9,"is the day cloudy, or clear?"
+VisDial,479239,0,is the photo in color?
+VisDial,479239,1,about how old is the girl?
+VisDial,479239,2,how many people in the photo?
+VisDial,479239,3,what color is her birthday hat?
+VisDial,479239,4,what color is the cake?
+VisDial,479239,5,is there any writing on the cake?
+VisDial,479239,6,are the candles lit?
+VisDial,479239,7,what color hair does the little girl have?
+VisDial,479239,8,are they in a home?
+VisDial,479239,9,is she happy?
+VisDial,496446,0,how old are the couple?
+VisDial,496446,1,what color is the girls hair?
+VisDial,496446,2,what color is the bench?
+VisDial,496446,3,is there a lot of trees?
+VisDial,496446,4,is it sunny or cloudy out?
+VisDial,496446,5,is the field tall grass or has it been mowed?
+VisDial,496446,6,do you see other people?
+VisDial,496446,7,do the trees have colored leaves?
+VisDial,496446,8,is the couple holding hands?
+VisDial,496446,9,is the couple doing anything other than looking at the trees?
+VisDial,305118,0,are there other people besides the man?
+VisDial,305118,1,can you tell how old the man is?
+VisDial,305118,2,how many people are there?
+VisDial,305118,3,is this in a restaurant?
+VisDial,305118,4,what color is the wine?
+VisDial,305118,5,is there a bottle on the table?
+VisDial,305118,6,is there food on the table?
+VisDial,305118,7,is the man wearing glasses?
+VisDial,305118,8,what color is his hair?
+VisDial,305118,9,does the table have a tablecloth on it?
+VisDial,255059,0,how old is the man?
+VisDial,255059,1,what color are his pants?
+VisDial,255059,2,is the inside or outside?
+VisDial,255059,3,does he have a mustache?
+VisDial,255059,4,is he standing in front of a building?
+VisDial,255059,5,what kind of building?
+VisDial,255059,6,is it sunny?
+VisDial,255059,7,are there other people?
+VisDial,255059,8,can you any cars?
+VisDial,255059,9,is he holding anything else?
+VisDial,524006,0,are there lots of apples?
+VisDial,524006,1,is this in color?
+VisDial,524006,2,see other fruits?
+VisDial,524006,3,can you see what it is?
+VisDial,524006,4,are they green?
+VisDial,524006,5,is supermarket well lit?
+VisDial,524006,6,see any shoppers?
+VisDial,524006,7,do apples look good?
+VisDial,524006,8,basket a wooden basket?
+VisDial,524006,9,anything else interesting?
+VisDial,305377,0,is the man at a skateboard park?
+VisDial,305377,1,how old is the man?
+VisDial,305377,2,what is the man wearing?
+VisDial,305377,3,are there onlookers?
+VisDial,305377,4,is the man having fun?
+VisDial,305377,5,is the man on a busy street?
+VisDial,305377,6,is the man wearing skating shoes?
+VisDial,305377,7,is the man wearing overalls?
+VisDial,305377,8,is the man face recognizable?
+VisDial,305377,9,is the photo in black and white?
+VisDial,287071,0,what kind of uniform is it?
+VisDial,287071,1,is it day?
+VisDial,287071,2,is the person male or female?
+VisDial,287071,3,what color is the bike?
+VisDial,287071,4,are there any other people?
+VisDial,287071,5,are they on a highway or a city street?
+VisDial,287071,6,are there any designs on the helmet?
+VisDial,287071,7,are there any words on his uniform?
+VisDial,287071,8,what kind of shoes is the rider wearing?
+VisDial,287071,9,what color are the boots?
+VisDial,142911,0,what color are the jets?
+VisDial,142911,1,can you see jet clouds behind the planes?
+VisDial,142911,2,is there words on the jets?
+VisDial,142911,3,is it sunny or cloudy out?
+VisDial,142911,4,is there any birds in the sky?
+VisDial,142911,5,are they planes 1 behind each other or side by side?
+VisDial,142911,6,are the jets large or small?
+VisDial,142911,7,do you see wheels on the planes?
+VisDial,142911,8,can you see buildings?
+VisDial,142911,9,can you see land beneath them?
+VisDial,137458,0,what kind of food is on the lap?
+VisDial,137458,1,where is the person lying?
+VisDial,137458,2,is there anyone near him?
+VisDial,137458,3,can you see the other person's face?
+VisDial,137458,4,what else is present in the scene?
+VisDial,137458,5,what color of clothes his he wearing?
+VisDial,137458,6,do you see a alarm clock nearby?
+VisDial,137458,7,can you see the brand of the chips?
+VisDial,137458,8,his he wearing a blanket?
+VisDial,137458,9,what is the color of the shorts?
+VisDial,332510,0,are there people?
+VisDial,332510,1,any other animals?
+VisDial,332510,2,is it outside?
+VisDial,332510,3,is the cat all black?
+VisDial,332510,4,is there any furniture?
+VisDial,332510,5,what color is the suitcase?
+VisDial,332510,6,what color is the bedding?
+VisDial,332510,7,are there clothes in the suitcase?
+VisDial,332510,8,are there windows?
+VisDial,332510,9,is it men or women's clothes?
+VisDial,285050,0,is there any animals around?
+VisDial,285050,1,is the plane colored?
+VisDial,285050,2,is there lettering on the plane?
+VisDial,285050,3,is the plane a jet?
+VisDial,285050,4,is there any clouds?
+VisDial,285050,5,are there any missiles being shot?
+VisDial,285050,6,are there any other planes?
+VisDial,285050,7,are there streaks coming off the plane?
+VisDial,285050,8,is it day time?
+VisDial,285050,9,is it bright?
+VisDial,337414,0,are the men old?
+VisDial,337414,1,what are the men wearing?
+VisDial,337414,2,could they be brothers?
+VisDial,337414,3,is this the stoop of a house?
+VisDial,337414,4,are they bored looking?
+VisDial,337414,5,"is this an old fashioned house, like the amish would have?"
+VisDial,337414,6,are there any cars or buggies around?
+VisDial,337414,7,is there smoke coming from the pipe?
+VisDial,337414,8,any other people or animals nearby?
+VisDial,337414,9,any grass or trees?
+VisDial,400071,0,is this in a house?
+VisDial,400071,1,is it in the bathroom?
+VisDial,400071,2,what color is it?
+VisDial,400071,3,is it dirty?
+VisDial,400071,4,are there windows?
+VisDial,400071,5,is it daytime?
+VisDial,400071,6,are there any people working?
+VisDial,400071,7,is this construction debris?
+VisDial,400071,8,anything else in the room?
+VisDial,400071,9,any garbage pails?
+VisDial,501069,0,are there toy animals sitting on a shelf?
+VisDial,501069,1,where is the location can you tell?
+VisDial,501069,2,how many shelves do you see?
+VisDial,501069,3,how many animals do you see in total?
+VisDial,501069,4,what kind of animals do you see?
+VisDial,501069,5,are they big in size?
+VisDial,501069,6,are they smiling?
+VisDial,501069,7,do they have tags on them?
+VisDial,501069,8,can you tell what is on the stage?
+VisDial,501069,9,what is the first animal from the left on the top shelf?
+VisDial,489061,0,is there a couch in the picture?
+VisDial,489061,1,does the picture look like it is inside a home?
+VisDial,489061,2,are there any people in the picture?
+VisDial,489061,3,is there more furniture than the couch?
+VisDial,489061,4,are there any chairs?
+VisDial,489061,5,is all the furniture blue?
+VisDial,489061,6,can you see a window?
+VisDial,489061,7,can you see trees outside?
+VisDial,489061,8,is it daylight or dark?
+VisDial,489061,9,does the carpet look clean?
+VisDial,269405,0,can you see any people?
+VisDial,269405,1,can you see the bus driver?
+VisDial,269405,2,is he she wearing a hat?
+VisDial,269405,3,what color is the driver's hair?
+VisDial,269405,4,can you see any other cars?
+VisDial,269405,5,do you see the interior of the bus or the outside?
+VisDial,269405,6,can you see the sky?
+VisDial,269405,7,does it look like it is day or night?
+VisDial,269405,8,can you see any buildings?
+VisDial,269405,9,are there any street signs?
+VisDial,389860,0,can you see any people?
+VisDial,389860,1,is it daytime?
+VisDial,389860,2,is the surfboard new or older?
+VisDial,389860,3,can you see any brand name on it?
+VisDial,389860,4,does it look like it's in someone's backyard?
+VisDial,389860,5,can you see any trees?
+VisDial,389860,6,does the weather look warm or cooler?
+VisDial,389860,7,does it look like the scene is near a beach?
+VisDial,389860,8,can you see any sand?
+VisDial,389860,9,are there any other objects sitting by the surfboard?
+VisDial,384075,0,is the man in a bathroom?
+VisDial,384075,1,is the man looking in a mirror?
+VisDial,384075,2,can you only see his face?
+VisDial,384075,3,are you looking at him from the front?
+VisDial,384075,4,is he wearing a t-shirt?
+VisDial,384075,5,does he have short hair?
+VisDial,384075,6,which hand is he holding the toothbrush with?
+VisDial,384075,7,what color toothbrush is it?
+VisDial,384075,8,"is the toothbrush in his mouth, or is he just holding it?"
+VisDial,384075,9,is he making a facial expression?
+VisDial,332604,0,does this look like a large city?
+VisDial,332604,1,how many buildings?
+VisDial,332604,2,how many cars?
+VisDial,332604,3,do you see any people?
+VisDial,332604,4,is it daytime or nighttime?
+VisDial,332604,5,how many people do you see?
+VisDial,332604,6,are there any trees?
+VisDial,332604,7,does the picture look busy?
+VisDial,332604,8,what season is it?
+VisDial,332604,9,is it sunny?
+VisDial,465837,0,is she inside?
+VisDial,465837,1,is she sitting down?
+VisDial,465837,2,what color is her hair?
+VisDial,465837,3,what color is her shirt?
+VisDial,465837,4,is she wearing glasses?
+VisDial,465837,5,do you see a table?
+VisDial,465837,6,are there any other people?
+VisDial,465837,7,is she drinking?
+VisDial,465837,8,what color is her sneakers?
+VisDial,465837,9,is it daytime?
+VisDial,57635,0,is this inside?
+VisDial,57635,1,what room is this?
+VisDial,57635,2,what color is the bathtub?
+VisDial,57635,3,is there water in the tub?
+VisDial,57635,4,what color is the floor?
+VisDial,57635,5,is there a person in the tub?
+VisDial,57635,6,is there a window?
+VisDial,57635,7,can you see the sink?
+VisDial,57635,8,is the wall painted?
+VisDial,57635,9,what color is the tile?
+VisDial,544148,0,how many men are there?
+VisDial,544148,1,is the photo in color?
+VisDial,544148,2,is it the same guy?
+VisDial,544148,3,is there anyone else in the picture?
+VisDial,544148,4,what color are the bananas?
+VisDial,544148,5,are the men laughing?
+VisDial,544148,6,is the lettuce green?
+VisDial,544148,7,is the picture taken inside?
+VisDial,544148,8,is the 1 in a house?
+VisDial,544148,9,what are they wearing?
+VisDial,398210,0,what color are the elephants?
+VisDial,398210,1,how old do they look?
+VisDial,398210,2,is the picture taken inside or outside?
+VisDial,398210,3,are the elephants getting along?
+VisDial,398210,4,is this a zoo or reserve?
+VisDial,398210,5,is there grass?
+VisDial,398210,6,are there any people in the image?
+VisDial,398210,7,"what color is the water, does it look clean?"
+VisDial,398210,8,how many people?
+VisDial,398210,9,can you see the sky?
+VisDial,112857,0,what kind of food?
+VisDial,112857,1,what color are the plates?
+VisDial,112857,2,what color are the bowls?
+VisDial,112857,3,are there any drinks?
+VisDial,112857,4,are there any people?
+VisDial,112857,5,what color is the table?
+VisDial,112857,6,is this in a kitchen?
+VisDial,112857,7,is there a tablecloth on the table?
+VisDial,112857,8,is there any silverware?
+VisDial,112857,9,can you see any windows?
+VisDial,83227,0,are the sofas old looking?
+VisDial,83227,1,are they big?
+VisDial,83227,2,is the table round?
+VisDial,83227,3,what color is the table?
+VisDial,83227,4,is this a living room?
+VisDial,83227,5,is this in a house?
+VisDial,83227,6,any other furniture?
+VisDial,83227,7,are there walls?
+VisDial,83227,8,how many end tables?
+VisDial,83227,9,what color are they?
+VisDial,468028,0,how many signs are there in total?
+VisDial,468028,1,are any of the signs difficult to read?
+VisDial,468028,2,do you know what all of the signs mean?
+VisDial,468028,3,what is the street name?
+VisDial,468028,4,is this in a residential area?
+VisDial,468028,5,do you see any people?
+VisDial,468028,6,are there any cars on the street?
+VisDial,468028,7,do you see stop lights?
+VisDial,468028,8,is the photo in focus?
+VisDial,468028,9,is it daylight or dark?
+VisDial,228847,0,is the bird big?
+VisDial,228847,1,is the other bird big?
+VisDial,228847,2,are they the same breed?
+VisDial,228847,3,is this image in color?
+VisDial,228847,4,what color are the birds?
+VisDial,228847,5,are they on a bird feeder?
+VisDial,228847,6,are they in a yard?
+VisDial,228847,7,what color is the feeder?
+VisDial,228847,8,is there grass?
+VisDial,228847,9,what kind of birds?
+VisDial,465344,0,is it colored?
+VisDial,465344,1,is it a professional photo?
+VisDial,465344,2,is it a close up?
+VisDial,465344,3,is the robot human-like?
+VisDial,465344,4,what is the color of the toothbrush?
+VisDial,465344,5,are there any people in the image?
+VisDial,465344,6,can you tell what time of the day it is?
+VisDial,465344,7,"apart from the robot, what else can you see?"
+VisDial,465344,8,what is in the background?
+VisDial,465344,9,what is distinct about this image?
+VisDial,310073,0,color pic?
+VisDial,310073,1,is the woman old?
+VisDial,310073,2,how old?
+VisDial,310073,3,is she happy?
+VisDial,310073,4,is she wearing a dress?
+VisDial,310073,5,is she wearing shoes?
+VisDial,310073,6,any trees?
+VisDial,310073,7,is it sunny?
+VisDial,310073,8,any animals?
+VisDial,310073,9,is the kite red?
+VisDial,408134,0,what color is the bird?
+VisDial,408134,1,is it a small bird?
+VisDial,408134,2,what color is the cat?
+VisDial,408134,3,are there any people in the photo?
+VisDial,408134,4,is it a close up?
+VisDial,408134,5,"ok, is it outside or inside?"
+VisDial,408134,6,is it in a kitchen?
+VisDial,408134,7,what else is in the photo?
+VisDial,408134,8,is there bookshelves?
+VisDial,408134,9,do you think they are pets?
+VisDial,109934,0,is the room fancy or simple?
+VisDial,109934,1,what other furniture besides the bed?
+VisDial,109934,2,can you see buildings out the balcony?
+VisDial,109934,3,does it look like a hotel or a home?
+VisDial,109934,4,are there people in the room?
+VisDial,109934,5,do the doors have glass?
+VisDial,109934,6,what color are the bed linens?
+VisDial,109934,7,is the tv on?
+VisDial,109934,8,is it nice or sort of messy?
+VisDial,109934,9,what color are the walls?
+VisDial,270974,0,is there water near by?
+VisDial,270974,1,is the sun on the bird?
+VisDial,270974,2,what color is the bird?
+VisDial,270974,3,is there people on the bench?
+VisDial,270974,4,are there people in the picture?
+VisDial,270974,5,is the bench at a park?
+VisDial,270974,6,what color is the bench?
+VisDial,270974,7,is it a city park or kids park?
+VisDial,270974,8,is it daytime?
+VisDial,270974,9,"is the bird on the seat, armrest, or back?"
+VisDial,41654,0,are there a lot of tables?
+VisDial,41654,1,is it sunny?
+VisDial,41654,2,can you see any people?
+VisDial,41654,3,is the sidewalk clean?
+VisDial,41654,4,can you see any signs?
+VisDial,41654,5,are there any bike racks?
+VisDial,41654,6,is the lamp post gray?
+VisDial,41654,7,is the sidewalk dry?
+VisDial,41654,8,are there any cars?
+VisDial,41654,9,are there a lot of windows?
+VisDial,210435,0,is the fridge in a house?
+VisDial,210435,1,in the kitchen?
+VisDial,210435,2,is there a lot of beer?
+VisDial,210435,3,are there people?
+VisDial,210435,4,is there a tv?
+VisDial,210435,5,are there windows?
+VisDial,210435,6,is it daytime?
+VisDial,210435,7,are there any animals?
+VisDial,210435,8,is it a see through fridge?
+VisDial,210435,9,is there any food?
+VisDial,53772,0,are there any people visible?
+VisDial,53772,1,is it daytime?
+VisDial,53772,2,are there clouds?
+VisDial,53772,3,what color is the sun?
+VisDial,53772,4,is the sky dark?
+VisDial,53772,5,is there a beach?
+VisDial,53772,6,are there rocks?
+VisDial,53772,7,is the vineyard plentiful?
+VisDial,53772,8,what color is the water?
+VisDial,53772,9,what color are the grapes?
+VisDial,453878,0,do you see the waiter?
+VisDial,453878,1,is there a waitress?
+VisDial,453878,2,how many dishes?
+VisDial,453878,3,is it large?
+VisDial,453878,4,does the food look good?
+VisDial,453878,5,about how many people can it serve?
+VisDial,453878,6,is there any rice?
+VisDial,453878,7,noodles?
+VisDial,453878,8,any chairs?
+VisDial,453878,9,does the food look expensive?
+VisDial,376745,0,how old are the birds?
+VisDial,376745,1,do they seem old or young?
+VisDial,376745,2,are they moving?
+VisDial,376745,3,could they be starred in a movie?
+VisDial,376745,4,do they seem healthy?
+VisDial,376745,5,do they seem well fed?
+VisDial,376745,6,are they okay?
+VisDial,376745,7,do they seem like they've been hurt?
+VisDial,376745,8,what color are they?
+VisDial,376745,9,are they fat?
+VisDial,357449,0,are the walls tiled?
+VisDial,357449,1,what color are the walls?
+VisDial,357449,2,is there anyone in the bathroom?
+VisDial,357449,3,is the water in the sink running?
+VisDial,357449,4,what time of day is it?
+VisDial,357449,5,there is no windows?
+VisDial,357449,6,doe this look like a business bathroom?
+VisDial,357449,7,is there a shower in the room?
+VisDial,357449,8,can you see a light?
+VisDial,357449,9,can you see the light switch?
+VisDial,366363,0,is there a mirror?
+VisDial,366363,1,is the sink white?
+VisDial,366363,2,is there toothpaste visible?
+VisDial,366363,3,is the place clean?
+VisDial,366363,4,is this in a kitchen?
+VisDial,366363,5,is there a window?
+VisDial,366363,6,are dishes in the sink?
+VisDial,366363,7,is the room well lit?
+VisDial,366363,8,what items are on the wall?
+VisDial,366363,9,what color are the walls?
+VisDial,223379,0,color pic?
+VisDial,223379,1,inside?
+VisDial,223379,2,on a plate?
+VisDial,223379,3,is the sandwich cut in half?
+VisDial,223379,4,is the pancake brown?
+VisDial,223379,5,any syrup on the table gotta have the syrup?
+VisDial,223379,6,male or female?
+VisDial,223379,7,is it hairy?
+VisDial,223379,8,is the plate paper?
+VisDial,223379,9,is it white?
+VisDial,315286,0,is it daytime?
+VisDial,315286,1,can you see the sun?
+VisDial,315286,2,are there clouds?
+VisDial,315286,3,how long is the path?
+VisDial,315286,4,what is it made of?
+VisDial,315286,5,are the bricks red?
+VisDial,315286,6,how large is the body of water?
+VisDial,315286,7,is there just 1 bench?
+VisDial,315286,8,what color is the bench?
+VisDial,315286,9,does it look old?
+VisDial,254413,0,hi is food on the plate?
+VisDial,254413,1,what kind of food?
+VisDial,254413,2,is there any drink?
+VisDial,254413,3,is any 1 else there?
+VisDial,254413,4,what color is the chair?
+VisDial,254413,5,there a tv in the room?
+VisDial,254413,6,how many ladies?
+VisDial,254413,7,there a cat in the room?
+VisDial,254413,8,any pictures on the wall?
+VisDial,254413,9,what about windows?
+VisDial,346798,0,is the photo in color?
+VisDial,346798,1,is there any people?
+VisDial,346798,2,is this indoors?
+VisDial,346798,3,is this outdoors?
+VisDial,346798,4,is it daytime?
+VisDial,346798,5,is there cars?
+VisDial,346798,6,is there trees?
+VisDial,346798,7,is there buildings?
+VisDial,346798,8,is there flowers?
+VisDial,346798,9,any street signs?
+VisDial,37976,0,do you see people?
+VisDial,37976,1,do you see cars?
+VisDial,37976,2,male or female?
+VisDial,37976,3,do you see planes?
+VisDial,37976,4,do you see a parking lot?
+VisDial,37976,5,is there any traffic lights?
+VisDial,37976,6,is the weather nice?
+VisDial,37976,7,can you see the road?
+VisDial,37976,8,is it tar?
+VisDial,37976,9,do you see lines in the road?
+VisDial,466980,0,are there women?
+VisDial,466980,1,are there men?
+VisDial,466980,2,are there fruit stands?
+VisDial,466980,3,is it sunny?
+VisDial,466980,4,is this at a fruit market?
+VisDial,466980,5,can you see the fruit?
+VisDial,466980,6,does it look fresh?
+VisDial,466980,7,name 1 of the fruits you see?
+VisDial,466980,8,do they have lots of pineapple there?
+VisDial,466980,9,name 1 more fruit?
+VisDial,360151,0,how old does the boy appear to be?
+VisDial,360151,1,is the photo in black in white?
+VisDial,360151,2,what kind of clothes is the boy waiting?
+VisDial,360151,3,are there any other people in the photo?
+VisDial,360151,4,"does the computer appear to be real, or a toy?"
+VisDial,360151,5,how many other people are in the photo?
+VisDial,360151,6,are there any animals in the photo?
+VisDial,360151,7,is the other person a male or female?
+VisDial,360151,8,what is the male doing in the picture?
+VisDial,360151,9,are there windows in the picture?
+VisDial,438164,0,is the caption correct?
+VisDial,438164,1,are there other animals in view?
+VisDial,438164,2,do they look like adult elephants?
+VisDial,438164,3,does this appear to be abroad in a natural environment or zoo?
+VisDial,438164,4,are the currently eating?
+VisDial,438164,5,are there people in view?
+VisDial,438164,6,does it look ridiculously hot?
+VisDial,438164,7,are there any clouds in the sky?
+VisDial,438164,8,any visible trees?
+VisDial,438164,9,do they look happy?
+VisDial,469746,0,what kind of sandwich is it?
+VisDial,469746,1,is the plate on a table?
+VisDial,469746,2,can you see the room?
+VisDial,469746,3,what kind of chips are there?
+VisDial,469746,4,is there vegetable in the sandwich?
+VisDial,469746,5,is the sandwich cut in half?
+VisDial,469746,6,is the sandwich cut into a triangle?
+VisDial,469746,7,is the sandwich whole?
+VisDial,469746,8,is the bread used wheat?
+VisDial,469746,9,is the bread used white?
+VisDial,544849,0,is the picture in color?
+VisDial,544849,1,what color is the airplane?
+VisDial,544849,2,can you see the ground at all?
+VisDial,544849,3,can you see any birds?
+VisDial,544849,4,does it look like a commercial airplane?
+VisDial,544849,5,are there any clouds in the sky?
+VisDial,544849,6,are they flying straight?
+VisDial,544849,7,is there anything in the background?
+VisDial,544849,8,does this look like a professional picture?
+VisDial,544849,9,would you be willing to fly on that plane?
+VisDial,146314,0,is it raining?
+VisDial,146314,1,can you see a crowd?
+VisDial,146314,2,is it indoors?
+VisDial,146314,3,do you see any lights?
+VisDial,146314,4,are the women young?
+VisDial,146314,5,are the dresses long?
+VisDial,146314,6,are the umbrellas big?
+VisDial,146314,7,can you see the floor?
+VisDial,146314,8,what color is the floor?
+VisDial,146314,9,do you see any walls?
+VisDial,101518,0,do you see people?
+VisDial,101518,1,is this picture in color?
+VisDial,101518,2,do you see a sofa?
+VisDial,101518,3,do you see a desk?
+VisDial,101518,4,is the computer a laptop?
+VisDial,101518,5,are there books in the bookcase?
+VisDial,101518,6,do you see a printer?
+VisDial,101518,7,is this a business?
+VisDial,101518,8,do you see chairs?
+VisDial,101518,9,is the floor carpeted?
+VisDial,409709,0,is this in a living room?
+VisDial,409709,1,is the tv on?
+VisDial,409709,2,can you see a couch?
+VisDial,409709,3,are there any people?
+VisDial,409709,4,is the tv on a table?
+VisDial,409709,5,are there any pictures?
+VisDial,409709,6,can you see the wall?
+VisDial,409709,7,are there any windows?
+VisDial,409709,8,is it daytime?
+VisDial,409709,9,can you see anything outside?
+VisDial,330397,0,is the photo in color?
+VisDial,330397,1,is this outdoors?
+VisDial,330397,2,is this a dirt bike?
+VisDial,330397,3,what color is the bike?
+VisDial,330397,4,is it parked?
+VisDial,330397,5,is there gravel around?
+VisDial,330397,6,are any people around?
+VisDial,330397,7,is it sunny?
+VisDial,330397,8,any trees visible?
+VisDial,330397,9,any animals around?
+VisDial,544172,0,what color is the kitchen?
+VisDial,544172,1,can you tell how old the gentleman is?
+VisDial,544172,2,he is wearing jeans or khakis?
+VisDial,544172,3,can you tell what color the counter top is?
+VisDial,544172,4,is the gentleman working on the faucet or can you tell?
+VisDial,544172,5,does he have a long or short shirt on?
+VisDial,544172,6,can you tell what kind of flooring is in the kitchen?
+VisDial,544172,7,is there table and chairs in the kitchen?
+VisDial,544172,8,is it a older or newer looking table?
+VisDial,544172,9,are they cabinets in the kitchen?
+VisDial,22889,0,how many men are in the room?
+VisDial,22889,1,can you tell what they are talking about?
+VisDial,22889,2,do they seem happy or angry?
+VisDial,22889,3,how many bananas are there?
+VisDial,22889,4,are the bananas ripe?
+VisDial,22889,5,can you tell what they are doing with them?
+VisDial,22889,6,are they hanging from the ceiling?
+VisDial,22889,7,where are the others?
+VisDial,22889,8,how big is the room they are in?
+VisDial,22889,9,can you see the outside at all?
+VisDial,465135,0,is the cat large?
+VisDial,465135,1,is it more black than white?
+VisDial,465135,2,is the cat's eyes open?
+VisDial,465135,3,is it's mouth open?
+VisDial,465135,4,is the cat standing or sitting?
+VisDial,465135,5,does the cat have a collar on?
+VisDial,465135,6,what color are it's eyes?
+VisDial,465135,7,is there a person pictured here?
+VisDial,465135,8,what color is the floor?
+VisDial,465135,9,do you see it's food or water dish anywhere?
+VisDial,5081,0,what color is the counter?
+VisDial,5081,1,what color is the laptop?
+VisDial,5081,2,is there anything else on the counter?
+VisDial,5081,3,what are the objects?
+VisDial,5081,4,is there ketchup?
+VisDial,5081,5,are the napkins white?
+VisDial,5081,6,is the picture nicely lit?
+VisDial,5081,7,can you see the floor?
+VisDial,5081,8,is the laptop turned on?
+VisDial,5081,9,what is on the screen?
+VisDial,99458,0,what color is the frisbee?
+VisDial,99458,1,is she wearing shorts?
+VisDial,99458,2,is she young or older?
+VisDial,99458,3,are there many trees?
+VisDial,99458,4,who is she throwing it to?
+VisDial,99458,5,what color is her shirt?
+VisDial,99458,6,is it sunny?
+VisDial,99458,7,is it fall time?
+VisDial,99458,8,is she wearing sneakers?
+VisDial,99458,9,does she have long or short hair?
+VisDial,74076,0,is the sandwich on a plate?
+VisDial,74076,1,is the plate on the table?
+VisDial,74076,2,is there a side dish?
+VisDial,74076,3,are there drinks?
+VisDial,74076,4,is there lettuce?
+VisDial,74076,5,how about tomato?
+VisDial,74076,6,are there any extra things on the plate?
+VisDial,74076,7,are there utensils?
+VisDial,74076,8,is the brown bread toasted?
+VisDial,74076,9,does it look delicious?
+VisDial,119524,0,what city?
+VisDial,119524,1,is the train going fast?
+VisDial,119524,2,is it a passenger train?
+VisDial,119524,3,is it in color?
+VisDial,119524,4,are there street signs?
+VisDial,119524,5,is there cars visible?
+VisDial,119524,6,can you see the track?
+VisDial,119524,7,is there a depot?
+VisDial,119524,8,are there rocks on the track?
+VisDial,119524,9,is there an engineer?
+VisDial,440748,0,is there anyone in the picture?
+VisDial,440748,1,does the coney dog look like it has cheese on it or only on the side?
+VisDial,440748,2,how big is the plate?
+VisDial,440748,3,is there a lot of cabbage on the plate?
+VisDial,440748,4,how many pickles are on the plate?
+VisDial,440748,5,slices or whole pickles?
+VisDial,440748,6,is there a tablecloth on the table?
+VisDial,440748,7,can you tell if this is a restaurant or someone's house?
+VisDial,440748,8,is it outside or inside?
+VisDial,440748,9,is there anything else on the table?
+VisDial,201689,0,is this in a city?
+VisDial,201689,1,is day or night?
+VisDial,201689,2,is it sunny?
+VisDial,201689,3,can you see the trolley driver?
+VisDial,201689,4,what color is the trolley?
+VisDial,201689,5,does it have advertising on it?
+VisDial,201689,6,can you read the advertising?
+VisDial,201689,7,are there people on the street?
+VisDial,201689,8,are there any street signs on the street?
+VisDial,201689,9,do you see any trees?
+VisDial,135635,0,do you see people?
+VisDial,135635,1,how many people?
+VisDial,135635,2,is the person inside the train?
+VisDial,135635,3,is this a man or woman?
+VisDial,135635,4,can you see the person face?
+VisDial,135635,5,is the person wearing a hat?
+VisDial,135635,6,do you see trees?
+VisDial,135635,7,do you see cars?
+VisDial,135635,8,is this day or night?
+VisDial,135635,9,can you see the sky?
+VisDial,251385,0,how big is the bed?
+VisDial,251385,1,does the sheets have designs on it or are they pure black?
+VisDial,251385,2,how many blankets are there?
+VisDial,251385,3,is there only 1 pillow?
+VisDial,251385,4,is the bed in a frame?
+VisDial,251385,5,are there any other pieces of furniture present?
+VisDial,251385,6,what other furniture is there?
+VisDial,251385,7,does the furniture match?
+VisDial,251385,8,what color are the pieces?
+VisDial,251385,9,are there any people present?
+VisDial,188451,0,can you see the animals face?
+VisDial,188451,1,is there any background?
+VisDial,188451,2,is it a black and white photo?
+VisDial,188451,3,how many stripes are there?
+VisDial,188451,4,is there a good contrast to the photo?
+VisDial,188451,5,does it appear to be a professional picture?
+VisDial,188451,6,does it appear to be daytime?
+VisDial,188451,7,are there any other colors besides black and white?
+VisDial,188451,8,are there any spots?
+VisDial,188451,9,are the stripes wide?
+VisDial,27366,0,is this photo in color?
+VisDial,27366,1,is this outdoors?
+VisDial,27366,2,is it sunny?
+VisDial,27366,3,can you see any trees?
+VisDial,27366,4,can you see grass?
+VisDial,27366,5,how many zebras are there?
+VisDial,27366,6,what color are they?
+VisDial,27366,7,can you see any dirt?
+VisDial,27366,8,is this in a zoo?
+VisDial,27366,9,is the field grassy?
+VisDial,75077,0,what color are the boats?
+VisDial,75077,1,are they sailboats?
+VisDial,75077,2,are there people in the picture?
+VisDial,75077,3,is it a sunny day?
+VisDial,75077,4,are the boats tied to a pier?
+VisDial,75077,5,how many boats are there?
+VisDial,75077,6,are there any boats in the water not tied up?
+VisDial,75077,7,can you see the sun at all?
+VisDial,75077,8,is the photo angled so that the water meets the sky in the horizon?
+VisDial,75077,9,can you see any trees on the shore?
+VisDial,418407,0,what color is the cat?
+VisDial,418407,1,is it huge?
+VisDial,418407,2,is the suitcase open?
+VisDial,418407,3,is the suitcase empty?
+VisDial,418407,4,is this indoors?
+VisDial,418407,5,what does the suitcase have?
+VisDial,418407,6,is there enough lighting?
+VisDial,418407,7,any people?
+VisDial,418407,8,is the room neat?
+VisDial,418407,9,is there only 1 suitcase?
+VisDial,451351,0,how old is the boy?
+VisDial,451351,1,is he asleep in a bed?
+VisDial,451351,2,is he alone?
+VisDial,451351,3,is he lying down?
+VisDial,451351,4,can you tell if it is day or night?
+VisDial,451351,5,does he have a blanket?
+VisDial,451351,6,is he asleep on his back?
+VisDial,451351,7,does he have a stuffed animal?
+VisDial,451351,8,is his shirt a tee shirt?
+VisDial,451351,9,can you see if he has on pants?
+VisDial,319657,0,how old does the woman look?
+VisDial,319657,1,is the woman throwing the plates because she is mad?
+VisDial,319657,2,what color is the woman's hair?
+VisDial,319657,3,it is a commercial?
+VisDial,319657,4,are there any other people in view?
+VisDial,319657,5,how many plates is she holding?
+VisDial,319657,6,is she inside or outside?
+VisDial,319657,7,can you see any trees?
+VisDial,319657,8,is it sunny?
+VisDial,319657,9,can you see the if the ground is grass?
+VisDial,232084,0,how many sheep are there?
+VisDial,232084,1,are they fluffy or have they been recently sheared?
+VisDial,232084,2,can you see any fencing?
+VisDial,232084,3,what type of fencing?
+VisDial,232084,4,are there any people?
+VisDial,232084,5,any other animals besides sheep?
+VisDial,232084,6,how tall is the dirt hill?
+VisDial,232084,7,is it just dirt from a freshly dug hole or is it a true hill?
+VisDial,232084,8,are there any flowers in the grass?
+VisDial,232084,9,is it sunny or overcast?
+VisDial,565265,0,are there any people?
+VisDial,565265,1,are there any trees?
+VisDial,565265,2,is there any grass?
+VisDial,565265,3,is it raining?
+VisDial,565265,4,is it sunny?
+VisDial,565265,5,is this in a zoo?
+VisDial,565265,6,do the animals look content?
+VisDial,565265,7,are they standing on dirt?
+VisDial,565265,8,are the 2 large elephants the same size?
+VisDial,565265,9,do you think 1 of them is the mother?
+VisDial,534775,0,are the headphones bluetooth or is there a cord?
+VisDial,534775,1,how old does the man look?
+VisDial,534775,2,can you see what brand the laptop is?
+VisDial,534775,3,do you see what is on the screen?
+VisDial,534775,4,is heat a table?
+VisDial,534775,5,are his headphones the 1 that go in your ear or over your ears?
+VisDial,534775,6,are there any windows?
+VisDial,534775,7,what kind of chair is he sitting in?
+VisDial,534775,8,is he dressed in work clothes?
+VisDial,534775,9,does it look sunny out?
+VisDial,548493,0,how many people do you see?
+VisDial,548493,1,how many are female?
+VisDial,548493,2,are there any children?
+VisDial,548493,3,what color is the bus?
+VisDial,548493,4,can you see buildings?
+VisDial,548493,5,is this a double deck bus?
+VisDial,548493,6,can you see big ben?
+VisDial,548493,7,can you see cars?
+VisDial,548493,8,is this at a bus stop?
+VisDial,548493,9,do you see a bus stop sign?
+VisDial,255061,0,is she alone?
+VisDial,255061,1,is she wearing a skirt?
+VisDial,255061,2,what color is the skirt?
+VisDial,255061,3,what color are her shoes?
+VisDial,255061,4,is her hair pulled back?
+VisDial,255061,5,is she on the left or right?
+VisDial,255061,6,is her hair in a ponytail?
+VisDial,255061,7,is she walking?
+VisDial,255061,8,is she bent down?
+VisDial,255061,9,is it sunny?
+VisDial,508798,0,are there any people?
+VisDial,508798,1,is the container on a table?
+VisDial,508798,2,can you see any trees?
+VisDial,508798,3,what room is the container in?
+VisDial,508798,4,are the roses fresh?
+VisDial,508798,5,can you see any thorns?
+VisDial,508798,6,is there water in the container?
+VisDial,508798,7,is there a design on the container?
+VisDial,508798,8,what color is the window sill?
+VisDial,508798,9,are there any curtains on the window?
+VisDial,481947,0,is the picture in color?
+VisDial,481947,1,is the child the only person?
+VisDial,481947,2,is the child a boy or a girl?
+VisDial,481947,3,what color hair does she have?
+VisDial,481947,4,what color are her clothes?
+VisDial,481947,5,can you see the toilet?
+VisDial,481947,6,can you see the bathtub?
+VisDial,481947,7,is the floor tile?
+VisDial,481947,8,does the bathroom look tidy?
+VisDial,481947,9,can you see the mirror?
+VisDial,98849,0,are there any people?
+VisDial,98849,1,is it urban or rural?
+VisDial,98849,2,is there a yard behind the fence?
+VisDial,98849,3,is it sunny?
+VisDial,98849,4,are there any other colors on the moped?
+VisDial,98849,5,are there any trees?
+VisDial,98849,6,any body of water?
+VisDial,98849,7,how about cars?
+VisDial,98849,8,is the moped locked?
+VisDial,98849,9,any mailboxes?
+VisDial,386874,0,is it a big cat?
+VisDial,386874,1,what color is the cat?
+VisDial,386874,2,is it asleep?
+VisDial,386874,3,are there any other animals?
+VisDial,386874,4,can you see any people?
+VisDial,386874,5,is the bag a big bag?
+VisDial,386874,6,is it on the floor?
+VisDial,386874,7,are there any clothes?
+VisDial,386874,8,any shoes around?
+VisDial,386874,9,does it look happy?
+VisDial,322681,0,is it colored?
+VisDial,322681,1,is it a professional photo?
+VisDial,322681,2,is it a close up?
+VisDial,322681,3,what time is it?
+VisDial,322681,4,how many people can you see?
+VisDial,322681,5,are they of the same gender?
+VisDial,322681,6,is there only 1 car?
+VisDial,322681,7,what can you see in the background?
+VisDial,322681,8,what is so distinct about this image?
+VisDial,322681,9,can you see the sky?
+VisDial,289233,0,how old does the man look?
+VisDial,289233,1,what color is his hair?
+VisDial,289233,2,is he wearing an apron?
+VisDial,289233,3,is he in a home kitchen?
+VisDial,289233,4,is there cheese on the pizza?
+VisDial,289233,5,are there any other people there?
+VisDial,289233,6,is the room bright?
+VisDial,289233,7,what is the guy wearing?
+VisDial,289233,8,is there any other food shown?
+VisDial,289233,9,can you see any animals?
+VisDial,83797,0,what color are the sleds?
+VisDial,83797,1,are there just the 4 people?
+VisDial,83797,2,are they using ski poles?
+VisDial,83797,3,does it look like difficult terrain?
+VisDial,83797,4,do they look experienced?
+VisDial,83797,5,are they smiling?
+VisDial,83797,6,do they have jackets on?
+VisDial,83797,7,do they have gloves on?
+VisDial,83797,8,do they wear boots?
+VisDial,83797,9,do they have hats?
+VisDial,179064,0,do you see a picture on your end?
+VisDial,179064,1,how many people are in the picture?
+VisDial,179064,2,what color is the train?
+VisDial,179064,3,are any of the people on their phones?
+VisDial,179064,4,how many men are in the picture?
+VisDial,179064,5,are any of the people in the picture children?
+VisDial,179064,6,do they appear to be going to school?
+VisDial,179064,7,is the train above or below ground?
+VisDial,179064,8,can you see the train conductor?
+VisDial,179064,9,is it nighttime in the picture?
+VisDial,398658,0,how many motorcycles?
+VisDial,398658,1,are all of them being ridden?
+VisDial,398658,2,are they all different colors?
+VisDial,398658,3,are the people wearing helmets?
+VisDial,398658,4,do you see other vehicles?
+VisDial,398658,5,is it day time?
+VisDial,398658,6,is it sunny?
+VisDial,398658,7,any people near the memorial?
+VisDial,398658,8,any guards outside the memorial?
+VisDial,398658,9,any bystanders?
+VisDial,488380,0,what color is the wall?
+VisDial,488380,1,can you see a road?
+VisDial,488380,2,is it sunny?
+VisDial,488380,3,are there people?
+VisDial,488380,4,are there any trees?
+VisDial,488380,5,are there any cars?
+VisDial,488380,6,can you see any other signs?
+VisDial,488380,7,are there any windows?
+VisDial,488380,8,is there a door?
+VisDial,488380,9,can you see anything through the window?
+VisDial,299025,0,is he young or old?
+VisDial,299025,1,is he in mid-air?
+VisDial,299025,2,is he wearing a helmet?
+VisDial,299025,3,how about knee pads?
+VisDial,299025,4,what color is his shirt?
+VisDial,299025,5,is he wearing shorts?
+VisDial,299025,6,what color skateboard?
+VisDial,299025,7,any other people around?
+VisDial,299025,8,is it sunny?
+VisDial,299025,9,does he look intense?
+VisDial,120309,0,is there just 1 sheep in the photo?
+VisDial,120309,1,how many sheep can you see in the image?
+VisDial,120309,2,what color are the sheep?
+VisDial,120309,3,how many people are in the image?
+VisDial,120309,4,what is the sheep tied up with?
+VisDial,120309,5,are the people men or women?
+VisDial,120309,6,what kind of clothing are the people wearing?
+VisDial,120309,7,are they outdoors?
+VisDial,120309,8,is there any kind of pen for the sheep?
+VisDial,120309,9,what color is the rope?
+VisDial,174177,0,is the cow large?
+VisDial,174177,1,what color is the bell?
+VisDial,174177,2,is the fence rusty?
+VisDial,174177,3,is it on a farm?
+VisDial,174177,4,is there people around?
+VisDial,174177,5,any other animals?
+VisDial,174177,6,can you see grass?
+VisDial,174177,7,any trees?
+VisDial,174177,8,can you see the sky?
+VisDial,174177,9,is it sunny?
+VisDial,564430,0,are the trains going fast?
+VisDial,564430,1,are they close to each other?
+VisDial,564430,2,what color are they?
+VisDial,564430,3,is there anything else in the surroundings?
+VisDial,564430,4,is it a nice view?
+VisDial,564430,5,what season does it appear to be?
+VisDial,564430,6,do you see any trees or grass?
+VisDial,564430,7,do you see any people?
+VisDial,564430,8,are the buildings tall in the background?
+VisDial,564430,9,do they have a lot of windows?
+VisDial,139091,0,are there other dogs?
+VisDial,139091,1,what kind of dog is it?
+VisDial,139091,2,does the dog have a blanket?
+VisDial,139091,3,what color is the dog?
+VisDial,139091,4,does it look happy?
+VisDial,139091,5,is there food near it?
+VisDial,139091,6,are there doggy toys?
+VisDial,139091,7,is the dog in a bedroom?
+VisDial,139091,8,can you see windows?
+VisDial,139091,9,does it have a collar on?
+VisDial,41010,0,are there any other animals?
+VisDial,41010,1,are there any people?
+VisDial,41010,2,are the people looking at the giraffes?
+VisDial,41010,3,is the brick shelter big enough for the giraffes?
+VisDial,41010,4,is it day time?
+VisDial,41010,5,is it sunny?
+VisDial,41010,6,are the giraffes near a tree?
+VisDial,41010,7,are they eating?
+VisDial,41010,8,are there windows on the building?
+VisDial,41010,9,is there a door?
+VisDial,420058,0,is this in color?
+VisDial,420058,1,is the photo well lit?
+VisDial,420058,2,are there any people around?
+VisDial,420058,3,is there a fence?
+VisDial,420058,4,is the field covered in grass?
+VisDial,420058,5,can you see the sky?
+VisDial,420058,6,are there any other animals?
+VisDial,420058,7,is it just the 2 goats?
+VisDial,420058,8,are there any buildings?
+VisDial,420058,9,any trees?
+VisDial,579615,0,how many planes are there?
+VisDial,579615,1,what kind of plane?
+VisDial,579615,2,what color is the plane?
+VisDial,579615,3,what color is the car?
+VisDial,579615,4,how many cars are there?
+VisDial,579615,5,what kind of car?
+VisDial,579615,6,is it day or night?
+VisDial,579615,7,are there any people?
+VisDial,579615,8,is an airplane hanger visible?
+VisDial,579615,9,are the doors open on the car?
+VisDial,307868,0,are there any people on the boat?
+VisDial,307868,1,are there any other boats on the water?
+VisDial,307868,2,is it a river?
+VisDial,307868,3,is there snow on the mountains?
+VisDial,307868,4,are there trees on the mountains?
+VisDial,307868,5,are the leaves green?
+VisDial,307868,6,can you see any animals?
+VisDial,307868,7,is the water calm or rough?
+VisDial,307868,8,what color is the bird?
+VisDial,307868,9,is it a seagull?
+VisDial,55441,0,how do we know this dog is smelling?
+VisDial,55441,1,is there a food bowl?
+VisDial,55441,2,why is the kitchen dirty?
+VisDial,55441,3,is the floor dirty?
+VisDial,55441,4,is the dog on the floor?
+VisDial,55441,5,is it a big dog?
+VisDial,55441,6,is it brown?
+VisDial,55441,7,are there pans on the stove?
+VisDial,55441,8,what color are the walls?
+VisDial,55441,9,is the light on or is it daytime?
+VisDial,185662,0,is the person standing?
+VisDial,185662,1,is the food on the stove?
+VisDial,185662,2,is someone cooking?
+VisDial,185662,3,how many people are in the photograph?
+VisDial,185662,4,is it a male or female?
+VisDial,185662,5,is the food on a plate?
+VisDial,185662,6,is the plate solid white?
+VisDial,185662,7,is there a drink next to the plate?
+VisDial,185662,8,what type of food is on the plate?
+VisDial,185662,9,how many sandwiches are there?
+VisDial,367638,0,can you see any people?
+VisDial,367638,1,can you see the sky?
+VisDial,367638,2,is there any logos or writing?
+VisDial,367638,3,what color is the sky?
+VisDial,367638,4,do you see any animals?
+VisDial,367638,5,do you see any trees?
+VisDial,367638,6,is there anything made out of wood?
+VisDial,367638,7,is there anything made out of glass?
+VisDial,367638,8,is there anything made out of metal?
+VisDial,367638,9,is there anything made out of plastic?
+VisDial,121922,0,is the photo in color?
+VisDial,121922,1,is there any people?
+VisDial,121922,2,is the room well lit?
+VisDial,121922,3,is this a public restroom?
+VisDial,121922,4,is there a mirror?
+VisDial,121922,5,is there a shower curtain?
+VisDial,121922,6,is there a frame around the mirror?
+VisDial,121922,7,is the mirror round?
+VisDial,121922,8,what color frame?
+VisDial,121922,9,is there a window?
+VisDial,259274,0,what type of fruit slices are there?
+VisDial,259274,1,has any of the fruit had bites taken out of them?
+VisDial,259274,2,what type of drinks does it appear to be?
+VisDial,259274,3,is there anything near the plate?
+VisDial,259274,4,does it appear the plates are inside or outside?
+VisDial,259274,5,do you see any people in the image?
+VisDial,259274,6,does the plate have any design on it or is it plain?
+VisDial,259274,7,any napkins visible?
+VisDial,259274,8,how many orange slices are there?
+VisDial,259274,9,do the glasses have a straw in them?
+VisDial,293614,0,is the entire group matching?
+VisDial,293614,1,is this group made up of men and women?
+VisDial,293614,2,is the group all women?
+VisDial,293614,3,how old do they look?
+VisDial,293614,4,do any of them have long hair?
+VisDial,293614,5,how many are in the group?
+VisDial,293614,6,do they look happy?
+VisDial,293614,7,is there anyone else in the picture?
+VisDial,293614,8,are they also skiing?
+VisDial,293614,9,can you see anything in the background?
+VisDial,315932,0,any people?
+VisDial,315932,1,what gender?
+VisDial,315932,2,does he look happy?
+VisDial,315932,3,is it daytime?
+VisDial,315932,4,can you see the sun?
+VisDial,315932,5,can you see the sky?
+VisDial,315932,6,are there any other trains?
+VisDial,315932,7,any cars?
+VisDial,315932,8,are the other trains the same orange and red?
+VisDial,315932,9,any trees?
+VisDial,442121,0,how many donuts do you see?
+VisDial,442121,1,what kind of donuts?
+VisDial,442121,2,any toppings on the donut?
+VisDial,442121,3,anything else on the shelf?
+VisDial,442121,4,do you see any people?
+VisDial,442121,5,are there any plates?
+VisDial,442121,6,are there any cups?
+VisDial,442121,7,how big is the shelf?
+VisDial,442121,8,are there more than 1 shelf?
+VisDial,442121,9,what color is the shelf?
+VisDial,516027,0,is the man older?
+VisDial,516027,1,are there others in the photo?
+VisDial,516027,2,is the man smiling?
+VisDial,516027,3,is this meant to be a funny photo?
+VisDial,516027,4,is the kitchen modern?
+VisDial,516027,5,is the photo older?
+VisDial,516027,6,is the kitchen clean?
+VisDial,516027,7,is there a window in the kitchen?
+VisDial,516027,8,is there a door?
+VisDial,516027,9,is there a sink?
+VisDial,472871,0,is the tile light or dark green?
+VisDial,472871,1,does the tile have a design on it?
+VisDial,472871,2,is the toilet white?
+VisDial,472871,3,can you see any toilet paper?
+VisDial,472871,4,can you see any people?
+VisDial,472871,5,can you see a sink?
+VisDial,472871,6,are the feet men's or women's?
+VisDial,472871,7,what color is the floor?
+VisDial,472871,8,is the floor a different shade of green than the tile?
+VisDial,472871,9,is there a window?
+VisDial,437623,0,what is the setting?
+VisDial,437623,1,is there anyone present?
+VisDial,437623,2,what does she look like?
+VisDial,437623,3,is there anything special about her?
+VisDial,437623,4,what is she doing?
+VisDial,437623,5,does she have a lot of space to work?
+VisDial,437623,6,are there other baked goods present?
+VisDial,437623,7,is the workspace messy?
+VisDial,437623,8,what type of product is she making?
+VisDial,437623,9,are the customers eating?
+VisDial,304500,0,is the photo date stamped?
+VisDial,304500,1,is it day or night?
+VisDial,304500,2,is it sunny?
+VisDial,304500,3,is this a transit or intercity bus?
+VisDial,304500,4,any ads on the bus body?
+VisDial,304500,5,what is being advertised?
+VisDial,304500,6,is there a bus number?
+VisDial,304500,7,can you see people?
+VisDial,304500,8,any cars visible?
+VisDial,304500,9,can you see the driver?
+VisDial,74373,0,is this in color?
+VisDial,74373,1,what color is the statue?
+VisDial,74373,2,is the statue wearing clothes?
+VisDial,74373,3,what color is the building?
+VisDial,74373,4,are there people?
+VisDial,74373,5,is this a historic site?
+VisDial,74373,6,is the clock old?
+VisDial,74373,7,is there a time?
+VisDial,74373,8,is it raining?
+VisDial,74373,9,angry birds?
+VisDial,219444,0,can you see any people?
+VisDial,219444,1,how many people are there?
+VisDial,219444,2,is the train moving?
+VisDial,219444,3,can you see any numbers on the train?
+VisDial,219444,4,is it a new or old train?
+VisDial,219444,5,does it have more than 1 car?
+VisDial,219444,6,what color are the numbers on the train?
+VisDial,219444,7,is it outside?
+VisDial,219444,8,can you see the sky?
+VisDial,219444,9,is it day time?
+VisDial,295705,0,what kind of shop is it?
+VisDial,295705,1,what color are the man's clothes?
+VisDial,295705,2,what kind of clothes is the man wearing?
+VisDial,295705,3,are there any other people in the picture?
+VisDial,295705,4,is the motorcycle large?
+VisDial,295705,5,how many men and women are in the picture with the man?
+VisDial,295705,6,what are they doing in the image?
+VisDial,295705,7,are there any animals in the picture?
+VisDial,295705,8,what kind of shop is this?
+VisDial,295705,9,is it daytime or nighttime?
+VisDial,366663,0,is the headlight on?
+VisDial,366663,1,what color is the bike?
+VisDial,366663,2,what side of the street is it parked?
+VisDial,366663,3,are there other vehicles?
+VisDial,366663,4,is the street wet or dry?
+VisDial,366663,5,how many other vehicles?
+VisDial,366663,6,are there street signs?
+VisDial,366663,7,are there any people?
+VisDial,366663,8,are there buildings?
+VisDial,366663,9,are there storefronts?
+VisDial,150236,0,can you tell where the people are?
+VisDial,150236,1,are they holding papers?
+VisDial,150236,2,what does the weather look like?
+VisDial,150236,3,what time do the clocks say?
+VisDial,150236,4,are they male females?
+VisDial,150236,5,how old do they look?
+VisDial,150236,6,are there any signs?
+VisDial,150236,7,what does the building look like?
+VisDial,150236,8,are there any statues?
+VisDial,150236,9,are the columns white?
+VisDial,212259,0,is he alone?
+VisDial,212259,1,how old is he?
+VisDial,212259,2,does he look excited?
+VisDial,212259,3,does he wear surfing clothes?
+VisDial,212259,4,what color is it?
+VisDial,212259,5,what color is his board?
+VisDial,212259,6,is it a big wave?
+VisDial,212259,7,any fish or shark?
+VisDial,212259,8,what else are there beside the surfer and his board?
+VisDial,212259,9,is it day time?
+VisDial,297861,0,is the bathroom the only room in the picture?
+VisDial,297861,1,is there a sink?
+VisDial,297861,2,is there a bathtub or shower?
+VisDial,297861,3,what color is the bathroom?
+VisDial,297861,4,is there a reflection in the mirror?
+VisDial,297861,5,can you tell me what the reflection is?
+VisDial,297861,6,how many people?
+VisDial,297861,7,what is their gender?
+VisDial,297861,8,what is the age range?
+VisDial,297861,9,is there a toilet?
+VisDial,552399,0,is it carrying coal?
+VisDial,552399,1,are the windows tinted?
+VisDial,552399,2,what color is the train behind it?
+VisDial,552399,3,is the grass bright green?
+VisDial,552399,4,can you see the sky?
+VisDial,552399,5,is the train facing the right or left?
+VisDial,552399,6,are there people around?
+VisDial,552399,7,can you see the sun?
+VisDial,552399,8,is there a fence?
+VisDial,552399,9,can you see the tracks?
+VisDial,403011,0,what color is the bull?
+VisDial,403011,1,does the bull have long horns?
+VisDial,403011,2,is it a big bull?
+VisDial,403011,3,how many bull's are in the picture?
+VisDial,403011,4,what city are they in?
+VisDial,403011,5,are there lights around the bull?
+VisDial,403011,6,is there people in the picture?
+VisDial,403011,7,what all do you see around the bull?
+VisDial,403011,8,is it dark outside?
+VisDial,403011,9,is the sun shining?
+VisDial,453147,0,what color is the man?
+VisDial,453147,1,what color is the man wearing?
+VisDial,453147,2,what color is the man's hair?
+VisDial,453147,3,is there any logos or writing?
+VisDial,453147,4,what color is the logo or writing?
+VisDial,453147,5,can you see the sky?
+VisDial,453147,6,can you see any buildings?
+VisDial,453147,7,can you see any cars?
+VisDial,453147,8,is there any animals?
+VisDial,453147,9,is the man happy?
+VisDial,424433,0,is it snowing?
+VisDial,424433,1,are there many people?
+VisDial,424433,2,is this a high mountain?
+VisDial,424433,3,are there males and females?
+VisDial,424433,4,are their helmets matching?
+VisDial,424433,5,are there trees?
+VisDial,424433,6,is there a ski lift?
+VisDial,424433,7,are the people old?
+VisDial,424433,8,is there water?
+VisDial,424433,9,how old are the kids?
+VisDial,155352,0,how old is the woman?
+VisDial,155352,1,what color is the wetsuit?
+VisDial,155352,2,does she have anything on her head?
+VisDial,155352,3,what color is the surfboard?
+VisDial,155352,4,is the woman standing up?
+VisDial,155352,5,what size are the waves?
+VisDial,155352,6,is it a sunny day?
+VisDial,155352,7,can you see the sky?
+VisDial,155352,8,what is in the background?
+VisDial,155352,9,what color is the woman's hair?
+VisDial,99190,0,how many buildings can you see?
+VisDial,99190,1,can you see any people?
+VisDial,99190,2,are there people in the river?
+VisDial,99190,3,can you see any vehicles?
+VisDial,99190,4,what color are the rowboats?
+VisDial,99190,5,are there any trees?
+VisDial,99190,6,does the picture make it look like fun to be there?
+VisDial,99190,7,how many people are in the rowboats?
+VisDial,99190,8,is there anything else that stands out?
+VisDial,99190,9,is there anyone running?
+VisDial,157966,0,is the photo watermarked?
+VisDial,157966,1,is it date stamped?
+VisDial,157966,2,is this a day or night scene?
+VisDial,157966,3,is it sunny?
+VisDial,157966,4,how old does the guy seem?
+VisDial,157966,5,is he wearing a hat?
+VisDial,157966,6,what race does he appear to be?
+VisDial,157966,7,is he wearing glasses?
+VisDial,157966,8,is the dog a pug?
+VisDial,157966,9,any other people in the photo?
+VisDial,323124,0,what color is the fire plug?
+VisDial,323124,1,is there lots of snow on the ground?
+VisDial,323124,2,are there any people?
+VisDial,323124,3,do you see any trees?
+VisDial,323124,4,is the building tall?
+VisDial,323124,5,is it a brick building?
+VisDial,323124,6,does it look sunny or cloudy?
+VisDial,323124,7,any animals around?
+VisDial,323124,8,is snow falling?
+VisDial,323124,9,what color is the building?
+VisDial,532136,0,are the pizzas large?
+VisDial,532136,1,are the cooked?
+VisDial,532136,2,do they have pepperoni?
+VisDial,532136,3,are there people around?
+VisDial,532136,4,is this a restaurant?
+VisDial,532136,5,is the slicer metal?
+VisDial,532136,6,what color is the squash?
+VisDial,532136,7,what color is the bottle?
+VisDial,532136,8,is it white or red wine?
+VisDial,532136,9,is there any lights visible?
+VisDial,25227,0,what kind of scooter?
+VisDial,25227,1,what color is the scooter?
+VisDial,25227,2,what age you think the boy is?
+VisDial,25227,3,is he wearing a helmet?
+VisDial,25227,4,can you tell me what he is doing beside standing?
+VisDial,25227,5,he is wearing jean?
+VisDial,25227,6,is it hot outside?
+VisDial,25227,7,is he wearing short sleeve?
+VisDial,25227,8,what color is his shirt?
+VisDial,25227,9,can you tell me the letters?
+VisDial,507608,0,how many roses are in the image?
+VisDial,507608,1,more than 12?
+VisDial,507608,2,are there any other kinds of flower?
+VisDial,507608,3,is the picture to the right or left of the flowers?
+VisDial,507608,4,what is the girl wearing?
+VisDial,507608,5,how old is she?
+VisDial,507608,6,is she smiling?
+VisDial,507608,7,what color is her hair?
+VisDial,507608,8,what color are the walls?
+VisDial,507608,9,what are the flowers and pictures on?
+VisDial,559461,0,is this a color picture?
+VisDial,559461,1,how old is the woman?
+VisDial,559461,2,what color is her hair?
+VisDial,559461,3,what is she wearing?
+VisDial,559461,4,is she standing in front of bookshelves?
+VisDial,559461,5,can you see the title on any of the books?
+VisDial,559461,6,is she a tall woman?
+VisDial,559461,7,how big is the giraffe?
+VisDial,559461,8,is the giraffe wearing clothes?
+VisDial,559461,9,does the giraffe have a hat?
+VisDial,512753,0,is it in color the pic?
+VisDial,512753,1,is there only 1 man?
+VisDial,512753,2,is the seller wearing a hat?
+VisDial,512753,3,is the seller wearing eyewear?
+VisDial,512753,4,is there only 1 type of banana?
+VisDial,512753,5,can you see the table?
+VisDial,512753,6,what material is the table made of?
+VisDial,512753,7,can you see any benches seats?
+VisDial,512753,8,see any buildings?
+VisDial,512753,9,can you see the sky?
+VisDial,574982,0,how many giraffes are there?
+VisDial,574982,1,are there any people?
+VisDial,574982,2,are they both adults?
+VisDial,574982,3,what are they eating?
+VisDial,574982,4,are there trees?
+VisDial,574982,5,is there any water?
+VisDial,574982,6,is there grass?
+VisDial,574982,7,is there a fence?
+VisDial,574982,8,is it sunny?
+VisDial,574982,9,is there a wall?
+VisDial,179778,0,is the picture in color?
+VisDial,179778,1,how old does the toddler look?
+VisDial,179778,2,is the toddler a boy or a girl?
+VisDial,179778,3,what color is their hair?
+VisDial,179778,4,what color is her shirt?
+VisDial,179778,5,do you see other people?
+VisDial,179778,6,are they in the produce department?
+VisDial,179778,7,does she look happy?
+VisDial,179778,8,are there groceries in the cart?
+VisDial,179778,9,is she smiling?
+VisDial,99084,0,is there a fire burning in the fireplace?
+VisDial,99084,1,is there wood in the fireplace?
+VisDial,99084,2,is it a wood burning fireplace or 1 of those electric ones?
+VisDial,99084,3,how many pieces of furniture are there?
+VisDial,99084,4,is there a couch?
+VisDial,99084,5,is there a table?
+VisDial,99084,6,is anything on the table?
+VisDial,99084,7,is anyone sitting on the couch?
+VisDial,99084,8,is there a carpet on the floor?
+VisDial,99084,9,what color is the rug?
+VisDial,472379,0,how many muffins?
+VisDial,472379,1,can you tell what kind of muffins they are?
+VisDial,472379,2,do they look professionally made?
+VisDial,472379,3,what color is the cheese?
+VisDial,472379,4,how many slices of cheese?
+VisDial,472379,5,are the fruits sliced?
+VisDial,472379,6,how many different fruits?
+VisDial,472379,7,is 1 of them a banana?
+VisDial,472379,8,do the bananas still have peels?
+VisDial,472379,9,are there any apple slices?
+VisDial,335388,0,how many trains are in the image?
+VisDial,335388,1,is there a sign that says it's out of service?
+VisDial,335388,2,what color is the train?
+VisDial,335388,3,are there any people in the image?
+VisDial,335388,4,why is 1 track called fake?
+VisDial,335388,5,are they on display like a museum?
+VisDial,335388,6,are they small or normal size?
+VisDial,335388,7,is it outdoors?
+VisDial,335388,8,is it sunny out?
+VisDial,335388,9,are there trees around?
+VisDial,340586,0,is the photo in color?
+VisDial,340586,1,is there cars?
+VisDial,340586,2,is there buildings?
+VisDial,340586,3,is it daytime?
+VisDial,340586,4,is there a lot of people?
+VisDial,340586,5,is there trees?
+VisDial,340586,6,is there traffic lights?
+VisDial,340586,7,is there sidewalks?
+VisDial,340586,8,is there clouds in the sky?
+VisDial,340586,9,is there street signs?
+VisDial,94488,0,what kind of phone?
+VisDial,94488,1,what color is the phone?
+VisDial,94488,2,is the girl's hair tied-back?
+VisDial,94488,3,what color is the girl's shirt?
+VisDial,94488,4,can you see her shoes?
+VisDial,94488,5,does she have a coat on?
+VisDial,94488,6,is she outside or inside?
+VisDial,94488,7,is it sunny?
+VisDial,94488,8,what time of day is it?
+VisDial,94488,9,can you see any trees?
+VisDial,232715,0,is this a busy intersection?
+VisDial,232715,1,are there cars in the picture?
+VisDial,232715,2,can you see buildings?
+VisDial,232715,3,is there a signal for the crosswalk?
+VisDial,232715,4,are they all in the street?
+VisDial,232715,5,is it a nice day outside?
+VisDial,232715,6,is the crosswalk long?
+VisDial,232715,7,does the crosswalk signal show any seconds left?
+VisDial,232715,8,does it show a person walking?
+VisDial,232715,9,is anyone walking a bike?
+VisDial,520818,0,is the picture in color?
+VisDial,520818,1,are they the only ones in the water?
+VisDial,520818,2,can you see the beach?
+VisDial,520818,3,are there people on the beach?
+VisDial,520818,4,how old is the man?
+VisDial,520818,5,what color is his hair?
+VisDial,520818,6,how old is the woman?
+VisDial,520818,7,what color is her hair?
+VisDial,520818,8,what color is the surfboard?
+VisDial,520818,9,is she wearing a bathing suit?
+VisDial,170070,0,is the player at a stadium?
+VisDial,170070,1,is the audience large?
+VisDial,170070,2,is it night?
+VisDial,170070,3,what color is the players uniform?
+VisDial,170070,4,is the player wearing a cap?
+VisDial,170070,5,is the player an adult or child?
+VisDial,170070,6,is he wearing a baseball mitt?
+VisDial,170070,7,is the player smiling?
+VisDial,170070,8,is he in the middle of making the throw?
+VisDial,170070,9,is he standing on a base?
+VisDial,237255,0,does this look staged?
+VisDial,237255,1,what is his skin color?
+VisDial,237255,2,how old does he look?
+VisDial,237255,3,is he afro?
+VisDial,237255,4,is this an ad?
+VisDial,237255,5,what color is the bat?
+VisDial,237255,6,how tall is he?
+VisDial,237255,7,what color is his shirt?
+VisDial,237255,8,how about his pants?
+VisDial,237255,9,and his shoes?
+VisDial,550383,0,is the hydrant in a city?
+VisDial,550383,1,are there people around?
+VisDial,550383,2,is there writing on the hydrant?
+VisDial,550383,3,what color is the graffiti?
+VisDial,550383,4,is it daytime?
+VisDial,550383,5,is it a new or old hydrant?
+VisDial,550383,6,is the sidewalk old or new?
+VisDial,550383,7,is there a line painted on the sidewalk?
+VisDial,550383,8,what color is the car in the picture?
+VisDial,550383,9,is there plants or trees?
+VisDial,460922,0,does the caption match the photo?
+VisDial,460922,1,is the picture in color?
+VisDial,460922,2,how many cars does the train have?
+VisDial,460922,3,is there a house as well?
+VisDial,460922,4,is there anything under the display?
+VisDial,460922,5,what color is the tablecloth?
+VisDial,460922,6,what color are the lego houses?
+VisDial,460922,7,are there any christmas decorations?
+VisDial,460922,8,can you see the floor at all?
+VisDial,460922,9,what color is it?
+VisDial,87445,0,is it daytime?
+VisDial,87445,1,are there many buildings?
+VisDial,87445,2,what color is it?
+VisDial,87445,3,how many people are there?
+VisDial,87445,4,are there many cars?
+VisDial,87445,5,is the sky visible?
+VisDial,87445,6,are there clouds?
+VisDial,87445,7,what is in the background?
+VisDial,87445,8,how many cars are there?
+VisDial,87445,9,what color are they?
+VisDial,62364,0,how many people are there?
+VisDial,62364,1,are they male or female?
+VisDial,62364,2,what color hair do they have?
+VisDial,62364,3,what color is the snowboard?
+VisDial,62364,4,are they wearing a hat?
+VisDial,62364,5,what color is it?
+VisDial,62364,6,is there a lot of snow?
+VisDial,62364,7,is it daytime or nighttime?
+VisDial,62364,8,is it sunny?
+VisDial,62364,9,are there any animals in the picture?
+VisDial,61005,0,is there people?
+VisDial,61005,1,is the elephant an adult?
+VisDial,61005,2,cans you see its tusks?
+VisDial,61005,3,does he have a saddle?
+VisDial,61005,4,is he chewing?
+VisDial,61005,5,does the elephant look old?
+VisDial,61005,6,is the elephant looking ahead?
+VisDial,61005,7,is it sunny?
+VisDial,61005,8,are there other animals?
+VisDial,61005,9,is there a bird?
+VisDial,289037,0,is the man old or young?
+VisDial,289037,1,is this in a farm?
+VisDial,289037,2,does he have a hat?
+VisDial,289037,3,does he have a beard?
+VisDial,289037,4,is his hat a cowboy hat?
+VisDial,289037,5,what color is the horse?
+VisDial,289037,6,does it have reigns?
+VisDial,289037,7,is the grass tall?
+VisDial,289037,8,is it green?
+VisDial,289037,9,is it sunny?
+VisDial,441404,0,any people?
+VisDial,441404,1,is the kitchen modern?
+VisDial,441404,2,can you see a fridge?
+VisDial,441404,3,see an oven?
+VisDial,441404,4,do you see the walls inside?
+VisDial,441404,5,are the glass doors clean?
+VisDial,441404,6,are the cabinets made of wood?
+VisDial,441404,7,what color are they?
+VisDial,441404,8,what color stove?
+VisDial,441404,9,is it a well lit kitchen?
+VisDial,464058,0,is this in a park?
+VisDial,464058,1,what is the man wearing?
+VisDial,464058,2,is the wheelchair electric?
+VisDial,464058,3,are there any other people?
+VisDial,464058,4,is he wearing a hat?
+VisDial,464058,5,is the lady with the man?
+VisDial,464058,6,is he holding anything?
+VisDial,464058,7,are there any buildings?
+VisDial,464058,8,can you see any cars?
+VisDial,464058,9,what color is the sky?
+VisDial,372571,0,is the picture in black and white?
+VisDial,372571,1,how old does the boy look?
+VisDial,372571,2,is the boy smiling?
+VisDial,372571,3,what color is the bear?
+VisDial,372571,4,is the picture in a frame?
+VisDial,372571,5,what is the picture sitting on?
+VisDial,372571,6,is the boy dressed up?
+VisDial,372571,7,what kind of clothes?
+VisDial,372571,8,what color is the chair?
+VisDial,372571,9,is there anyone else in the picture?
+VisDial,365173,0,does this picture take place in a public beach?
+VisDial,365173,1,do you see any other people on the beach?
+VisDial,365173,2,are there any children there?
+VisDial,365173,3,what is the weather like?
+VisDial,365173,4,do you see someone flying the kite?
+VisDial,365173,5,does it look like they're at the ocean or a lake?
+VisDial,365173,6,are there trees in the picture?
+VisDial,365173,7,are any boats out on the lake?
+VisDial,365173,8,do you see any animals?
+VisDial,365173,9,what are the people doing besides flying a kite?
+VisDial,500546,0,is it red or white wine?
+VisDial,500546,1,is it a birthday cake?
+VisDial,500546,2,does it look like a party?
+VisDial,500546,3,what color is the table?
+VisDial,500546,4,do you see any glasses?
+VisDial,500546,5,do you see food?
+VisDial,500546,6,what food do you see?
+VisDial,500546,7,what color is the frosting?
+VisDial,500546,8,do you see any candles?
+VisDial,500546,9,do you see coffee?
+VisDial,251568,0,is this in color?
+VisDial,251568,1,do you see any people?
+VisDial,251568,2,how many dogs do you see?
+VisDial,251568,3,what color is the dog?
+VisDial,251568,4,does he have a leash?
+VisDial,251568,5,is this indoors?
+VisDial,251568,6,is the water man made?
+VisDial,251568,7,what color is the lego boat?
+VisDial,251568,8,does it have any writing on it?
+VisDial,251568,9,is it sunny?
+VisDial,474496,0,are there any other animals around?
+VisDial,474496,1,how many sheep are there?
+VisDial,474496,2,what color are the sheep?
+VisDial,474496,3,is there a sheep handler?
+VisDial,474496,4,is there any green grass?
+VisDial,474496,5,are there any bodies of water?
+VisDial,474496,6,is the snow very thick?
+VisDial,474496,7,is the sky clear?
+VisDial,474496,8,is the image in daytime?
+VisDial,474496,9,is there a watermark on the photo?
+VisDial,58309,0,is the woman wearing a hat?
+VisDial,58309,1,how old is she?
+VisDial,58309,2,is she wearing glasses?
+VisDial,58309,3,is she on the street?
+VisDial,58309,4,other people around?
+VisDial,58309,5,how many?
+VisDial,58309,6,is she at a bus stop?
+VisDial,58309,7,is she walking?
+VisDial,58309,8,any buildings around?
+VisDial,58309,9,anything else around?
+VisDial,44468,0,where are they flying the kite?
+VisDial,44468,1,how many people?
+VisDial,44468,2,are they boys and girls?
+VisDial,44468,3,are they young?
+VisDial,44468,4,is it flying?
+VisDial,44468,5,are there a lot of people?
+VisDial,44468,6,are there trees?
+VisDial,44468,7,any benches?
+VisDial,44468,8,is there any water?
+VisDial,44468,9,what color is the kite?
+VisDial,391624,0,does it look like there in a living room?
+VisDial,391624,1,is there only the man and woman?
+VisDial,391624,2,how many people in total are there?
+VisDial,391624,3,what color is the couch?
+VisDial,391624,4,are all the people sitting on the same couch?
+VisDial,391624,5,can you see what they are watching?
+VisDial,391624,6,"is the man with the remote, have short hair?"
+VisDial,391624,7,is he a brunette?
+VisDial,391624,8,is there a window?
+VisDial,391624,9,what can you see outside?
+VisDial,91001,0,is the picture in color?
+VisDial,91001,1,what color is the cat?
+VisDial,91001,2,is the santa hat red?
+VisDial,91001,3,does the cat have a collar?
+VisDial,91001,4,where is the cat lying down at?
+VisDial,91001,5,do you see a christmas tree?
+VisDial,91001,6,are there people in the photo?
+VisDial,91001,7,any other animals?
+VisDial,91001,8,is the cat full grown?
+VisDial,91001,9,are there toys nearby?
+VisDial,104374,0,is the picture in color?
+VisDial,104374,1,how old does the girl look?
+VisDial,104374,2,what color is her hair?
+VisDial,104374,3,how old does the man look?
+VisDial,104374,4,what color is his hair?
+VisDial,104374,5,what color is the paddleboard?
+VisDial,104374,6,is it overcast?
+VisDial,104374,7,is it sunny?
+VisDial,104374,8,are there other people?
+VisDial,104374,9,what else do you see?
+VisDial,65949,0,is this picture outside?
+VisDial,65949,1,is it in color?
+VisDial,65949,2,is it daytime?
+VisDial,65949,3,what is the statue made out of?
+VisDial,65949,4,are there any people around?
+VisDial,65949,5,what kind of weapons does he have?
+VisDial,65949,6,is it from a battle?
+VisDial,65949,7,are there many flowers in front?
+VisDial,65949,8,what color are the flowers?
+VisDial,65949,9,is the statue bronze?
+VisDial,39771,0,is the sun out?
+VisDial,39771,1,is the boy smiling?
+VisDial,39771,2,is he wearing shorts?
+VisDial,39771,3,is he wearing a uniform?
+VisDial,39771,4,is anyone watching him play?
+VisDial,39771,5,what color is his shirt?
+VisDial,39771,6,what color are his pants?
+VisDial,39771,7,is he wearing a hat or visor?
+VisDial,39771,8,is he a lefty or a righty?
+VisDial,39771,9,is he winning?
+VisDial,3977,0,are there any people?
+VisDial,3977,1,what color are the mugs?
+VisDial,3977,2,can you see anything in the mugs?
+VisDial,3977,3,can you tell where this picture was taken?
+VisDial,3977,4,is there any windows?
+VisDial,3977,5,can you see the outside?
+VisDial,3977,6,is it day or night?
+VisDial,3977,7,can you tell the weather?
+VisDial,3977,8,are there any building out the window?
+VisDial,3977,9,can you tell what they are?
+VisDial,156490,0,is the street in a city?
+VisDial,156490,1,are there any cars?
+VisDial,156490,2,are there any street signs?
+VisDial,156490,3,is the car moving?
+VisDial,156490,4,what are the street signs?
+VisDial,156490,5,is it sunny outside?
+VisDial,156490,6,is it raining?
+VisDial,156490,7,what color is the car?
+VisDial,156490,8,what are the names of the roads?
+VisDial,156490,9,is it a 4 way stop?
+VisDial,573552,0,is the cake on a table?
+VisDial,573552,1,what color is the cake?
+VisDial,573552,2,how tall is the cake?
+VisDial,573552,3,is it at a party?
+VisDial,573552,4,does it look professional the cake?
+VisDial,573552,5,does it have any writing on it?
+VisDial,573552,6,can you tell the flavor?
+VisDial,573552,7,is there anything else on the wooden thing?
+VisDial,573552,8,anything else besides the cow and pond on the cake?
+VisDial,573552,9,is it round?
+VisDial,250015,0,is the picture in color?
+VisDial,250015,1,is it day or night?
+VisDial,250015,2,are there people in the picture?
+VisDial,250015,3,how big is the clock?
+VisDial,250015,4,what color is the clock?
+VisDial,250015,5,are there any trees in the picture?
+VisDial,250015,6,what color is the church?
+VisDial,250015,7,how many trees are there?
+VisDial,250015,8,can you see any other buildings?
+VisDial,250015,9,is it sunny out?
+VisDial,126961,0,is it sunny?
+VisDial,126961,1,are there any people?
+VisDial,126961,2,are there any other players?
+VisDial,126961,3,do you see any clouds?
+VisDial,126961,4,are there any trees?
+VisDial,126961,5,what color is the ball?
+VisDial,126961,6,do you see any signs?
+VisDial,126961,7,what color is the players hair?
+VisDial,126961,8,what color are is shoes?
+VisDial,126961,9,what color is his shirt?
+VisDial,561329,0,what color is the horse?
+VisDial,561329,1,is it day or night?
+VisDial,561329,2,do you see any people?
+VisDial,561329,3,does the horse have a seat on it?
+VisDial,561329,4,what color is the suv?
+VisDial,561329,5,what color is the trailer?
+VisDial,561329,6,do you see any trees?
+VisDial,561329,7,do you see any other cars?
+VisDial,561329,8,do you think it is warm there?
+VisDial,561329,9,do you see any clouds in the sky?
+VisDial,352580,0,is the cat big?
+VisDial,352580,1,does it look happy?
+VisDial,352580,2,is the cat playing?
+VisDial,352580,3,is there cat toys?
+VisDial,352580,4,is there water near the cat?
+VisDial,352580,5,is this in a house?
+VisDial,352580,6,can you see windows?
+VisDial,352580,7,can you any other cats?
+VisDial,352580,8,can you see the cats owner?
+VisDial,352580,9,is the photo in color?
+VisDial,333125,0,are there any people?
+VisDial,333125,1,are there any buildings?
+VisDial,333125,2,are there any other vehicles in the picture?
+VisDial,333125,3,is it day time or night time?
+VisDial,333125,4,are 1 of the vehicles a city bus?
+VisDial,333125,5,are there any signs in the picture?
+VisDial,333125,6,are the buses parked?
+VisDial,333125,7,are there any animals in the picture?
+VisDial,333125,8,are there clouds in the picture?
+VisDial,333125,9,does it appear to be a sunny day?
+VisDial,82004,0,can you read what the sign says?
+VisDial,82004,1,are there cars parked?
+VisDial,82004,2,are they filling up with fuel?
+VisDial,82004,3,can you see people?
+VisDial,82004,4,what is the first rule?
+VisDial,82004,5,and the second?
+VisDial,82004,6,how many are there?
+VisDial,82004,7,the third rule?
+VisDial,82004,8,the fourth?
+VisDial,82004,9,the fifth?
+VisDial,19630,0,what kind of meat is on the plate?
+VisDial,19630,1,is the picture in color?
+VisDial,19630,2,is there any people in the picture?
+VisDial,19630,3,is there any animals in the picture?
+VisDial,19630,4,is the sandwich on a table?
+VisDial,19630,5,what color is the plate?
+VisDial,19630,6,what color is the table?
+VisDial,19630,7,does the grilled cheese appear to be on white or wheat bread?
+VisDial,19630,8,is the grilled cheese cut in half?
+VisDial,19630,9,are there any drinks in the picture?
+VisDial,383479,0,how many men?
+VisDial,383479,1,do they all look the same age?
+VisDial,383479,2,what's the age range?
+VisDial,383479,3,are they all the same race?
+VisDial,383479,4,what's the bridge made out of?
+VisDial,383479,5,is the sky visible?
+VisDial,383479,6,are there any trees visible?
+VisDial,383479,7,any water under the bridge?
+VisDial,383479,8,any flowers?
+VisDial,383479,9,are any of the men wearing long pants?
+VisDial,127874,0,pic in color?
+VisDial,127874,1,any people in the pic?
+VisDial,127874,2,see glass window?
+VisDial,127874,3,see any text?
+VisDial,127874,4,what color is the text?
+VisDial,127874,5,see any reflected in the window?
+VisDial,127874,6,see any vehicles?
+VisDial,127874,7,see a table?
+VisDial,127874,8,does the table have a tablecloth?
+VisDial,127874,9,see any utensils?
+VisDial,431325,0,is there a lot of frosting on the cake?
+VisDial,431325,1,is there any flowers on the cakes?
+VisDial,431325,2,how much of the cakes are left?
+VisDial,431325,3,do you see anyone?
+VisDial,431325,4,is this in a kitchen?
+VisDial,431325,5,how many forks are there?
+VisDial,431325,6,is there a spatula?
+VisDial,431325,7,do you see any drinks?
+VisDial,431325,8,any other napkins besides the green 1?
+VisDial,431325,9,is it there any natural light?
+VisDial,502498,0,what does the mountain look like?
+VisDial,502498,1,how many people are there?
+VisDial,502498,2,what gender are they?
+VisDial,502498,3,are they doing any tricks while skiing down the mountain?
+VisDial,502498,4,do they look like they're having fun?
+VisDial,502498,5,what color ski outfits are they wearing?
+VisDial,502498,6,are they wearing ski goggles as well?
+VisDial,502498,7,what about ski hats?
+VisDial,502498,8,is it sunny out on the mountain?
+VisDial,502498,9,does it look like it's snowing as well?
+VisDial,397209,0,is the photo in color?
+VisDial,397209,1,is it a professional photo?
+VisDial,397209,2,is it well lit?
+VisDial,397209,3,are there any other people visible?
+VisDial,397209,4,what color is the water?
+VisDial,397209,5,are there a lot of waves?
+VisDial,397209,6,what color is the surfboard?
+VisDial,397209,7,are there other people surfing?
+VisDial,397209,8,is the sky visible?
+VisDial,397209,9,is he wearing a shirt?
+VisDial,580341,0,what color is the girl's hair?
+VisDial,580341,1,what color is the skateboard?
+VisDial,580341,2,is she wearing jeans?
+VisDial,580341,3,is she wearing pants?
+VisDial,580341,4,are the jeans blue?
+VisDial,580341,5,what color is her top?
+VisDial,580341,6,is anyone else in the image?
+VisDial,580341,7,how old does she look?
+VisDial,580341,8,is she wearing glasses?
+VisDial,580341,9,is she wearing sneakers?
+VisDial,375710,0,is there a mirror?
+VisDial,375710,1,can you see the toilet?
+VisDial,375710,2,is there a sink?
+VisDial,375710,3,do you see a window?
+VisDial,375710,4,are there curtains in the window?
+VisDial,375710,5,is the bathroom clean?
+VisDial,375710,6,do you see a tub shower?
+VisDial,375710,7,is there a shower curtain?
+VisDial,375710,8,is there a toothbrush holder at sink?
+VisDial,375710,9,are there any toothbrushes in it?
+VisDial,492012,0,is anyone else in the photo?
+VisDial,492012,1,do they look excited happy?
+VisDial,492012,2,what color is the cake?
+VisDial,492012,3,how many tiers is it?
+VisDial,492012,4,are there flowers anywhere?
+VisDial,492012,5,are they standing?
+VisDial,492012,6,is this inside?
+VisDial,492012,7,is the bride's dress white?
+VisDial,492012,8,is the groom wearing a tuxedo?
+VisDial,492012,9,can you tell if it's night or day time?
+VisDial,474407,0,how many flags are there?
+VisDial,474407,1,"oh, okay what can you see?"
+VisDial,474407,2,"based on the leaves of the trees, what season do you think it is?"
+VisDial,474407,3,what color is the sky?
+VisDial,474407,4,what color is the sign?
+VisDial,474407,5,what about the poles what color are they?
+VisDial,474407,6,how many poles can you see?
+VisDial,474407,7,can you tell what the poles are for?
+VisDial,474407,8,can you see any people?
+VisDial,474407,9,"are there a lot of trees, or only a few?"
+VisDial,321190,0,what kind of store is it?
+VisDial,321190,1,what is the woman taking a picture of?
+VisDial,321190,2,how many other people are in the store?
+VisDial,321190,3,is she trying on a pair of shoes?
+VisDial,321190,4,is the woman using a phone camera or regular camera to take the picture?
+VisDial,321190,5,what kind of shoes are sold in the store?
+VisDial,321190,6,what is the woman wearing?
+VisDial,321190,7,what color is her hair?
+VisDial,321190,8,can you see the time on the watch?
+VisDial,321190,9,is there anything else that stands out in the picture?
+VisDial,259156,0,what color is the table?
+VisDial,259156,1,is the outside visible?
+VisDial,259156,2,is the ground visible?
+VisDial,259156,3,are there people?
+VisDial,259156,4,what is in background?
+VisDial,259156,5,how many houses are there?
+VisDial,259156,6,is there anything on kitchen table?
+VisDial,259156,7,is there a sink visible?
+VisDial,259156,8,is the ground visible?
+VisDial,259156,9,are there curtains on window?
+VisDial,515873,0,does the caption match the photo?
+VisDial,515873,1,is the picture in color?
+VisDial,515873,2,are there any other people in the picture?
+VisDial,515873,3,are there any other vehicles?
+VisDial,515873,4,is this a city road?
+VisDial,515873,5,is he wearing a helmet?
+VisDial,515873,6,what type of a helmet?
+VisDial,515873,7,what type of motorcycle is he sitting on?
+VisDial,515873,8,what color is it?
+VisDial,515873,9,what color are his clothes?
+VisDial,487586,0,what color are his swim trunks?
+VisDial,487586,1,is the wave large?
+VisDial,487586,2,what color is the surfboard?
+VisDial,487586,3,do you see any other people?
+VisDial,487586,4,do you see the beach?
+VisDial,487586,5,is it sunny?
+VisDial,487586,6,what color is the man's hair?
+VisDial,487586,7,does he appear happy?
+VisDial,487586,8,is he wearing a bodysuit?
+VisDial,487586,9,does he have a paddle?
+VisDial,105002,0,is the picture in color?
+VisDial,105002,1,is the picture time stamped?
+VisDial,105002,2,how many dogs are in the picture?
+VisDial,105002,3,how many cows in the picture?
+VisDial,105002,4,is there a gate on the fence?
+VisDial,105002,5,are they people in picture?
+VisDial,105002,6,is this on a farm?
+VisDial,105002,7,are they any buildings?
+VisDial,105002,8,can you see any trees?
+VisDial,105002,9,what else is in the picture?
+VisDial,83221,0,how many children are there?
+VisDial,83221,1,what is the time of the day?
+VisDial,83221,2,can you see a soccer ball?
+VisDial,83221,3,what is the children wearing?
+VisDial,83221,4,what is the color of the ball?
+VisDial,83221,5,can you a spectators?
+VisDial,83221,6,are they happy enjoying?
+VisDial,83221,7,what is the color of the hair or they are wearing a helmet?
+VisDial,83221,8,can you see the sky?
+VisDial,83221,9,is there any female?
+VisDial,193416,0,is this in color?
+VisDial,193416,1,how many people are there?
+VisDial,193416,2,is he outdoors?
+VisDial,193416,3,do you see any vehicles?
+VisDial,193416,4,do you see any trees?
+VisDial,193416,5,what color is his bike?
+VisDial,193416,6,how old doe the man look?
+VisDial,193416,7,what color is his board?
+VisDial,193416,8,does he have on glasses?
+VisDial,193416,9,is it sunny?
+VisDial,207164,0,is the photo in color?
+VisDial,207164,1,is it daytime?
+VisDial,207164,2,is it sunny?
+VisDial,207164,3,what color is the train?
+VisDial,207164,4,is it a passenger train?
+VisDial,207164,5,is there any graffiti on the train?
+VisDial,207164,6,are there any buildings?
+VisDial,207164,7,do you see any signs?
+VisDial,207164,8,are there trees in the photo?
+VisDial,207164,9,is there a road visible?
+VisDial,436043,0,is the person a man or a woman?
+VisDial,436043,1,what is the person wearing?
+VisDial,436043,2,is he or she wearing a helmet or hat?
+VisDial,436043,3,are they wearing goggles?
+VisDial,436043,4,can you see other people?
+VisDial,436043,5,can you see trees?
+VisDial,436043,6,are they in the distance or in the foreground?
+VisDial,436043,7,can you see the mountain?
+VisDial,436043,8,is it daytime?
+VisDial,436043,9,is the sun shining?
+VisDial,413216,0,how old does the kid look?
+VisDial,413216,1,how many donuts are on the string?
+VisDial,413216,2,does there appear to be anyone else in the photo?
+VisDial,413216,3,are the donuts hanging from something?
+VisDial,413216,4,how many people are there?
+VisDial,413216,5,is the kid a boy or a girl?
+VisDial,413216,6,what color shirt is he wearing?
+VisDial,413216,7,are the donuts all different or the same?
+VisDial,413216,8,are the other people adults?
+VisDial,413216,9,what kind of donuts do they look like?
+VisDial,281457,0,is this photo in color?
+VisDial,281457,1,is there more than 1 person?
+VisDial,281457,2,is the main persona female or male?
+VisDial,281457,3,how old do they look?
+VisDial,281457,4,i the donut eaten at all yet?
+VisDial,281457,5,is there any sprinkles on the donut?
+VisDial,281457,6,is it daytime?
+VisDial,281457,7,can you see any trees?
+VisDial,281457,8,are the people standing in a city?
+VisDial,281457,9,can you see any vehicles?
+VisDial,443510,0,what color is her outfit?
+VisDial,443510,1,can you see who she is playing with?
+VisDial,443510,2,can you see the net?
+VisDial,443510,3,what kind of court is it?
+VisDial,443510,4,"is it clay, grass, asphalt court?"
+VisDial,443510,5,are there spectators?
+VisDial,443510,6,can you see a fence?
+VisDial,443510,7,is she swinging the racket or waiting for a serve?
+VisDial,443510,8,can you see the ball?
+VisDial,443510,9,what color hair does she have?
+VisDial,505726,0,is the plane small?
+VisDial,505726,1,is it an airport?
+VisDial,505726,2,are there more airplanes?
+VisDial,505726,3,any people?
+VisDial,505726,4,is it standing?
+VisDial,505726,5,is there a name of a company on the plane?
+VisDial,505726,6,is the weather sunny?
+VisDial,505726,7,are there more planes?
+VisDial,505726,8,is the tail long?
+VisDial,505726,9,is it white color?
+VisDial,41440,0,what color is the cat?
+VisDial,41440,1,is it an adult or kitten?
+VisDial,41440,2,is he in pain?
+VisDial,41440,3,are there any people around?
+VisDial,41440,4,is this outside or indoors?
+VisDial,41440,5,what kind of cup is it?
+VisDial,41440,6,is he on carpet?
+VisDial,41440,7,is the cat wearing a collar?
+VisDial,41440,8,is there anything else on the table?
+VisDial,41440,9,do you see natural light?
+VisDial,425164,0,is the image in color?
+VisDial,425164,1,is the child a boy or girl?
+VisDial,425164,2,what is the ethnicity of the child?
+VisDial,425164,3,what color is the girl's hair?
+VisDial,425164,4,what color are her clothes?
+VisDial,425164,5,is this outdoors or indoors?
+VisDial,425164,6,is it bright or dark outside?
+VisDial,425164,7,what color is the court?
+VisDial,425164,8,what color is the racket?
+VisDial,425164,9,what color is the tennis ball?
+VisDial,224171,0,is he outside?
+VisDial,224171,1,is he at a food truck or food cart?
+VisDial,224171,2,what is on his hotdog?
+VisDial,224171,3,is he in a park?
+VisDial,224171,4,is it a bright day?
+VisDial,224171,5,does it look warm or cold?
+VisDial,224171,6,has he taken a bite already?
+VisDial,224171,7,are there other people eating hotdogs?
+VisDial,224171,8,does he have a drink?
+VisDial,224171,9,does it look good?
+VisDial,286926,0,is the picture in color?
+VisDial,286926,1,are there any people?
+VisDial,286926,2,is it a man or a woman?
+VisDial,286926,3,is this in a living room?
+VisDial,286926,4,does the room look tidy?
+VisDial,286926,5,is there only 1 wii controller?
+VisDial,286926,6,is the controller white?
+VisDial,286926,7,is the game in a case?
+VisDial,286926,8,is it sitting on a tv?
+VisDial,286926,9,what else can you tell me?
+VisDial,263220,0,is there just 1 sheep?
+VisDial,263220,1,how many are there?
+VisDial,263220,2,are they the same size?
+VisDial,263220,3,are they the same color?
+VisDial,263220,4,is this a farm?
+VisDial,263220,5,are there other people?
+VisDial,263220,6,are there other animals?
+VisDial,263220,7,is there food for them?
+VisDial,263220,8,are they standing or laying down?
+VisDial,263220,9,are there buildings?
+VisDial,392549,0,is the toilet broken?
+VisDial,392549,1,is this in a room?
+VisDial,392549,2,is the toilet white?
+VisDial,392549,3,does the bathroom have tiles?
+VisDial,392549,4,is the shower visible?
+VisDial,392549,5,does it look old?
+VisDial,392549,6,what color are the walls?
+VisDial,392549,7,does it look neat and tidy?
+VisDial,392549,8,any curtains?
+VisDial,392549,9,is the place well lit?
+VisDial,214711,0,toppings on the pizza?
+VisDial,214711,1,color of the plate?
+VisDial,214711,2,is the plate big?
+VisDial,214711,3,are they on a table?
+VisDial,214711,4,is it wooden?
+VisDial,214711,5,color of the tablecloth?
+VisDial,214711,6,is it clean?
+VisDial,214711,7,is the glass large?
+VisDial,214711,8,is the beer full?
+VisDial,214711,9,anyone around?
+VisDial,374415,0,what color is the skateboard?
+VisDial,374415,1,what kind of motorcycle is present?
+VisDial,374415,2,what color is the motorcycle?
+VisDial,374415,3,does the skateboarder look like a professional?
+VisDial,374415,4,is the skateboarder wearing pads?
+VisDial,374415,5,is he going to fall?
+VisDial,374415,6,does he look confident?
+VisDial,374415,7,can you see the sky?
+VisDial,374415,8,is it cloudy?
+VisDial,374415,9,"how are you certain, if you can't see it, is it dark?"
+VisDial,67272,0,does it look like the truck is picking up or delivering?
+VisDial,67272,1,what color is the truck?
+VisDial,67272,2,is the driver of the truck nearby?
+VisDial,67272,3,is the picture in color?
+VisDial,67272,4,is there a time stamp on the photo?
+VisDial,67272,5,can you tell about what time of day it is?
+VisDial,67272,6,are they parked near a store?
+VisDial,67272,7,are there any tree's or grass?
+VisDial,67272,8,are there any animals around?
+VisDial,67272,9,are they in a parking lot or on a road?
+VisDial,265947,0,how many women are there?
+VisDial,265947,1,do they all have their own cake?
+VisDial,265947,2,are the women smiling?
+VisDial,265947,3,are the cakes large?
+VisDial,265947,4,how many tiers are they?
+VisDial,265947,5,are they white frosted?
+VisDial,265947,6,does the cake say anything on it?
+VisDial,265947,7,are there any candles?
+VisDial,265947,8,are they indoors?
+VisDial,265947,9,are there other people around?
+VisDial,465769,0,is the dog black?
+VisDial,465769,1,is the dog brown?
+VisDial,465769,2,is the dog a lab?
+VisDial,465769,3,is the dog long hair?
+VisDial,465769,4,is the dog jumping?
+VisDial,465769,5,is there a human in the photo?
+VisDial,465769,6,is there any trees?
+VisDial,465769,7,is there a sky showing?
+VisDial,465769,8,is the trees tall?
+VisDial,465769,9,is the trees very leafy?
+VisDial,511857,0,does the description match the picture?
+VisDial,511857,1,is it colored?
+VisDial,511857,2,are there people visible?
+VisDial,511857,3,is it daytime?
+VisDial,511857,4,is it sunny?
+VisDial,511857,5,what color is the pug?
+VisDial,511857,6,what color is the car?
+VisDial,511857,7,is the window open?
+VisDial,511857,8,are there any other dogs in the car?
+VisDial,511857,9,is the pug sleeping?
+VisDial,443580,0,is the bucket metal?
+VisDial,443580,1,is it big or small?
+VisDial,443580,2,are any of the scissors plastic?
+VisDial,443580,3,are they wet?
+VisDial,443580,4,is it on a table?
+VisDial,443580,5,is the table wooden?
+VisDial,443580,6,can you see a light?
+VisDial,443580,7,any other crafting stuff?
+VisDial,443580,8,is there window?
+VisDial,443580,9,any children around?
+VisDial,312031,0,what color is her racquet?
+VisDial,312031,1,is she wearing shorts?
+VisDial,312031,2,can you see her opponent?
+VisDial,312031,3,can you see the ball?
+VisDial,312031,4,how old is she?
+VisDial,312031,5,is the weather nice?
+VisDial,312031,6,can you see the crowd?
+VisDial,312031,7,does she have a hat on?
+VisDial,312031,8,any sunglasses?
+VisDial,312031,9,can you see the net?
+VisDial,258193,0,is there grass?
+VisDial,258193,1,is the horse wearing a saddle?
+VisDial,258193,2,is there any other animals?
+VisDial,258193,3,are there any trees?
+VisDial,258193,4,can you see the riders face?
+VisDial,258193,5,what color is the horse?
+VisDial,258193,6,is it dusk or nighttime?
+VisDial,258193,7,can you see stars?
+VisDial,258193,8,is the rider wearing a hat?
+VisDial,258193,9,is the horse facing the camera?
+VisDial,519810,0,is it day out?
+VisDial,519810,1,do you see a road?
+VisDial,519810,2,do you see grass?
+VisDial,519810,3,what kind of motorcycle is it?
+VisDial,519810,4,what is the driver wearing?
+VisDial,519810,5,what color hair is the driver's?
+VisDial,519810,6,what is the passenger wearing?
+VisDial,519810,7,is he also wearing sunglasses?
+VisDial,519810,8,do you see trees?
+VisDial,519810,9,do you see any other people?
+VisDial,321934,0,is the photo in color?
+VisDial,321934,1,is there any people?
+VisDial,321934,2,any other motorcycles?
+VisDial,321934,3,is it night?
+VisDial,321934,4,what color motorcycle?
+VisDial,321934,5,is there trees?
+VisDial,321934,6,any other vehicles?
+VisDial,321934,7,is there street signs?
+VisDial,321934,8,is this in a city?
+VisDial,321934,9,is the road 2 lane?
+VisDial,168336,0,is the picture in color?
+VisDial,168336,1,what color are the mp3 players?
+VisDial,168336,2,do they look old or new?
+VisDial,168336,3,can you see any people?
+VisDial,168336,4,is there anything else for sale?
+VisDial,168336,5,does the case look old?
+VisDial,168336,6,can you see price tags?
+VisDial,168336,7,does the camera look old?
+VisDial,168336,8,would you purchase 1?
+VisDial,168336,9,do you think anyone is interested in them?
+VisDial,454202,0,is the toast very toasty?
+VisDial,454202,1,what kind of sauce is it?
+VisDial,454202,2,do you see any silverware?
+VisDial,454202,3,what kind?
+VisDial,454202,4,do you see any people?
+VisDial,454202,5,is it on a table?
+VisDial,454202,6,where is the butter?
+VisDial,454202,7,what color is the table?
+VisDial,454202,8,is there a brand name of the butter?
+VisDial,454202,9,what color is the cup of soup?
+VisDial,215371,0,is this in a bedroom?
+VisDial,215371,1,what color is the dog?
+VisDial,215371,2,is it a big dog?
+VisDial,215371,3,what color are the dogs eyes?
+VisDial,215371,4,are the clothes folded?
+VisDial,215371,5,is it a longhaired dog?
+VisDial,215371,6,are there any people?
+VisDial,215371,7,what color is the suitcase?
+VisDial,215371,8,can you see the floor?
+VisDial,215371,9,what kind of floor is it?
+VisDial,42157,0,are these toothbrushes in a bathroom?
+VisDial,42157,1,where are they located?
+VisDial,42157,2,are there any people around?
+VisDial,42157,3,is it well lit in the room?
+VisDial,42157,4,can you see any counter space?
+VisDial,42157,5,is it brown?
+VisDial,42157,6,is there anything else next to the brushes?
+VisDial,42157,7,is there suction cups on the bottom?
+VisDial,42157,8,are they adult toothbrushes or children's?
+VisDial,42157,9,have they been freshly used?
+VisDial,169919,0,how many people?
+VisDial,169919,1,is the photo in color?
+VisDial,169919,2,is the computer on?
+VisDial,169919,3,is the laptop newer or older?
+VisDial,169919,4,what is on the screen?
+VisDial,169919,5,what color is the laptop?
+VisDial,169919,6,can you tell what brand it is?
+VisDial,169919,7,can you tell which movie is playing?
+VisDial,169919,8,is the laptop on a table?
+VisDial,169919,9,anything else interesting about the photo?
+VisDial,106670,0,do you see any people?
+VisDial,106670,1,is that the only bus?
+VisDial,106670,2,does the bus have writing on it?
+VisDial,106670,3,what does it say?
+VisDial,106670,4,are people currently walking in the crosswalk?
+VisDial,106670,5,can you see people in the bus?
+VisDial,106670,6,can you see the sky?
+VisDial,106670,7,is the bus full?
+VisDial,106670,8,can you see other vehicles?
+VisDial,106670,9,does it appear rainy?
+VisDial,249767,0,how old do you think children are?
+VisDial,249767,1,is 1 of them holding the hammer?
+VisDial,249767,2,are they breaking something?
+VisDial,249767,3,what are they breaking?
+VisDial,249767,4,what's the gender of these children?
+VisDial,249767,5,what color are their hairs?
+VisDial,249767,6,what are they wearing?
+VisDial,249767,7,are they in a yard?
+VisDial,249767,8,what color is the cement?
+VisDial,249767,9,what's the weather like?
+VisDial,388351,0,is the person a male?
+VisDial,388351,1,what color is the tennis court?
+VisDial,388351,2,is there 1 main person in focus?
+VisDial,388351,3,are the people midplay or standing around?
+VisDial,388351,4,are they wearing actual tennis uniforms?
+VisDial,388351,5,can you tell the ages?
+VisDial,388351,6,what is the weather like?
+VisDial,388351,7,do the people look happy?
+VisDial,388351,8,are there cars?
+VisDial,388351,9,what else is in the background?
+VisDial,242822,0,is the table indoors?
+VisDial,242822,1,are there people near the plates?
+VisDial,242822,2,is there coffee on the table?
+VisDial,242822,3,are there napkins on the table?
+VisDial,242822,4,are there utensils on the table?
+VisDial,242822,5,how many eggs in total?
+VisDial,242822,6,did they include toast?
+VisDial,242822,7,do the hash browns have onions in them?
+VisDial,242822,8,oh good what fruits are included?
+VisDial,242822,9,are the fruits cut up already?
+VisDial,333148,0,do you see people?
+VisDial,333148,1,is this inside or outdoors?
+VisDial,333148,2,is this on a table?
+VisDial,333148,3,do you see chairs?
+VisDial,333148,4,is this photo in color?
+VisDial,333148,5,do you see pepperoni?
+VisDial,333148,6,is there a bite taken yet?
+VisDial,333148,7,do you see drinks?
+VisDial,333148,8,what color is the table?
+VisDial,333148,9,checkered?
+VisDial,523797,0,how many people are there?
+VisDial,523797,1,what time of day is it?
+VisDial,523797,2,is there a lot of food?
+VisDial,523797,3,are they all same sex?
+VisDial,523797,4,are they all the same race?
+VisDial,523797,5,does it look like it is in a home?
+VisDial,523797,6,is this in a restaurant?
+VisDial,523797,7,are they all smiling?
+VisDial,523797,8,is the restaurant busy?
+VisDial,523797,9,are there any drinks?
+VisDial,105614,0,how many mopeds are there?
+VisDial,105614,1,what color is the car?
+VisDial,105614,2,what kind of car is it?
+VisDial,105614,3,what color hair does the man have that is fixing the car?
+VisDial,105614,4,what color hat?
+VisDial,105614,5,is it sunny outside?
+VisDial,105614,6,is there anything else in the image?
+VisDial,105614,7,how big is the building?
+VisDial,105614,8,are the people on mopeds all wearing helmets?
+VisDial,105614,9,what color helmets?
+VisDial,235873,0,what kind of topping is on the pizza?
+VisDial,235873,1,is the pizza slices big or small?
+VisDial,235873,2,can you see the whole pizza?
+VisDial,235873,3,is the pizza look fresh?
+VisDial,235873,4,is there any people?
+VisDial,235873,5,how big is the pan?
+VisDial,235873,6,is it a steel pan?
+VisDial,235873,7,is there any other food or drink?
+VisDial,235873,8,is this in a kitchen of a house?
+VisDial,235873,9,does the pizza look good?
+VisDial,76472,0,is the picture in color?
+VisDial,76472,1,what color are cars?
+VisDial,76472,2,are they outside?
+VisDial,76472,3,are there any more cars?
+VisDial,76472,4,any people around?
+VisDial,76472,5,are they parked in a parking lot or street?
+VisDial,76472,6,is there any buildings around?
+VisDial,76472,7,is it day time?
+VisDial,76472,8,do the cars look driveable?
+VisDial,76472,9,is it a sunny day?
+VisDial,477364,0,can you see people?
+VisDial,477364,1,is the building brick?
+VisDial,477364,2,is the photo in color?
+VisDial,477364,3,is this a professional photo?
+VisDial,477364,4,can you see the road?
+VisDial,477364,5,can you see windows?
+VisDial,477364,6,are there cars?
+VisDial,477364,7,can you see any street signs?
+VisDial,477364,8,can you see the sidewalk?
+VisDial,477364,9,is it daytime?
+VisDial,574517,0,is this an old or new picture?
+VisDial,574517,1,is there anyone in the photo?
+VisDial,574517,2,does the sink have 2 sides?
+VisDial,574517,3,is there curtains on the window?
+VisDial,574517,4,what is the view out the window?
+VisDial,574517,5,are these old cabinets?
+VisDial,574517,6,what color are the knobs on the cabinets?
+VisDial,574517,7,is it daytime?
+VisDial,574517,8,do you see any birds outside?
+VisDial,574517,9,is the sink clean?
+VisDial,328341,0,how many groups are there?
+VisDial,328341,1,is it dark outside?
+VisDial,328341,2,what color are the umbrellas?
+VisDial,328341,3,are they big umbrellas?
+VisDial,328341,4,are there any children?
+VisDial,328341,5,how many umbrellas are there?
+VisDial,328341,6,are they walking on a road?
+VisDial,328341,7,are there any buildings visible?
+VisDial,328341,8,what color is it?
+VisDial,328341,9,are they wearing all black?
+VisDial,34107,0,is the plane big?
+VisDial,34107,1,can you see the passengers?
+VisDial,34107,2,what is the color of the plane?
+VisDial,34107,3,can you see the wheels?
+VisDial,34107,4,can you see the engines?
+VisDial,34107,5,how many levels of windows?
+VisDial,34107,6,what is the color of delta writing?
+VisDial,34107,7,do you see any design on the tail of the plane?
+VisDial,34107,8,can you see the glass of the airport?
+VisDial,34107,9,is the flight appears new?
+VisDial,317025,0,how many people are in the photo?
+VisDial,317025,1,is the picture in color?
+VisDial,317025,2,is the parachute on the ground or in the air?
+VisDial,317025,3,is the entire background filled with snow?
+VisDial,317025,4,is the weather sunny?
+VisDial,317025,5,are there any animals?
+VisDial,317025,6,what color are the man's clothes?
+VisDial,317025,7,are there trees in the background?
+VisDial,317025,8,do the mountains have snow as well?
+VisDial,317025,9,are there clouds in the sky?
+VisDial,567353,0,is the photo in color?
+VisDial,567353,1,is it indoors?
+VisDial,567353,2,what type of room is it?
+VisDial,567353,3,is there more than 1 person in the picture?
+VisDial,567353,4,what is the man wearing?
+VisDial,567353,5,what color is the futon?
+VisDial,567353,6,is the man wearing glasses?
+VisDial,567353,7,can you see what is on the laptop?
+VisDial,567353,8,what color are the walls?
+VisDial,567353,9,is there a carpet?
+VisDial,351712,0,is she wearing a skirt?
+VisDial,351712,1,what color is her clothing?
+VisDial,351712,2,what type of surface are they playing on?
+VisDial,351712,3,does she have long hair?
+VisDial,351712,4,what color is her racket?
+VisDial,351712,5,can you see her opponent?
+VisDial,351712,6,"does it look professional, or just people playing for fun?"
+VisDial,351712,7,is the ball visible in mid air?
+VisDial,351712,8,what other objects are visible?
+VisDial,351712,9,does it look like a sunny day?
+VisDial,579014,0,is the man laying down or sitting?
+VisDial,579014,1,is he wearing a hat?
+VisDial,579014,2,is he young or old?
+VisDial,579014,3,what color is his beard?
+VisDial,579014,4,is he wearing glasses of any kind?
+VisDial,579014,5,does he have a briefcase with him?
+VisDial,579014,6,are any birds nearby?
+VisDial,579014,7,are any trees or plants visible in the plaza?
+VisDial,579014,8,is it day or night?
+VisDial,579014,9,is it sunny or cloudy outside?
+VisDial,575677,0,how many people?
+VisDial,575677,1,is the photo in color?
+VisDial,575677,2,is it summer?
+VisDial,575677,3,can you see vendors?
+VisDial,575677,4,are they selling food veggies?
+VisDial,575677,5,are they mostly men or women?
+VisDial,575677,6,older or younger?
+VisDial,575677,7,can you see any cars?
+VisDial,575677,8,does it look like a nice area?
+VisDial,575677,9,any trees?
+VisDial,63987,0,are there any people around?
+VisDial,63987,1,what color is the train?
+VisDial,63987,2,does it look old?
+VisDial,63987,3,is the station inside or outside?
+VisDial,63987,4,can you see inside the train?
+VisDial,63987,5,what color is the floor?
+VisDial,63987,6,does the train have windows?
+VisDial,63987,7,can you see a conductor on the train?
+VisDial,63987,8,does the train have more than 1 level?
+VisDial,63987,9,can you see any lights?
+VisDial,200633,0,is it a red fire truck?
+VisDial,200633,1,is it daytime?
+VisDial,200633,2,how many people is in the picture?
+VisDial,200633,3,how many cars?
+VisDial,200633,4,how many bikes do you see?
+VisDial,200633,5,are there lots of buildings?
+VisDial,200633,6,are the people in suits?
+VisDial,200633,7,any there any kids?
+VisDial,200633,8,is there a fire?
+VisDial,200633,9,can you see the firemen?
+VisDial,578816,0,what gender is the player?
+VisDial,578816,1,is he wearing shorts?
+VisDial,578816,2,is he holding anything?
+VisDial,578816,3,is his back turned?
+VisDial,578816,4,can you see any other people?
+VisDial,578816,5,is this outdoors?
+VisDial,578816,6,what color is his shoes?
+VisDial,578816,7,is he wearing a headband?
+VisDial,578816,8,is the man smiling?
+VisDial,578816,9,what color is his hat?
+VisDial,261402,0,is there a person in the photo?
+VisDial,261402,1,can you tell if it is a masculine or feminine hand?
+VisDial,261402,2,can you see any nails in the photo?
+VisDial,261402,3,what kind of toppings are on the hot dog?
+VisDial,261402,4,is there any relish?
+VisDial,261402,5,can you see anything else beyond the hot dog?
+VisDial,261402,6,is it indoor or outdoor ground?
+VisDial,261402,7,can you tell what the ground is made of?
+VisDial,261402,8,what color?
+VisDial,261402,9,is there any grass or other wildlife?

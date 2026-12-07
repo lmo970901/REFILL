@@ -1,0 +1,301 @@
+row,docId,question,image_rgb_md5,answers_md5
+0,639e099d178f5dfc,what is the title of this sign?,e206a5902c3c3ab9_621x1024,20c40724997b
+1,639e099d178f5dfc,what is the first letter of the title?,e206a5902c3c3ab9_621x1024,2d277f3d92b3
+2,06108ddacf8b9258,what is the cross street?,77f66d8379816899_1024x768,34da425b7539
+3,06108ddacf8b9258,what does the red sign on the right say?,77f66d8379816899_1024x768,b6cfa85abd74
+4,f7ea84135e0c86f5,what is the social media site listed at the bottom of the white banner?,e38d92ab194e8404_1024x694,792d076d5b22
+5,f7ea84135e0c86f5,what is the number of the player in yellow on the far right?,e38d92ab194e8404_1024x694,d65b80ea5d68
+6,e1d1952b478e89ec,what brand of phone is being used?,d4de67e510db2faa_1024x626,48050e005140
+7,e1d1952b478e89ec,what time is on the stopwatch?,d4de67e510db2faa_1024x626,585d9bff967e
+8,01542a35bb99c2ea,who makes the tv?,9bbc958c0633549a_1024x637,feaa1860c31f
+9,01542a35bb99c2ea,what are the brands?,9bbc958c0633549a_1024x637,bbd49c0c4b15
+10,389c1a6eec7d63de,what kind of laptop is this?,996171d3ac36678a_1024x768,8197bae25924
+11,389c1a6eec7d63de,what letter is in the blue circle on the top right of the screen?,996171d3ac36678a_1024x768,e325278a267f
+12,e0b89185459f5478,what two letters are on the button?,9674212aad0450f1_1024x768,b2a60388cc33
+13,e0b89185459f5478,what number is portrayed on the $ sign?,9674212aad0450f1_1024x768,b3ff83450621
+14,bb9a367e26bacc68,what is her title on her sash?,490b46751b126527_1024x683,6ca3deb719b3
+15,bb9a367e26bacc68,what country is miss universe from?,490b46751b126527_1024x683,8bff183d6bcd
+16,7c90cb7bc8641f50,what year is the wine?,546b010dd4f76c39_1024x682,bc58a5418771
+17,7c90cb7bc8641f50,what does it say on the printed  paper on the bottle?,546b010dd4f76c39_1024x682,b1ed9b37c14b
+18,b11e8b1bde9bca77,what kind of pad is it?,80f4194c29a9fe68_1024x681,8092d90ee1f6
+19,b11e8b1bde9bca77,what program is open?,80f4194c29a9fe68_1024x681,4f7df743fe56
+20,00b023e43ad4993e,what train is that?,83aea74bcda2f6b7_1024x768,f3422f0a53ce
+21,00b023e43ad4993e,which bus line is that?,83aea74bcda2f6b7_1024x768,1d38c741d482
+22,0869ad20d3230712,what is written on the milk carton?,6424b9742ecc4fb5_1024x768,6adc4ace18d7
+23,0869ad20d3230712,what is the date on the carton in the middle?,6424b9742ecc4fb5_1024x768,4445a5622168
+24,114c05a6f656a6be,what color is the word 'restaurant'?,d663aad45843e5f9_1024x639,20ee50aa4325
+25,114c05a6f656a6be,"what color is the word ""steaks""?",d663aad45843e5f9_1024x639,828b3bac789f
+26,7f7271eb2c1c963d,what is the title of the books?,1eaf6f7ff2ce4430_768x768,9ab4fa70bcc2
+27,7f7271eb2c1c963d,this is book material?,1eaf6f7ff2ce4430_768x768,a65dbc67d516
+28,005d71de0834bd7e,what type of animals are in the box?,448f27f1faac75b9_680x1024,d5536f8da11e
+29,005d71de0834bd7e,what brand are these toys from?,448f27f1faac75b9_680x1024,b9ee19456226
+30,82d3083f06b03d37,is dave sizer a photographer or an athlete?,2e58debb004c1eea_1024x986,6e7622175bbc
+31,82d3083f06b03d37,what word is on the front of the blue shirt?,2e58debb004c1eea_1024x986,ffb127bfb2fd
+32,6ae9f1777f0f348b,what is the name of the brewery for this ale?,5a1f4eef684241d1_683x1024,069d47c7181a
+33,6ae9f1777f0f348b,little valley brewery?,5a1f4eef684241d1_683x1024,8f16179c34fa
+34,ed15b1f83c4e11b6,what professional baseball team is this?,d49c651c5ff2b29d_1024x678,830834937329
+35,ed15b1f83c4e11b6,what is the number of the player further left?,d49c651c5ff2b29d_1024x678,dd2e5c77149d
+36,b7c1613ac4172d53,what is the name on the jersey?,bbebaf804234e0a0_1024x864,d5650992cc85
+37,b7c1613ac4172d53,what is the number on the back of the yellow jersey?,bbebaf804234e0a0_1024x864,5111e0a263e3
+38,b5ba1f34c0b7b14a,what app is on the top right?,4e66bc36f7872452_711x1024,77ec949c5c84
+39,b5ba1f34c0b7b14a,what is the temperature according to the weather app?,4e66bc36f7872452_711x1024,a5390c9cd974
+40,9812a5e9858805d7,what airline is this?,95ba2c78a6cf2837_1024x685,3b4f6c9f5a85
+41,9812a5e9858805d7,is the text white?,95ba2c78a6cf2837_1024x685,9e0cdb05785f
+42,5a2ee530e4978787,what letters are on the tail of the plane?,30e7f87cc27e78c2_1024x637,30cb7dbac6a8
+43,5a2ee530e4978787,what is the plane number?,30e7f87cc27e78c2_1024x637,cc9e660d811e
+44,7584cd77b5ae0b76,what is the brand of sauce featured?,212fe613514c06e4_392x1024,424300a55e52
+45,7584cd77b5ae0b76,whats the advert about?,212fe613514c06e4_392x1024,fe3222959b43
+46,a9285906a1c8ae67,what brand of juice is this?,6974c15e1ab24ceb_1024x683,aee0121f300c
+47,a9285906a1c8ae67,what does this drink have less of?,6974c15e1ab24ceb_1024x683,06384fd4dca8
+48,b1c20a83bb4646b2,who is number 40 on the team?,d14fac0dc49e97b5_958x1024,1b1dfa7c31dc
+49,b1c20a83bb4646b2,who is number ?,d14fac0dc49e97b5_958x1024,1d5acd59c0f3
+50,6955c0bc758d7e45,what number is the player in red on the far right?,91eb045e8cc59ade_1024x768,dbc78b138d4c
+51,6955c0bc758d7e45,what is the number of the player in the black jersey towards the bottom of the picture?,91eb045e8cc59ade_1024x768,9eeab5f0a5df
+52,68fbb8b73918d5b5,what is so easy?,f57d2c0072ca2cf7_1024x667,7dfc375878a1
+53,68fbb8b73918d5b5,what is the laptop called?,f57d2c0072ca2cf7_1024x667,8f0fcfbaf97f
+54,c930e3ff0499dd84,what is in the bottle?,ba9d8edc4c8b5511_683x1024,d8e01dc1b070
+55,c930e3ff0499dd84,when scent is the essential oil?,ba9d8edc4c8b5511_683x1024,a07e6ee2a137
+56,190d115c6f68ca26,what is the name of this magazine?,c21984bfbb5efa5c_791x1024,83c6ccdbab21
+57,190d115c6f68ca26,the print says to have what kind of holiday?,c21984bfbb5efa5c_791x1024,606243e48916
+58,218505bf452b22e5,what kind of module is at the front?,2342ca2e8d24f543_1024x683,5bfa4adea48b
+59,218505bf452b22e5,what does the sign say after command model?,2342ca2e8d24f543_1024x683,734237b4bf99
+60,247a4afb4f0dcb95,what player is preparing to kick the ball?,2a092a048fc67b9d_1024x768,854a8ab74f34
+61,247a4afb4f0dcb95,what is the brand of this television?,2a092a048fc67b9d_1024x768,3e091600fec4
+62,3b9477019a4cad4a,what jersey number is hanging on the wall?,3cab1371a7ce0c88_1024x678,91179f442f5b
+63,3b9477019a4cad4a,what is the visitor's score?,3cab1371a7ce0c88_1024x678,3f64ef52d762
+64,8d69bf28a03c73b8,what team does this player play for?,351d179486273098_1024x680,35299fbf44ba
+65,8d69bf28a03c73b8,what is this players number?,351d179486273098_1024x680,dc7a17835c8a
+66,a5a79a5811b8b602,who makes the keyboard?,ba8d73171813dbfb_1024x819,5ababa2910d4
+67,a5a79a5811b8b602,what kind of beer?,ba8d73171813dbfb_1024x819,cf6acd7b8316
+68,f985b7d836206302,what is the name of the drink in the bottles?,14e8ecf7f99c2f80_1024x768,5cdbbd79df9a
+69,f985b7d836206302,what flavor is the soda?,14e8ecf7f99c2f80_1024x768,99759a870f8b
+70,0134a2b3e00c9bbb,what is this shirt an advertisement for?,cf291b4b5b197217_765x1024,519ee736dc83
+71,0134a2b3e00c9bbb,what is the name of the producer mentioned?,cf291b4b5b197217_765x1024,1f24a115da9c
+72,4fab1e1f60726a68,are they part of team dolmix?,deeaaa59b3b1a4af_1024x683,8f16179c34fa
+73,4fab1e1f60726a68,what is written on the plane wing?,deeaaa59b3b1a4af_1024x683,43b6458d85d7
+74,78d66800391efee9,what kind of beer is this?,9f05d6a2c530f2f7_1024x685,bf226281b9ce
+75,78d66800391efee9,what brand is the lager?,9f05d6a2c530f2f7_1024x685,1f4cfcd31f9b
+76,23aa67fffa5930eb,what letter comes after k?,49d39221af268787_1024x611,d4e520071398
+77,23aa67fffa5930eb,what number is on the furthest right key?,49d39221af268787_1024x611,ae733dc35e37
+78,0396372a872294c2,what is the bus route number?,ecade2d1c28c6c69_1024x752,aabc8bec91e5
+79,0396372a872294c2,what number is on the bus?,ecade2d1c28c6c69_1024x752,f997ffc7ba1a
+80,f3aaa4cce9902cf9,who makes the premium malts beer?,8874fb8c9370eb5a_1024x768,3c5d909e5195
+81,f3aaa4cce9902cf9,is this new?,8874fb8c9370eb5a_1024x768,8f16179c34fa
+82,053776773c24ca6a,what animated film is being shown at the movie show?,4db372b6c41f34c5_1024x685,00f06eefa6ef
+83,053776773c24ca6a,what movie is #1?,4db372b6c41f34c5_1024x685,fbf345728d3b
+84,7b4f6c901fa31112,where is the drink from?,3eff04c8322dc2d1_640x1024,517a9f4f7e2a
+85,7b4f6c901fa31112,what brand name is this whiskey?,3eff04c8322dc2d1_640x1024,2a998bc8c157
+86,a90039ba8a060a2e,what is the brand of perfume?,ff85b0a1d99f0acd_992x1024,421d2920260a
+87,a90039ba8a060a2e,what is the left perfume bottle?,ff85b0a1d99f0acd_992x1024,4e5226e71548
+88,54b91a65ead0ffdb,what brand of soda is in the can?,3dbd2d9870225099_1024x683,5db207448175
+89,54b91a65ead0ffdb,what is written in big letters on the black box?,3dbd2d9870225099_1024x683,ef4d328b1991
+90,a8b93d2b71458539,"what word is printed above the word ""homme"" on this bottle?",886b0026f1d230bd_1024x1024,d6c7b4741b06
+91,a8b93d2b71458539,what is in red text?,886b0026f1d230bd_1024x1024,0383a23aebbd
+92,2651395ff518a966,what do the buttons do?,8e65f13e1c363e73_1024x680,1c7c5e9a2908
+93,2651395ff518a966,what does the button on the far left do?,8e65f13e1c363e73_1024x680,86aaca779527
+94,07bb439545f503f0,what is the name of this beer?,f752a524a038988e_768x1024,a5985406277a
+95,07bb439545f503f0,what word is written in white at the bottom of the label?,f752a524a038988e_768x1024,4526b4f46d67
+96,78281d6a74880efb,what is the name on the drink?,bfe7abab234f7730_683x1024,05230ba8560d
+97,78281d6a74880efb,how many fl. oz.?,bfe7abab234f7730_683x1024,f76ce54571fa
+98,0d199e9a75bee0ba,what is the word in purple letters on the wall?,3f781dafa81a2a8e_683x1024,343cd32ea17c
+99,0d199e9a75bee0ba,what word is in bold red letters?,3f781dafa81a2a8e_683x1024,7a6fc3e4fcfc
+100,a7fabb3bd4936e1d,does it read 45?,5da7f940ab5c27a2_1024x752,8f16179c34fa
+101,a7fabb3bd4936e1d,what time is it?,5da7f940ab5c27a2_1024x752,f0c951e554ca
+102,70fbac7e1cf4c585,what is the name of the data in the upper left of the computer screen?,8c4bd19b6325dc52_1024x683,679ae0bc7be9
+103,70fbac7e1cf4c585,what is the second word written in blue in the upper left of the screen?,8c4bd19b6325dc52_1024x683,f69e087a857a
+104,4d7b6796808516ea,what is this book about?,cb58e03fd01a06a0_1024x768,c09da8f4b334
+105,4d7b6796808516ea,what is the name in blue?,cb58e03fd01a06a0_1024x768,03899fcc0f45
+106,04da5dff642e080f,what kind of drink is this?,52d66b193e74788e_1024x765,8d23a26fc2ab
+107,04da5dff642e080f,how many cans are pictured in the top row?,52d66b193e74788e_1024x765,706f5bed80a6
+108,40305babc0cffc30,what is the poster wanting people to buy?,a8de960fafd99e02_692x1024,16072d8f47b3
+109,40305babc0cffc30,who are they over the top for?,a8de960fafd99e02_692x1024,5cd65f3faf1b
+110,6c1a040b7a91d116,what is written on top of the box?,72aae5e27b85919d_1024x683,805b4dd592df
+111,6c1a040b7a91d116,what brand of box is this?,72aae5e27b85919d_1024x683,fdb34cb31b09
+112,07e8249060927c3d,what does it say on the shelf on the right?,060a9a0fc26ba5ba_1024x768,7055db2cb967
+113,07e8249060927c3d,what does it say on the shelf on the left?,060a9a0fc26ba5ba_1024x768,57c261a3f9bd
+114,c8dda228bcc4ca78,who wrote being and nothingness?,51c633cc3f12b0db_1024x1024,8d012bd8b5ce
+115,c8dda228bcc4ca78,what city does the white book 4th from the top say?,51c633cc3f12b0db_1024x1024,9aefb0a24850
+116,22131589eb98127e,who is the photographer?,8de09a331bacd118_1024x683,7b5dc1a53a76
+117,22131589eb98127e,what are these bottles of?,8de09a331bacd118_1024x683,905da54e98b7
+118,00515166eb5254d4,what is the name of this club?,8a0feac0d7ffe938_683x1024,20141ac34dcc
+119,00515166eb5254d4,what is picture?,8a0feac0d7ffe938_683x1024,2a7edfd3b9d1
+120,8202017c496c894c,what company makes the system?,d37292f496d4e30d_1024x1024,395120dee092
+121,8202017c496c894c,what is the name of the video game?,d37292f496d4e30d_1024x1024,f7b33e3e9a93
+122,ef241c6c2a16df4d,what word is printed above the number 8 on this player's shirt?,33fb6809833d9a19_1024x731,3564ad04a1e8
+123,ef241c6c2a16df4d,what team does the girl play for?,33fb6809833d9a19_1024x731,3564ad04a1e8
+124,0ce9cc328b874813,where is this exhibit?,fbb1e9db1c03c53a_1024x768,a1322caffde4
+125,0ce9cc328b874813,who's office is shown?,fbb1e9db1c03c53a_1024x768,0b98473e553a
+126,33a10b077c70bae4,what year is this notice from?,d693c5fd16b40cb4_782x1024,80ca5d63b245
+127,33a10b077c70bae4,what day in july is this from?,d693c5fd16b40cb4_782x1024,fad6779f0378
+128,0fa8fa69288deb34,what beer company is a sponsor on the score board?,d41886ed77bd3afc_1024x683,53fc88b229e8
+129,0fa8fa69288deb34,what is the name of the person on the board?,d41886ed77bd3afc_1024x683,4e34c3830ea1
+130,ac5cc03ac60750a6,what is this drink called?,5639d39d9c5359dc_768x1024,2b877b2ed3cd
+131,ac5cc03ac60750a6,what version is it?,5639d39d9c5359dc_768x1024,44ff8dfd5f80
+132,2663afe4fe59d645,what does it say in the bottom right corner?,f02ccb82e5ea44ea_1024x768,0b83ca5cffb1
+133,2663afe4fe59d645,who is this congratulations from?,f02ccb82e5ea44ea_1024x768,37e0ba1c24e8
+134,bc009005494704cb,is this a whole dollar?,54c81ebbfae3d105_1024x768,a3adf3ae0885
+135,bc009005494704cb,what country in on the coin?,54c81ebbfae3d105_1024x768,2769566b1b4b
+136,048e6f8bd215e50c,what does the bottom sign represent?,a5f47fd77e518152_1024x985,ffbb4c61b267
+137,048e6f8bd215e50c,what does the red sign mean?,a5f47fd77e518152_1024x985,5940147ed385
+138,b60dc6dee9c060de,what is the title of this article?,5b7ed82e87fcfd99_750x1024,bd3d147cfe11
+139,b60dc6dee9c060de,when was this article written?,5b7ed82e87fcfd99_750x1024,bdba7ff72ec4
+140,054a6a0f6f4a95f1,what is the make of this vehicle?,e5b4087902139686_1024x684,98c238c7a37b
+141,054a6a0f6f4a95f1,what is the license plate number of this van?,e5b4087902139686_1024x684,27087ab3d557
+142,56b9d4fbb61cbd66,what number is painted onto the shirt of the man furthest to your right?,7f732916e5a9660c_1024x683,8862fb5cdf1c
+143,56b9d4fbb61cbd66,what team is playing?,7f732916e5a9660c_1024x683,9e805b24bfb0
+144,0421017b27bf1b7e,what kind of drink is in the green bottle?,947a4e49fef0a954_1024x768,e31be0a2546d
+145,0421017b27bf1b7e,what is the brand of the beer?,947a4e49fef0a954_1024x768,f520c19496c6
+146,34797238e7cb2996,what numbers are shown in this image?,1dade90ac2226242_1024x768,b9554746558d
+147,34797238e7cb2996,what number is the fielder wearing?,1dade90ac2226242_1024x768,ee97f3e4164b
+148,76ca8e74f21cf3ff,what is in this carton?,0302e2a9c6ed22d2_1024x661,e443bf1f384b
+149,76ca8e74f21cf3ff,is this product written in english?,0302e2a9c6ed22d2_1024x661,4515e77d4be8
+150,d622dc602765f427,what is the name of one of the art works?,37b9793bba3b4c43_1024x683,e3c35acfb55a
+151,d622dc602765f427,what number is miss fortune?,37b9793bba3b4c43_1024x683,25c7c770a443
+152,fcf8b0b0a66a03a6,where is the event?,c356f065cc4c49ca_675x1024,dbba5087357e
+153,fcf8b0b0a66a03a6,what is this advertising?,c356f065cc4c49ca_675x1024,c0de8874f1b2
+154,3a21c57c73ca89e8,how much liquid is in this container?,84d444d56c218b38_1024x768,b6d2212927f3
+155,3a21c57c73ca89e8,does this go up to 80?,84d444d56c218b38_1024x768,a55699d4a36d
+156,f13f10a79762cc5e,what is the brand of the device?,77e8cb0ba44e0b01_1024x683,b458a0f0bd3d
+157,f13f10a79762cc5e,what channel is he watching?,77e8cb0ba44e0b01_1024x683,4a01955420e7
+158,1e668d5d0706c355,what's the brand of laptop?,4f98df6a773f8ae1_1024x683,7f13bd29650d
+159,1e668d5d0706c355,what brand of laptop is this?,4f98df6a773f8ae1_1024x683,6d6fff29b3ee
+160,6bb6f91296cc9086,what type of event is this for?,1a2ff6c3445fd18d_1024x683,375105d243a5
+161,6bb6f91296cc9086,what is the title of the books?,1a2ff6c3445fd18d_1024x683,3306f7452e6e
+162,7f07e3f04f8df39a,"in the middle of the posters, what instructions are given?",c21bccadfe44c66a_1024x768,08746afe5645
+163,7f07e3f04f8df39a,"does one of the posters read 'give up?""?",c21bccadfe44c66a_1024x768,670a9d5ab32a
+164,025b003422e87033,what is the website on the cup?,63a2d69433cece10_1024x768,bf0b9e365834
+165,025b003422e87033,what is the web address listed below the logo?,63a2d69433cece10_1024x768,9c92f0658dad
+166,46c273e42904e6f3,what kind of wine it this?,ec766cdfd68dc7ba_768x1024,adeeb76bc76d
+167,46c273e42904e6f3,what is the name of this bottle of wine?,ec766cdfd68dc7ba_768x1024,091f577cc060
+168,2c67459de1e68b17,what is the name of this champagne?,535948f1f0b9abc2_1024x1024,0e2bc569a1ed
+169,2c67459de1e68b17,who made the champagne?,535948f1f0b9abc2_1024x1024,d905476209f7
+170,bc98f6302a9ab8b4,what brand is the car in front?,7423ca64f3a5617c_679x1024,4cb1b2e7d2c8
+171,bc98f6302a9ab8b4,does the parking has more space?,7423ca64f3a5617c_679x1024,d900d6799111
+172,a122a9aa839dd2da,what is the subject of the projection?,c8dd116df708a016_1024x681,db596c6bb476
+173,a122a9aa839dd2da,what web page is seen here?,c8dd116df708a016_1024x681,421b559806bb
+174,c8d8ca60388bc975,where can you cruise to?,279f94d918087733_683x1024,d088b909082f
+175,c8d8ca60388bc975,what country is the bottle from?,279f94d918087733_683x1024,5e68f62abaef
+176,4da4dc32d2c94596,what college is shown on the dad's red shirt?,4ff08569807b0df6_1024x768,254f0f97adab
+177,4da4dc32d2c94596,is there a father in the room?,4ff08569807b0df6_1024x768,b918086a1a3f
+178,a0cea9146b5c964d,how fast is the internet?,2dc25d0c00691336_1024x683,8f989ef0cf4e
+179,a0cea9146b5c964d,"how many ""g""s is this device?",2dc25d0c00691336_1024x683,b3ff83450621
+180,0ee10ec0ad8d63c2,what type of liquor is displayed?,63d89e6c5219f7a1_480x1024,42800235100a
+181,0ee10ec0ad8d63c2,what is the name of the vodka?,63d89e6c5219f7a1_480x1024,adae6be85f0f
+182,473535e08285a342,what is the name of the magazine in the picture?,a1bda522fff63a84_1024x927,64c817c21916
+183,473535e08285a342,what is in the magazine?,a1bda522fff63a84_1024x927,23e46e138da2
+184,19f3889aa7056ccb,what is the name of the airline?,81865b2733c747d2_1024x683,549831c00144
+185,19f3889aa7056ccb,what are the letters after tc?,81865b2733c747d2_1024x683,407e58d81a09
+186,0a65ea998e489351,what sociery is discussed?,a34fd01d44343ee4_1024x1024,76778c73e660
+187,0a65ea998e489351,what number is this edition?,a34fd01d44343ee4_1024x1024,984082b18bc7
+188,3a009c3f00298ffa,what jersey number does holland wear?,c1cc9807f8b56aea_1024x683,45b5561bb93f
+189,3a009c3f00298ffa,what is the name of the player?,c1cc9807f8b56aea_1024x683,89225f6ec946
+190,dfef434060058340,does this look like a scam email to you?,7229b5b3845351b1_1024x1024,6e4d1d7f4ec9
+191,dfef434060058340,what language does this speak of?,7229b5b3845351b1_1024x1024,88073b1ed0c2
+192,dae7b07540e932a1,what is the number of the runner in the lead right now?,2a479479db6a79df_1024x684,d7aac3437e04
+193,dae7b07540e932a1,what is the number on the runner in middle?,2a479479db6a79df_1024x684,d1e8b684e8eb
+194,6f7a4307446cd1b1,what kind of event is taking place?,3ce9fdea504727bd_1024x684,699e87599516
+195,6f7a4307446cd1b1,where does the sign say you are paid?,3ce9fdea504727bd_1024x684,1c98c26ddb10
+196,18d06cdc3aef9386,what does the big blue bar at the bottom say?,b880c188eb0a2f44_1024x685,64dad2465c2e
+197,18d06cdc3aef9386,what is the service provider for the phone?,b880c188eb0a2f44_1024x685,5fac3fea1c42
+198,04d14bbae7de7926,what is this game optimized for?,7aa4e36e919d992d_1024x576,84e068b04aa1
+199,04d14bbae7de7926,what country does the player with the ball represent?,7aa4e36e919d992d_1024x576,57a4dbb7bf1c
+200,7e6a59da2f614efa,who wrote this dictionary?,a3bf316decb2953a_768x1024,1d7fdb2b23fe
+201,7e6a59da2f614efa,what is this a dictionary of?,a3bf316decb2953a_768x1024,408cc54ea93f
+202,42438ea807df291b,what is the name of the restaurant?,4c98239f1bf7e339_1024x681,70e17cf2e822
+203,42438ea807df291b,what does the sign say next to the traffic light?,4c98239f1bf7e339_1024x681,cb78190b4f9a
+204,fc5b1ba2fc54da86,what kind if drinks are on ice?,7d7545aa024e2ad7_1024x708,b9714246198e
+205,fc5b1ba2fc54da86,what is in the closest bottle with a red label?,7d7545aa024e2ad7_1024x708,9203dfdb9353
+206,7886a3d85186a626,what is the point of the ad?,a6d46b2b2cd5afef_725x1024,dbbc432e9e13
+207,7886a3d85186a626,how much is the poster asking us to give?,a6d46b2b2cd5afef_725x1024,921de6cf1b4f
+208,8fe207f360cc8161,what is the primary food sold here?,ee8561a2595590dd_1024x768,079b26698f81
+209,8fe207f360cc8161,what is the name of this business?,ee8561a2595590dd_1024x768,19013bea86c6
+210,60626c92b1b6de26,what is the brand name on the yellow label?,95dcfd54ae27b77d_673x1024,39c04c7e41db
+211,60626c92b1b6de26,what percent of volume of alcohol is in this beverage?,95dcfd54ae27b77d_673x1024,a9281b12ce95
+212,7be80364784ae5a7,what is the name of this market?,4d77d9d87d08c07d_576x1024,4c555ac49500
+213,7be80364784ae5a7,what time is on the clock?,4d77d9d87d08c07d_576x1024,1e5bfff473ad
+214,beb4d1113966e492,what number is her jersey?,c62be1d059dc2e8a_786x1024,0ecdbe5a1c6f
+215,beb4d1113966e492,what is the single letter on the runner's helmet?,c62be1d059dc2e8a_786x1024,f7674440b40d
+216,c6d9a9a9344e104e,what is the wine brand?,45bb65a044f4d095_1024x576,1175259a3fb4
+217,c6d9a9a9344e104e,what year was the wine made?,45bb65a044f4d095_1024x576,9639e88774a1
+218,0bbf5bbf011d1aff,what is the number at the bottom right corner?,1ccdc353bdf4de13_681x1024,954a0c7e6b29
+219,0bbf5bbf011d1aff,what kind of life does the good smile company want to give you?,1ccdc353bdf4de13_681x1024,2bf05a02e48b
+220,a04ed16bd62a0382,surf is what?,95d3895aaedb7ac9_1024x663,eab6577b2b97
+221,a04ed16bd62a0382,who wrote this story?,95d3895aaedb7ac9_1024x663,88c91fad16f3
+222,e40eed6ba7911173,where was the quote taken from?,e282ac1468e2e08f_768x1024,17874b0a96fc
+223,e40eed6ba7911173,what is the quote?,e282ac1468e2e08f_768x1024,712e99d58243
+224,1ef8743670718aa2,who is the author of this book?,ab38167b506536ff_673x1024,f3a3f2b7c851
+225,1ef8743670718aa2,what is the title of the book?,ab38167b506536ff_673x1024,596bd13bd06b
+226,d99b90b6302c936e,what brand of keyboard is this?,5cd5b6b62e725522_1024x680,2de91eee70bf
+227,d99b90b6302c936e,what heys are red?,5cd5b6b62e725522_1024x680,c905affcfcd4
+228,3f29c81295834db8,what triathlon is he running?,3871c411d20cf958_683x1024,79553cf1e8c0
+229,3f29c81295834db8,what number is this runner?,3871c411d20cf958_683x1024,28a530de34e2
+230,17f184cad1ba4d19,how much is the post card chocolate?,3ad408c919d4e7d8_1024x768,e2c5378535c7
+231,17f184cad1ba4d19,how many grams are in the white chocolate/?,3ad408c919d4e7d8_1024x768,5812c35f349e
+232,2ee5cf87702d01ae,what year was this bottle made?,c5a1018fd5108101_424x1024,93bbb1f7f990
+233,2ee5cf87702d01ae,what brand of wine?,c5a1018fd5108101_424x1024,cc93d77c17a7
+234,9314103af729a4f9,what air plane?,fdb131b0bb5d3e8e_1024x683,dda1b0ad8534
+235,9314103af729a4f9,what is the name of the airline?,fdb131b0bb5d3e8e_1024x683,77c52d7aa8a0
+236,1e829ff28332f23c,what should drivers in the area be on the look out for?,3656b4bf2f787117_1024x681,3c6076d3e732
+237,1e829ff28332f23c,what are pedestrians doing in this sign?,3656b4bf2f787117_1024x681,2140a283bcbc
+238,57e909123d97d212,what number cab is this?,459a5f8e1773de7f_1024x625,0896acc48fc9
+239,57e909123d97d212,what is the car number?,459a5f8e1773de7f_1024x625,e3063f166319
+240,e2b3c1a87966781c,what beer is that?,2f2011b16b4ed542_1024x1024,12a0c344ec36
+241,e2b3c1a87966781c,what quality does the beer say it is?,2f2011b16b4ed542_1024x1024,f295869b735e
+242,14448641b1f22bb2,how much is the compact space?,7310a963cde25211_846x1024,5d3d48a9a8bb
+243,14448641b1f22bb2,what is the item being advertised?,7310a963cde25211_846x1024,d4a371697524
+244,4214185d9983f04d,what state is this red table wine made in?,b0f87225b288269e_1024x768,98040fc82922
+245,4214185d9983f04d,what year was the wine bottled?,b0f87225b288269e_1024x768,d2c5468c949e
+246,3ed28d501c23df49,which marmite is in the middle?,daab60a6a7373d38_1024x449,4766ff34a901
+247,3ed28d501c23df49,which flavour marmite is on the right?,daab60a6a7373d38_1024x449,85b30148e083
+248,ef45a7b16461aa19,who is the author?,532eef3a10c0be75_625x1024,3710c679b7a0
+249,ef45a7b16461aa19,what did judith tarr say about this book?,532eef3a10c0be75_625x1024,a236ed0f1b0b
+250,a54fdaa154416f95,what is the color of the iphone?,c923b806b49b435e_1024x683,69af95e6e349
+251,a54fdaa154416f95,who makes this phone?,c923b806b49b435e_1024x683,1dff7e72a61e
+252,09374ceb971c63c6,what is the name of the book?,3574984683cfb584_1024x746,22c5c6ce1cc7
+253,09374ceb971c63c6,what is the year printed in the book?,3574984683cfb584_1024x746,9c41ed80dce5
+254,3e76010859982118,are these lottery pick numbers?,7d68ae62263a2548_1024x768,57534b83c92a
+255,3e76010859982118,what is the licence plate number?,7d68ae62263a2548_1024x768,573e18451cda
+256,d891143be43b70ff,what is the lowest ml?,e3131576a6543181_1024x768,e6e6579c7c2e
+257,d891143be43b70ff,this is glass?,e3131576a6543181_1024x768,2d37d0a524ab
+258,d73eff1103e8c43e,how many pages is the book ?,1adbcad535971588_689x1024,c38b3b6c78b9
+259,d73eff1103e8c43e,what is the name of this book autor?,1adbcad535971588_689x1024,cf1862070081
+260,019856d0957218d8,what area of the country does this plane most likely connect?,06885463ead94e8b_1024x683,40dd05edaa30
+261,019856d0957218d8,is midwest written in white?,06885463ead94e8b_1024x683,232ca45d8fb2
+262,443c0b31a360e242,what is the team name on this jersey?,0b41e89a691ff84a_1024x776,6540c338f527
+263,443c0b31a360e242,what club do they represent?,0b41e89a691ff84a_1024x776,1d68eb95cb35
+264,223514026649d937,what publisher is mentioned?,e4e15d82f0e53392_1024x768,65b2c3a16945
+265,223514026649d937,what country are the books distributed in?,e4e15d82f0e53392_1024x768,d1a789eba12d
+266,5a4d1f725db30b12,what is number 12's team called?,02b40bc7e39c88fa_819x1024,c9dcec9e05d9
+267,5a4d1f725db30b12,what letter is on his hat?,02b40bc7e39c88fa_819x1024,8a9a1241be92
+268,253ce117b74b1684,what is the name of the company that makes the t-shirt?,0f92d42ef20978c7_1024x768,91d03db15261
+269,253ce117b74b1684,what are the initials of the company with the rooster for a logo?,0f92d42ef20978c7_1024x768,be2d7e90e233
+270,64f4bbe869660690,what number is on the bottle?,dfd695b205c8a627_1024x685,f74e1c511dcb
+271,64f4bbe869660690,what type of olive oil soap is this?,dfd695b205c8a627_1024x685,2c61c1c72746
+272,a33f8844790a1af0,what is the volume of the beez neez?,ef75514c07161966_565x1024,9caf9a767947
+273,a33f8844790a1af0,what is the name of this beer?,ef75514c07161966_565x1024,5a29657ed293
+274,405bf78877b4350a,what jack daniels version is this bottle?,21efdd587db58c7d_480x1024,75bd011b6269
+275,405bf78877b4350a,what brand is the alcohol?,21efdd587db58c7d_480x1024,02946804a1fb
+276,885268cde91c955c,what brand of phone is being advertised?,0fcd10967c60e221_1024x768,c85e3a492efd
+277,885268cde91c955c,what type of multimedia is this for?,0fcd10967c60e221_1024x768,6f7759042bf1
+278,20820b4e8131aa78,what is in action according to the picture?,a1b8f1ca26fca809_1024x683,5018a98cadf6
+279,20820b4e8131aa78,what brand of laptop is shown?,a1b8f1ca26fca809_1024x683,a648aa5290bf
+280,24534957f36e5a1c,what brand is this?,9d71c108c4af291b_873x768,4de5828106c4
+281,24534957f36e5a1c,what does the logo in the top right say?,9d71c108c4af291b_873x768,4de5828106c4
+282,898bc9291f38a4ec,what team is this guy on?,9320990c135e8a75_871x1024,cb342cf8dfb5
+283,898bc9291f38a4ec,what does his pants say?,9320990c135e8a75_871x1024,15a36b27540c
+284,b958e104a7f85527,what is the heading for this page in red?,86458c0f9cbc1a01_912x1024,08aed76cecec
+285,b958e104a7f85527,what is the first website name on the page?,86458c0f9cbc1a01_912x1024,95d863a762e5
+286,b5872f9e752efd8c,what does this aisle sell?,0193fa489b8dccbc_1024x768,f2b90346420d
+287,b5872f9e752efd8c,what is in the bin in the middle?,0193fa489b8dccbc_1024x768,e33fff941578
+288,26726e25ef9b30e7,where was this conference had?,027aa015d20dd482_1024x768,7a61d26ce695
+289,26726e25ef9b30e7,what is the website?,027aa015d20dd482_1024x768,d0da2f32d072
+290,8012f7f3825eaa54,what taxi number does the taxi cab have?,c7e9b1c50ef5bb38_1024x550,e8fc8b0210b6
+291,8012f7f3825eaa54,what color and number is the taxi?,c7e9b1c50ef5bb38_1024x550,1053f4a5a87f
+292,32131e7f073db97d,where is the beverage from?,30e5a8e483a7cf48_1024x684,e4591f316060
+293,32131e7f073db97d,whats the name on the can?,30e5a8e483a7cf48_1024x684,21b9a74e5593
+294,f5e10e73636eb26a,where was this fossil found?,3657f40402155435_1024x768,6bb11d67e37c
+295,f5e10e73636eb26a,what does the letters on top say?,3657f40402155435_1024x768,338ae946ee2e
+296,ab9c12b4c9a65443,what is the device called?,6a7dc0fbd3b7c28e_768x1024,4d73ea5f4f9a
+297,ab9c12b4c9a65443,who made the uo3000?,6a7dc0fbd3b7c28e_768x1024,9f2d9a5c393d
+298,f4e6b98b017d7a09,what is dutman's player number?,5f7fa4e6c0806b15_768x1024,c088d920bf04
+299,f4e6b98b017d7a09,what is his name?,5f7fa4e6c0806b15_768x1024,41d05bfc6261
