@@ -1,0 +1,13 @@
+link	target
+mt25_chart3_ours	mt25_chart3_ours_f32
+mt25_doc3_ours	mt25_doc3_ours_f32
+mt25_gqa3_ours	mt25_gqa3_ours_f32
+mt25_info3_ours	mt25_info3_ours_f32
+mt25_pope3_ours	mt25_pope3_ours_f32
+mt25_text3_ours	mt25_text3_ours_f32
+mt_chart3_base	mt_chart3_base_f32
+mt_doc3_base	mt_doc3_base_f32
+mt_gqa3_base	mt_gqa3_base_f32
+mt_info3_base	mt_info3_base_f32
+mt_pope3_base	mt_pope3_base_f32
+mt_text3_base	mt_text3_base_f32
