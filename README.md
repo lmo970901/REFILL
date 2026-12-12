@@ -1,5 +1,9 @@
 # REFILL: Post-Answer Cache Completion with Pixel Pre-Pruning for Efficient Multi-Turn Vision-Language Models
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.14464-b31b1b.svg)](https://arxiv.org/abs/2612.14464)
+
+**Paper:** [arXiv:2612.14464](https://arxiv.org/abs/2612.14464) | [PDF](https://arxiv.org/pdf/2612.14464)
+
 REFILL answers the first question about an image from a pruned visual cache, completes the full-depth cache
 after the answer (while the user reads), and selects the visual tokens again for every later question.
 
@@ -201,11 +205,14 @@ obtained from their original sources and remain under their own licences and ter
 
 ```bibtex
 @article{lee2026refill,
-  title   = {{REFILL}: Post-Answer Cache Completion with Pixel Pre-Pruning for Efficient Multi-Turn
-             Vision-Language Models},
-  author  = {Lee, Minyoung and Chung, Ki-Seok},
-  journal = {Neurocomputing},
-  year    = {2026},
-  note    = {Under review}
+  title         = {{REFILL}: Post-Answer Cache Completion with Pixel Pre-Pruning for Efficient Multi-Turn
+                   Vision-Language Models},
+  author        = {Lee, Minyoung and Chung, Ki-Seok},
+  journal       = {Neurocomputing},
+  year          = {2026},
+  note          = {Under review. Preprint available at arXiv:2612.14464},
+  eprint        = {2612.14464},
+  archivePrefix = {arXiv},
+  url           = {[https://arxiv.org/abs/2612.14464](https://arxiv.org/abs/2612.14464)}
 }
 ```
